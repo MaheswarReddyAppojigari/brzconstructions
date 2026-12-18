@@ -40,7 +40,7 @@ export default function ResidentialPortfolio() {
               <div className="relative h-56 overflow-hidden">
                 <AppImage
                   src={project?.image}
-                  alt={`${project?.title} — completed residential construction project in ${project?.location} by LayingStone`}
+                  alt={`${project?.title} — completed residential construction project in ${project?.location} by BRZ Constructions`}
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"

@@ -58,12 +58,12 @@ function CountUp({ target, suffix, prefix }: { target: number; suffix: string; p
 
 export default function StatsSection() {
   return (
-    <section className="bg-primary py-12" aria-label="Company statistics">
+    <section className="bg-[#1B262C] py-12" aria-label="Company statistics">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-white/10">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center lg:px-8">
-              <div className="text-3xl lg:text-4xl font-bold text-accent mb-1">
+              <div className="text-3xl lg:text-4xl font-bold text-[#BBE1FA] mb-1">
                 <CountUp target={stat.value} suffix={stat.suffix} prefix={stat.prefix} />
               </div>
               <p className="text-white/70 text-sm font-medium">{stat.label}</p>

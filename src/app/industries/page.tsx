@@ -101,13 +101,13 @@ const industries = [
 ];
 
 const testimonials = [
-  { name: 'Rajesh Kumar', role: 'Director, TechCorp India', text: 'LayingStone delivered our 50,000 sq.ft corporate campus on time and within budget. The quality of construction and attention to detail is exceptional.' },
-  { name: 'Dr. Priya Sharma', role: 'CEO, HealthFirst Hospitals', text: 'Our hospital project required strict compliance with NABH standards. LayingStone\'s team demonstrated deep expertise in healthcare construction.' },
-  { name: 'Anand Mehta', role: 'Principal, Greenfield School', text: 'The school building LayingStone constructed for us is a benchmark in educational infrastructure. Students and staff love the environment.' },
+  { name: 'Rajesh Kumar', role: 'Director, TechCorp India', text: 'BRZ Constructions delivered our 50,000 sq.ft corporate campus on time and within budget. The quality of construction and attention to detail is exceptional.' },
+  { name: 'Dr. Priya Sharma', role: 'CEO, HealthFirst Hospitals', text: 'Our hospital project required strict compliance with NABH standards. BRZ Constructions\' team demonstrated deep expertise in healthcare construction.' },
+  { name: 'Anand Mehta', role: 'Principal, Greenfield School', text: 'The school building BRZ Constructions built for us is a benchmark in educational infrastructure. Students and staff love the environment.' },
 ];
 
 const faqs = [
-  { q: 'Does LayingStone work across all industries?', a: 'Yes. We have active experience across residential, commercial, healthcare, education, hospitality, industrial, sports, government, and religious construction sectors.' },
+  { q: 'Does BRZ Constructions work across all industries?', a: 'Yes. We have active experience across residential, commercial, healthcare, education, hospitality, industrial, sports, government, and religious construction sectors.' },
   { q: 'Do you handle turnkey projects for all industries?', a: 'Yes. We offer complete turnkey solutions — from design and approvals to construction and handover — across all industry verticals.' },
   { q: 'Can you handle large-scale multi-building projects?', a: 'Absolutely. We have the capacity, team, and systems to manage large-scale, multi-building, and multi-phase projects simultaneously.' },
   { q: 'Do you have experience with government projects?', a: 'Yes. We have successfully delivered government-funded projects and are familiar with government procurement processes, compliance requirements, and reporting standards.' },
@@ -122,34 +122,34 @@ export default function IndustriesPage() {
       <Header />
       <main>
         {/* Hero */}
-        <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden bg-[#1F3A5F]">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#1F3A5F] via-[#162d4a] to-[#0d1f33]" />
-          <div className="absolute inset-0 opacity-10"
-            style={{ backgroundImage: 'radial-gradient(circle at 30% 50%, #D4AF37 0%, transparent 50%), radial-gradient(circle at 70% 30%, #D4AF37 0%, transparent 40%)' }}
+        <section className="relative min-h-[60vh] flex items-center justify-center overflow-hidden bg-[#1B262C]">
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1B262C] via-[#0F4C75] to-[#1B262C]" />
+          <div className="absolute inset-0 opacity-15"
+            style={{ backgroundImage: 'radial-gradient(circle at 30% 50%, #3282B8 0%, transparent 50%), radial-gradient(circle at 70% 30%, #BBE1FA 0%, transparent 40%)' }}
           />
           <div className="relative z-10 text-center px-4 max-w-4xl mx-auto pt-28 pb-16">
-            <div className="inline-flex items-center gap-2 bg-[#D4AF37]/20 border border-[#D4AF37]/30 rounded-full px-4 py-1.5 mb-6">
-              <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse" />
-              <span className="text-[#D4AF37] text-sm font-medium">Industries We Serve</span>
+            <div className="inline-flex items-center gap-2 bg-[#BBE1FA]/15 border border-[#BBE1FA]/30 rounded-full px-4 py-1.5 mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#BBE1FA] animate-pulse" />
+              <span className="text-[#BBE1FA] text-sm font-medium">Industries We Serve</span>
             </div>
             <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
               Construction Expertise
-              <span className="block text-[#D4AF37]">Across Every Sector</span>
+              <span className="block text-[#BBE1FA]">Across Every Sector</span>
             </h1>
-            <p className="text-white/70 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-              From residential homes to industrial complexes — LayingStone brings the same commitment to quality, safety, and excellence to every industry we serve.
+            <p className="text-white/75 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+              From residential homes to industrial complexes — BRZ Constructions brings the same commitment to quality, safety, and excellence to every industry we serve.
             </p>
           </div>
         </section>
 
         {/* Stats */}
-        <section className="py-12 bg-[#D4AF37]">
+        <section className="py-12 bg-[#BBE1FA]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
               {[['13+', 'Industries Served'], ['500+', 'Projects Delivered'], ['15+', 'Years Experience'], ['98%', 'Client Retention']]?.map(([num, label]) => (
                 <div key={label}>
-                  <div className="text-3xl font-bold text-[#1F3A5F]">{num}</div>
-                  <div className="text-[#1F3A5F]/70 text-sm mt-1">{label}</div>
+                  <div className="text-3xl font-bold text-[#1B262C]">{num}</div>
+                  <div className="text-[#0F4C75] text-sm font-medium mt-1">{label}</div>
                 </div>
               ))}
             </div>
@@ -157,11 +157,11 @@ export default function IndustriesPage() {
         </section>
 
         {/* Industries Grid */}
-        <section className="py-20 bg-[#F3F3F3]">
+        <section className="py-20 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-14">
-              <span className="text-[#D4AF37] font-semibold text-sm uppercase tracking-widest">Our Expertise</span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1F3A5F] mt-3">Industries We Build For</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-widest">Our Expertise</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1B262C] mt-3">Industries We Build For</h2>
               <p className="text-gray-500 mt-4 max-w-2xl mx-auto">Every industry has unique construction requirements. Our sector-specific expertise ensures your project is built to the exact standards your industry demands.</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
@@ -172,21 +172,21 @@ export default function IndustriesPage() {
                   onMouseEnter={() => setHoveredCard(ind?.title)}
                   onMouseLeave={() => setHoveredCard(null)}
                 >
-                  <div className={`p-6 transition-colors duration-300 ${hoveredCard === ind?.title ? 'bg-[#1F3A5F]' : 'bg-white'}`}>
+                  <div className={`p-6 transition-colors duration-300 ${hoveredCard === ind?.title ? 'bg-[#0F4C75]' : 'bg-white'}`}>
                     <div className="text-4xl mb-4">{ind?.icon}</div>
-                    <h3 className={`font-bold text-lg mb-2 transition-colors ${hoveredCard === ind?.title ? 'text-[#D4AF37]' : 'text-[#1F3A5F]'}`}>
+                    <h3 className={`font-bold text-lg mb-2 transition-colors ${hoveredCard === ind?.title ? 'text-[#BBE1FA]' : 'text-[#1B262C]'}`}>
                       {ind?.title}
                     </h3>
-                    <p className={`text-sm leading-relaxed mb-4 transition-colors ${hoveredCard === ind?.title ? 'text-white/70' : 'text-gray-500'}`}>
+                    <p className={`text-sm leading-relaxed mb-4 transition-colors ${hoveredCard === ind?.title ? 'text-white/75' : 'text-gray-500'}`}>
                       {ind?.desc}
                     </p>
                     <ul className="space-y-1 mb-5">
                       {ind?.services?.map((s) => (
                <Link
                       href={ind?.href}
-                      className={`inline-flex items-center gap-1 text-xs font-semibold transition-colors ${hoveredCard === ind?.title ? 'text-[#D4AF37]' : 'text-[#1F3A5F]'}`}
-                    >        <li key={s} className={`text-xs flex items-center gap-2 transition-colors ${hoveredCard === ind?.title ? 'text-white/60' : 'text-gray-400'}`}>
-                          <span className="text-[#D4AF37]">•</span> {s}
+                      className={`inline-flex items-center gap-1 text-xs font-semibold transition-colors ${hoveredCard === ind?.title ? 'text-[#BBE1FA]' : 'text-[#1B262C]'}`}
+                    >        <li key={s} className={`text-xs flex items-center gap-2 transition-colors ${hoveredCard === ind?.title ? 'text-white/70' : 'text-gray-500'}`}>
+                          <span className={hoveredCard === ind?.title ? 'text-[#BBE1FA]' : 'text-[#3282B8]'}>•</span> {s}
                         </li>                    </Link>
 
                       ))}
@@ -199,12 +199,12 @@ export default function IndustriesPage() {
           </div>
         </section>
 
-        {/* Why Different Industries Choose LayingStone */}
+        {/* Why Different Industries Choose BRZ Constructions */}
         <section className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-14">
-              <span className="text-[#D4AF37] font-semibold text-sm uppercase tracking-widest">Our Differentiators</span>
-              <h2 className="text-3xl md:text-4xl font-bold text-[#1F3A5F] mt-3">Why Different Industries Choose LayingStone</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-widest">Our Differentiators</span>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#1B262C] mt-3">Why Different Industries Choose BRZ Constructions</h2>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {[
@@ -216,11 +216,11 @@ export default function IndustriesPage() {
                 ['🤝', 'Long-Term Partnership', 'We build relationships, not just buildings. 98% of our clients return for their next project.'],
               ]?.map(([icon, title, desc]) => (
                 <div key={title} className="flex gap-5">
-                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-[#D4AF37]/10 flex items-center justify-center text-2xl">
+                  <div className="flex-shrink-0 w-12 h-12 rounded-xl bg-[#3282B8]/10 flex items-center justify-center text-2xl">
                     {icon}
                   </div>
                   <div>
-                    <h3 className="font-bold text-[#1F3A5F] mb-1">{title}</h3>
+                    <h3 className="font-bold text-[#1B262C] mb-1">{title}</h3>
                     <p className="text-gray-500 text-sm leading-relaxed">{desc}</p>
                   </div>
                 </div>
@@ -230,19 +230,19 @@ export default function IndustriesPage() {
         </section>
 
         {/* Testimonials */}
-        <section className="py-20 bg-[#F3F3F3]">
+        <section className="py-20 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-14">
-              <span className="text-[#D4AF37] font-semibold text-sm uppercase tracking-widest">Client Stories</span>
-              <h2 className="text-3xl font-bold text-[#1F3A5F] mt-3">What Our Clients Say</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-widest">Client Stories</span>
+              <h2 className="text-3xl font-bold text-[#1B262C] mt-3">What Our Clients Say</h2>
             </div>
             <div className="grid md:grid-cols-3 gap-6">
               {testimonials?.map((t) => (
                 <div key={t?.name} className="bg-white rounded-2xl p-8 hover:shadow-lg transition-shadow">
-                  <div className="text-[#D4AF37] text-4xl mb-4">&ldquo;</div>
+                  <div className="text-[#3282B8] text-4xl mb-4">&ldquo;</div>
                   <p className="text-gray-600 text-sm leading-relaxed mb-6">{t?.text}</p>
                   <div>
-                    <div className="font-bold text-[#1F3A5F]">{t?.name}</div>
+                    <div className="font-bold text-[#1B262C]">{t?.name}</div>
                     <div className="text-gray-400 text-xs mt-0.5">{t?.role}</div>
                   </div>
                 </div>
@@ -255,18 +255,18 @@ export default function IndustriesPage() {
         <section className="py-20 bg-white">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-14">
-              <span className="text-[#D4AF37] font-semibold text-sm uppercase tracking-widest">FAQs</span>
-              <h2 className="text-3xl font-bold text-[#1F3A5F] mt-3">Common Questions</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-widest">FAQs</span>
+              <h2 className="text-3xl font-bold text-[#1B262C] mt-3">Common Questions</h2>
             </div>
             <div className="space-y-4">
               {faqs?.map((faq, i) => (
-                <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
+                <div key={i} className="border border-[#CBE2F2] rounded-xl overflow-hidden">
                   <button
                     onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                    className="w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-[#1F3A5F] hover:bg-[#F3F3F3] transition-colors"
+                    className="w-full flex items-center justify-between px-6 py-4 text-left font-semibold text-[#1B262C] hover:bg-[#EBF5FC] transition-colors"
                   >
                     {faq?.q}
-                    <span className={`text-[#D4AF37] text-xl transition-transform ${openFaq === i ? 'rotate-45' : ''}`}>+</span>
+                    <span className={`text-[#3282B8] text-xl transition-transform ${openFaq === i ? 'rotate-45' : ''}`}>+</span>
                   </button>
                   {openFaq === i && (
                     <div className="px-6 pb-4 text-gray-600 text-sm leading-relaxed">{faq?.a}</div>
@@ -278,12 +278,12 @@ export default function IndustriesPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#1F3A5F] to-[#162d4a]">
+        <section className="py-20 bg-gradient-to-r from-[#1B262C] to-[#0F4C75]">
           <div className="max-w-4xl mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Let&apos;s Build Something Extraordinary</h2>
-            <p className="text-white/70 text-lg mb-10">Whatever your industry, LayingStone has the expertise, team, and systems to deliver your project to the highest standards.</p>
+            <p className="text-white/75 text-lg mb-10">Whatever your industry, BRZ Constructions has the expertise, team, and systems to deliver your project to the highest standards.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="bg-[#D4AF37] text-[#1F3A5F] font-semibold px-8 py-4 rounded-xl hover:bg-[#c9a430] transition-colors">
+              <Link href="/contact" className="bg-[#3282B8] text-white font-semibold px-8 py-4 rounded-xl hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors">
                 Start Your Project
               </Link>
               <Link href="/portfolio" className="border border-white/30 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors">

@@ -16,23 +16,26 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://layingstone.in'),
-  title: 'LayingStone — Premium Construction Company in India',
-  description: 'LayingStone delivers premium residential, commercial and infrastructure construction services across India. Transparent pricing, branded materials, and turnkey solutions.',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://brzconstructions.in'),
+  title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
+  description: 'BRZ Constructions delivers end-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India. Transparent pricing, branded materials, and turnkey solutions.',
   icons: {
-    icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/favicon.ico', type: 'image/x-icon' },
+    ],
   },
   openGraph: {
-    title: 'LayingStone — Premium Construction Company in India',
-    description: 'Premium residential, commercial and infrastructure construction services across India.',
-    url: 'https://layingstone.in',
-    siteName: 'LayingStone',
+    title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
+    description: 'End-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India.',
+    url: 'https://brzconstructions.in',
+    siteName: 'BRZ Constructions',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'LayingStone — Premium Construction Company in India',
-    description: 'Premium residential, commercial and infrastructure construction services across India.',
+    title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
+    description: 'End-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India.',
   },
 };
 

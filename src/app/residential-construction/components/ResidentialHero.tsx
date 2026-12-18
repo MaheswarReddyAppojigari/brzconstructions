@@ -45,7 +45,7 @@ export default function ResidentialHero() {
               <li key={crumb?.label} className="flex items-center gap-2">
                 {i > 0 && <span>/</span>}
                 {i === breadcrumbs?.length - 1 ? (
-                  <span className="text-accent font-medium">{crumb?.label}</span>
+                  <span className="text-[#BBE1FA] font-medium">{crumb?.label}</span>
                 ) : (
                   <Link href={crumb?.href} className="hover:text-white transition-colors">
                     {crumb?.label}
@@ -57,8 +57,8 @@ export default function ResidentialHero() {
         </nav>
 
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-accent/40 bg-accent/10 backdrop-blur-sm mb-6 fade-in-up stagger-1 opacity-0">
-          <HomeModernIcon className="w-4 h-4 text-accent" />
+        <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-[#BBE1FA]/40 bg-[#BBE1FA]/10 backdrop-blur-sm mb-6 fade-in-up stagger-1 opacity-0">
+          <HomeModernIcon className="w-4 h-4 text-[#BBE1FA]" />
           <span className="text-xs font-medium text-white/90 uppercase tracking-widest">
             Residential Construction
           </span>
@@ -67,7 +67,7 @@ export default function ResidentialHero() {
         <h1 className="text-hero-display font-bold text-white mb-4 fade-in-up stagger-2 opacity-0">
           Residential Construction
           <br />
-          <span className="text-accent">Buidling homes that tell your story</span>
+          <span className="text-[#BBE1FA]">Building homes that tell your story</span>
         </h1>
 
         <p className="text-lg text-white/80 font-light max-w-2xl mb-8 leading-relaxed fade-in-up stagger-3 opacity-0">

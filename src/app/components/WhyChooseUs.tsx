@@ -67,7 +67,7 @@ export default function WhyChooseUs() {
         >
           <div className="accent-line mx-auto mb-4" />
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">
-            Why LayingStone
+            Why BRZ Constructions
           </p>
           <h2 id="why-heading" className="text-section-title font-bold text-foreground">
             Built on Trust, Delivered with Excellence

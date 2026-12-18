@@ -23,7 +23,7 @@ export default function CtaSection() {
     <section className="relative py-20 overflow-hidden" aria-labelledby="cta-heading" ref={ref}>
       <div className="absolute inset-0 navy-gradient" />
       <div className="grain-overlay absolute inset-0 opacity-[0.03] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.12)_0%,transparent_70%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(187,225,250,0.14)_0%,transparent_70%)]" />
 
       <div
         className={`relative z-10 max-w-4xl mx-auto container-pad text-center transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}

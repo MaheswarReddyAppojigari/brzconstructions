@@ -32,7 +32,7 @@ export default function ContactHero() {
             <li key={crumb?.label} className="flex items-center gap-2">
                 {i > 0 && <span>/</span>}
                 {i === breadcrumbs?.length - 1 ?
-              <span className="text-accent font-medium">{crumb?.label}</span> :
+              <span className="text-[#BBE1FA] font-medium">{crumb?.label}</span> :
 
               <Link href={crumb?.href} className="hover:text-white transition-colors">{crumb?.label}</Link>
               }
@@ -41,7 +41,7 @@ export default function ContactHero() {
           </ol>
         </nav>
         <h1 className="text-4xl lg:text-5xl font-bold text-white fade-in-up stagger-1 opacity-0">
-          Let&apos;s Build <span className="text-accent">Together</span>
+          Let&apos;s Build <span className="text-[#BBE1FA]">Together</span>
         </h1>
         <p className="text-white/70 mt-3 max-w-xl fade-in-up stagger-2 opacity-0">
           Reach our expert team for a free consultation. We respond within 2 hours.

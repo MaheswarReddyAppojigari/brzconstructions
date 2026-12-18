@@ -40,7 +40,7 @@ export default function ResidentialAbout() {
               Building Homes That Tell Your Story
             </h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
-              At LayingStone, we believe your home is more than a structure — it&apos;s a reflection of your aspirations. Our residential construction service delivers precision-engineered homes using only the finest branded materials.
+              At BRZ Constructions, we believe your home is more than a structure — it&apos;s a reflection of your aspirations. Our residential construction service delivers precision-engineered homes using only the finest branded materials.
             </p>
             <p className="text-muted-foreground leading-relaxed mb-6">
               From initial consultation to final handover, our team of qualified  engineers, dedicated project managers, and skilled craftsmen ensure every milestone is met with excellence and transparency.

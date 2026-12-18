@@ -15,7 +15,7 @@ export const testimonials: Testimonial[] = [
   name: 'Rajesh Nair',
   role: 'Homeowner',
   location: 'Bangalore, Karnataka',
-  quote: 'LayingStone transformed our plot into the home we always dreamed of. The transparency in pricing and quality of materials was exceptional. Not a single hidden charge.',
+  quote: 'BRZ Constructions transformed our plot into the home we always dreamed of. The transparency in pricing and quality of materials was exceptional. Not a single hidden charge.',
   rating: 5,
   avatar: "https://img.rocket.new/generatedImages/rocket_gen_img_12676403e-1772214987231.png",
   project: 'Luxury Villa, Whitefield'
@@ -35,7 +35,7 @@ export const testimonials: Testimonial[] = [
   name: 'Suresh Menon',
   role: 'Real Estate Developer',
   location: 'Hyderabad, Telangana',
-  quote: 'I have worked with many construction companies but LayingStone stands apart. Their use of JSW steel and UltraTech cement gives real confidence in structural integrity.',
+  quote: 'I have worked with many construction companies but BRZ Constructions stands apart. Their use of JSW steel and UltraTech cement gives real confidence in structural integrity.',
   rating: 5,
   avatar: "https://img.rocket.new/generatedImages/rocket_gen_img_16a0ce76c-1784478195665.png",
   project: 'Residential Complex, Gachibowli'
@@ -45,7 +45,7 @@ export const testimonials: Testimonial[] = [
   name: 'Anitha Ramachandran',
   role: 'Homeowner',
   location: 'Coimbatore, Tamil Nadu',
-  quote: 'The Classic package was perfect for our budget. They even upgraded the flooring to Kajaria tiles without extra cost. Absolutely recommend LayingStone.',
+  quote: 'The Classic package was perfect for our budget. They even upgraded the flooring to Kajaria tiles without extra cost. Absolutely recommend BRZ Constructions.',
   rating: 5,
   avatar: "https://img.rocket.new/generatedImages/rocket_gen_img_19d341149-1786087846674.png",
   project: 'Individual House, RS Puram'

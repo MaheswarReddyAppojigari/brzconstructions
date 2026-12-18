@@ -5,7 +5,7 @@ import { ChevronDownIcon, CheckIcon, XMarkIcon } from '@heroicons/react/24/outli
 import { packageComparison } from '@/data/packages';
 
 const packageNames = ['Essential', 'Classic', 'Premium', 'Luxury'];
-const packageColors = ['#6B7280', '#D4AF37', '#1F3A5F', '#0F1E35'];
+const packageColors = ['#6B7280', '#3282B8', '#0F4C75', '#1B262C'];
 
 function FeatureValue({ value }: { value: string | boolean }) {
   if (value === true) return <CheckIcon className="w-5 h-5 text-green-500 mx-auto" />;

@@ -49,7 +49,7 @@ export default function ResidentialTestimonials() {
                 <div className="w-10 h-10 rounded-full overflow-hidden flex-shrink-0 ring-2 ring-accent/20">
                   <AppImage
                     src={t?.avatar}
-                    alt={`${t?.name} — satisfied LayingStone homeowner`}
+                    alt={`${t?.name} — satisfied BRZ Constructions homeowner`}
                     width={40}
                     height={40}
                     className="object-cover"

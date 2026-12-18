@@ -18,8 +18,8 @@ const contactInfo = [
   {
     icon: EnvelopeIcon,
     label: 'Email Us',
-    value: 'info@layingstone.in\nsupport@layingstone.in',
-    href: 'mailto:info@layingstone.in',
+    value: 'info@brzconstructions.in\nsupport@brzconstructions.in',
+    href: 'mailto:info@brzconstructions.in',
   },
   {
     icon: ClockIcon,
@@ -89,7 +89,7 @@ export default function ContactMain() {
 
             {/* WhatsApp CTA */}
             <a
-              href="https://wa.me/918123069600?text=Hi%20LayingStone%2C%20I%20need%20a%20consultation."
+              href="https://wa.me/918123069600?text=Hi%20BRZ%20Constructions%2C%20I%20need%20a%20consultation."
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white rounded-xl px-5 py-4 font-semibold text-sm transition-colors shadow-md"
@@ -114,7 +114,7 @@ export default function ContactMain() {
                   <a
                     key={s.name}
                     href={s.href}
-                    aria-label={`Follow LayingStone on ${s.name}`}
+                    aria-label={`Follow BRZ Constructions on ${s.name}`}
                     className="w-10 h-10 rounded-full bg-secondary border border-border flex items-center justify-center text-xs font-bold text-foreground hover:bg-accent hover:text-accent-foreground hover:border-accent transition-colors"
                   >
                     {s.label}
@@ -131,7 +131,7 @@ export default function ContactMain() {
               <div className="absolute inset-0 flex items-center justify-center">
                 <div className="text-center">
                   <MapPinIcon className="w-10 h-10 text-accent mx-auto mb-2" />
-                  <p className="text-foreground font-semibold text-sm">LayingStone Office</p>
+                  <p className="text-foreground font-semibold text-sm">BRZ Constructions Office</p>
                   <p className="text-muted-foreground text-xs">Workhub,Doddanakundi Industrail Area,Graphite India Main Rd,WhiteField,KEB Colony,Industrail Area,Mahadevapura,Bengaluru,Karnataka 560048</p>
                   <a
                     href="https://maps.google.com/?q=MG+Road+Bangalore"
@@ -147,7 +147,7 @@ export default function ContactMain() {
               <div
                 className="absolute inset-0 opacity-20"
                 style={{
-                  backgroundImage: 'linear-gradient(rgba(31,58,95,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(31,58,95,0.1) 1px, transparent 1px)',
+                  backgroundImage: 'linear-gradient(rgba(15,76,117,0.12) 1px, transparent 1px), linear-gradient(90deg, rgba(15,76,117,0.12) 1px, transparent 1px)',
                   backgroundSize: '40px 40px',
                 }}
               />

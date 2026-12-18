@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 
-const GOLD = '#C6A15B';
+const GOLD = '#0F4C75';
 const STROKE = 2.2;
 
 const industries = [
@@ -165,7 +165,7 @@ export default function IndustriesSection() {
     <section
       id="industries"
       className="section-pad"
-      style={{ backgroundColor: '#D5DED9' }}
+      style={{ backgroundColor: '#EBF5FC' }}
       aria-labelledby="industries-label"
       ref={ref}
     >
@@ -180,7 +180,7 @@ export default function IndustriesSection() {
           <p
             id="industries-label"
             className="font-semibold text-sm uppercase tracking-widest"
-            style={{ color: '#1F3A5F' }}
+            style={{ color: '#1B262C' }}
           >
             Industries We Serve
           </p>
@@ -198,36 +198,36 @@ export default function IndustriesSection() {
                 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}
               `}
               style={{
-                backgroundColor: 'rgba(255,255,255,0.45)',
-                border: '1px solid rgba(198,161,91,0.18)',
-                boxShadow: '0 2px 8px rgba(198,161,91,0.08)',
+                backgroundColor: 'rgba(255,255,255,0.82)',
+                border: '1px solid rgba(50,130,184,0.22)',
+                boxShadow: '0 2px 8px rgba(15,76,117,0.06)',
                 transitionDelay: `${i * 60}ms`,
               }}
               onMouseEnter={e => {
                 const el = e?.currentTarget;
                 el.style.transform = 'translateY(-4px)';
-                el.style.boxShadow = '0 8px 24px rgba(198,161,91,0.18)';
-                el.style.borderColor = 'rgba(198,161,91,0.40)';
+                el.style.boxShadow = '0 10px 26px rgba(15,76,117,0.14)';
+                el.style.borderColor = 'rgba(50,130,184,0.55)';
               }}
               onMouseLeave={e => {
                 const el = e?.currentTarget;
                 el.style.transform = 'translateY(0)';
-                el.style.boxShadow = '0 2px 8px rgba(198,161,91,0.08)';
-                el.style.borderColor = 'rgba(198,161,91,0.18)';
+                el.style.boxShadow = '0 2px 8px rgba(15,76,117,0.06)';
+                el.style.borderColor = 'rgba(50,130,184,0.22)';
               }}
               onFocus={e => {
                 const el = e?.currentTarget;
                 el.style.transform = 'translateY(-4px)';
-                el.style.boxShadow = '0 8px 24px rgba(198,161,91,0.18)';
-                el.style.borderColor = 'rgba(198,161,91,0.40)';
+                el.style.boxShadow = '0 10px 26px rgba(15,76,117,0.14)';
+                el.style.borderColor = 'rgba(50,130,184,0.55)';
                 el.style.outline = `2px solid ${GOLD}`;
                 el.style.outlineOffset = '2px';
               }}
               onBlur={e => {
                 const el = e?.currentTarget;
                 el.style.transform = 'translateY(0)';
-                el.style.boxShadow = '0 2px 8px rgba(198,161,91,0.08)';
-                el.style.borderColor = 'rgba(198,161,91,0.18)';
+                el.style.boxShadow = '0 2px 8px rgba(15,76,117,0.06)';
+                el.style.borderColor = 'rgba(50,130,184,0.22)';
                 el.style.outline = 'none';
               }}
             >
@@ -237,9 +237,9 @@ export default function IndustriesSection() {
                 style={{
                   width: 'clamp(72px, 9vw, 96px)',
                   height: 'clamp(72px, 9vw, 96px)',
-                  backgroundColor: 'rgba(198,161,91,0.07)',
-                  border: '1px solid rgba(198,161,91,0.16)',
-                  boxShadow: '0 1px 4px rgba(198,161,91,0.08)',
+                  backgroundColor: 'rgba(187,225,250,0.35)',
+                  border: '1px solid rgba(50,130,184,0.22)',
+                  boxShadow: '0 1px 4px rgba(15,76,117,0.06)',
                   padding: '16px',
                   transition: 'transform 350ms ease, box-shadow 350ms ease',
                 }}
@@ -263,7 +263,7 @@ export default function IndustriesSection() {
               {/* Description */}
               <p
                 className="text-xs leading-relaxed"
-                style={{ color: 'rgba(31,58,95,0.55)' }}
+                style={{ color: 'rgba(27,38,44,0.68)' }}
               >
                 {industry?.desc}
               </p>

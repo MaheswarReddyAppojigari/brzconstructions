@@ -128,7 +128,7 @@ export default function HeroSection() {
         <div className="max-w-3xl">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm mb-8 fade-in-up stagger-1 opacity-0">
-            <span className="w-2 h-2 rounded-full bg-accent animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-[#BBE1FA] animate-pulse" />
             <span className="text-xs font-medium text-white/90 uppercase tracking-widest">
               Accepting New Projects — 2026
             </span>
@@ -141,7 +141,7 @@ export default function HeroSection() {
           >
             Engineering Spaces
             <br />
-            <span className="text-accent">Building Legacies</span>
+            <span className="text-[#BBE1FA]">Building Legacies</span>
           </h1>
 
           {/* Subheading */}

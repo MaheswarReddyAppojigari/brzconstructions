@@ -294,8 +294,8 @@ export default function LandscapingPage() {
             sizes="100vw" />
           
           {/* Scrim */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0F1E35]/90 via-[#0F1E35]/65 to-[#0F1E35]/30" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0F1E35]/60 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1B262C]/90 via-[#0F4C75]/65 to-[#1B262C]/35" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/65 via-transparent to-transparent" />
 
           <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 pt-28 pb-20 w-full">
             <div className="max-w-3xl">
@@ -303,8 +303,8 @@ export default function LandscapingPage() {
                 className="inline-flex items-center gap-3 mb-8"
                 style={{ opacity: 1, animation: 'fadeInUp 0.8s cubic-bezier(0.16,1,0.3,1) 0.1s both' }}>
                 
-                <span className="h-px w-10 bg-[#C6A15B]" />
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase">
+                <span className="h-px w-10 bg-[#BBE1FA]" />
+                <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.2em] uppercase">
                   Landscape Engineering &amp; Design
                 </span>
               </div>
@@ -313,14 +313,14 @@ export default function LandscapingPage() {
                 style={{ animation: 'fadeInUp 0.8s cubic-bezier(0.16,1,0.3,1) 0.2s both' }}>
                 
                 Engineering Landscapes<br />
-                <span className="text-[#C6A15B]">That Elevate</span><br />
+                <span className="text-[#BBE1FA]">That Elevate</span><br />
                 Everyday Living
               </h1>
               <p
-                className="text-white/70 text-lg md:text-xl leading-relaxed mb-10 max-w-xl"
+                className="text-white/75 text-lg md:text-xl leading-relaxed mb-10 max-w-xl"
                 style={{ animation: 'fadeInUp 0.8s cubic-bezier(0.16,1,0.3,1) 0.35s both' }}>
                 
-                We design and build refined outdoor environments where architecture, nature, and engineering come together. From private residences and commercial spaces to large-scale developments, Layingstone creates landscapes that are beautiful, functional, sustainable, and built to last.
+                We design and build refined outdoor environments where architecture, nature, and engineering come together. From private residences and commercial spaces to large-scale developments, BRZ Constructions creates landscapes that are beautiful, functional, sustainable, and built to last.
               </p>
               <div
                 className="flex flex-col sm:flex-row gap-4"
@@ -351,27 +351,27 @@ export default function LandscapingPage() {
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
               <FadeIn>
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
-                  <span className="h-px w-8 bg-[#C6A15B]" />
+                <span className="text-[#3282B8] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
+                  <span className="h-px w-8 bg-[#3282B8]" />
                   Landscape, Engineered with Intent
                 </span>
-                <h2 className="text-section-title font-bold text-[#1F3A5F] mb-6">
+                <h2 className="text-section-title font-bold text-[#1B262C] mb-6">
                   Where Nature Meets Architecture
                 </h2>
                 <p className="text-gray-600 leading-relaxed mb-5 text-base">
                   Landscaping is more than planting trees and creating gardens. It is the thoughtful integration of land, architecture, water, materials, vegetation, lighting, circulation, and outdoor living.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-8 text-base">
-                  At Layingstone, we approach every landscape as an engineered environment. Our team combines design thinking, construction expertise, material knowledge, and horticultural understanding to create outdoor spaces that complement the architecture around them and remain functional for years to come.
+                  At BRZ Constructions, we approach every landscape as an engineered environment. Our team combines design thinking, construction expertise, material knowledge, and horticultural understanding to create outdoor spaces that complement the architecture around them and remain functional for years to come.
                 </p>
-                <div className="grid grid-cols-3 gap-4 pt-4 border-t border-gray-100">
+                <div className="grid grid-cols-3 gap-4 pt-4 border-t border-[#CBE2F2]">
                   {[
                   ['Design', 'Landscape Architecture'],
                   ['Build', 'Precision Construction'],
                   ['Sustain', 'Long-Term Care']].
                   map(([title, sub]) =>
                   <div key={title}>
-                      <div className="text-[#1F3A5F] font-bold text-sm mb-1">{title}</div>
+                      <div className="text-[#0F4C75] font-bold text-sm mb-1">{title}</div>
                       <div className="text-gray-400 text-xs leading-snug">{sub}</div>
                     </div>
                   )}
@@ -390,8 +390,8 @@ export default function LandscapingPage() {
                     
                   </div>
                   {/* Floating accent card */}
-                  <div className="absolute -bottom-6 -left-6 bg-[#1F3A5F] rounded-xl p-5 shadow-2xl max-w-[200px]">
-                    <div className="text-[#C6A15B] text-xs font-semibold tracking-widest uppercase mb-2">Our Approach</div>
+                  <div className="absolute -bottom-6 -left-6 bg-[#1B262C] rounded-xl p-5 shadow-2xl max-w-[200px]">
+                    <div className="text-[#BBE1FA] text-xs font-semibold tracking-widest uppercase mb-2">Our Approach</div>
                     <div className="text-white text-sm leading-snug">Architecture + Nature + Engineering</div>
                   </div>
                 </div>
@@ -401,15 +401,15 @@ export default function LandscapingPage() {
         </section>
 
         {/* ─── SERVICES ─────────────────────────────────────────────── */}
-        <section id="services" className="py-24 lg:py-32 bg-[#F3F3F3]">
+        <section id="services" className="py-24 lg:py-32 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <FadeIn>
               <div className="max-w-2xl mb-16">
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
-                  <span className="h-px w-8 bg-[#C6A15B]" />
+                <span className="text-[#3282B8] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
+                  <span className="h-px w-8 bg-[#3282B8]" />
                   Our Landscaping Services
                 </span>
-                <h2 className="text-section-title font-bold text-[#1F3A5F] mb-4">
+                <h2 className="text-section-title font-bold text-[#1B262C] mb-4">
                   Complete Landscape Solutions
                 </h2>
                 <p className="text-gray-500 text-base leading-relaxed">
@@ -422,10 +422,10 @@ export default function LandscapingPage() {
               {services.map((s, i) =>
               <FadeIn key={s.title} delay={i * 40}>
                   <div className="bg-white rounded-xl p-6 hover-lift card-shadow card-shadow-hover group h-full flex flex-col">
-                    <div className="text-[#1F3A5F] group-hover:text-[#C6A15B] transition-colors duration-300 mb-4">
+                    <div className="text-[#0F4C75] group-hover:text-[#3282B8] transition-colors duration-300 mb-4">
                       {s.icon}
                     </div>
-                    <h3 className="font-bold text-[#1F3A5F] text-sm mb-2 group-hover:text-[#C6A15B] transition-colors duration-300 leading-snug">
+                    <h3 className="font-bold text-[#1B262C] text-sm mb-2 group-hover:text-[#3282B8] transition-colors duration-300 leading-snug">
                       {s.title}
                     </h3>
                     <p className="text-gray-500 text-xs leading-relaxed flex-1">{s.desc}</p>
@@ -437,16 +437,16 @@ export default function LandscapingPage() {
         </section>
 
         {/* ─── DESIGN APPROACH ──────────────────────────────────────── */}
-        <section className="py-24 lg:py-32 bg-[#1F3A5F] relative overflow-hidden">
+        <section className="py-24 lg:py-32 bg-[#0F4C75] relative overflow-hidden">
           {/* Subtle background texture */}
-          <div className="absolute inset-0 opacity-5"
-          style={{ backgroundImage: 'radial-gradient(circle at 20% 50%, #C6A15B 0%, transparent 50%), radial-gradient(circle at 80% 20%, #C6A15B 0%, transparent 40%)' }} />
+          <div className="absolute inset-0 opacity-15"
+          style={{ backgroundImage: 'radial-gradient(circle at 20% 50%, #3282B8 0%, transparent 50%), radial-gradient(circle at 80% 20%, #BBE1FA 0%, transparent 40%)' }} />
           
           <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
             <FadeIn>
               <div className="max-w-2xl mb-16">
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
-                  <span className="h-px w-8 bg-[#C6A15B]" />
+                <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
+                  <span className="h-px w-8 bg-[#BBE1FA]" />
                   Our Approach
                 </span>
                 <h2 className="text-section-title font-bold text-white mb-4">
@@ -462,18 +462,18 @@ export default function LandscapingPage() {
                   <div className="relative group">
                     {/* Connector line */}
                     {i < approach.length - 1 &&
-                  <div className="hidden md:block absolute top-8 left-[calc(50%+2rem)] right-0 h-px bg-white/10 z-0" />
+                  <div className="hidden md:block absolute top-8 left-[calc(50%+2rem)] right-0 h-px bg-white/15 z-0" />
                   }
                     <div className="relative z-10 flex flex-col items-start md:items-center text-left md:text-center px-0 md:px-4 py-6 md:py-0">
-                      <div className="w-16 h-16 rounded-full border border-[#C6A15B]/40 flex items-center justify-center mb-5 group-hover:border-[#C6A15B] transition-colors duration-300 bg-[#1F3A5F]">
-                        <span className="text-[#C6A15B] font-bold text-lg tracking-tight">{step.num}</span>
+                      <div className="w-16 h-16 rounded-full border border-[#BBE1FA]/40 flex items-center justify-center mb-5 group-hover:border-[#BBE1FA] transition-colors duration-300 bg-[#1B262C]">
+                        <span className="text-[#BBE1FA] font-bold text-lg tracking-tight">{step.num}</span>
                       </div>
                       <h3 className="text-white font-bold text-base mb-2">{step.title}</h3>
-                      <p className="text-white/50 text-xs leading-relaxed">{step.desc}</p>
+                      <p className="text-white/65 text-xs leading-relaxed">{step.desc}</p>
                     </div>
                     {/* Mobile connector */}
                     {i < approach.length - 1 &&
-                  <div className="md:hidden w-px h-6 bg-white/10 ml-8 my-1" />
+                  <div className="md:hidden w-px h-6 bg-white/15 ml-8 my-1" />
                   }
                   </div>
                 </FadeIn>
@@ -482,16 +482,16 @@ export default function LandscapingPage() {
           </div>
         </section>
 
-        {/* ─── WHY LAYINGSTONE ──────────────────────────────────────── */}
+        {/* ─── WHY BRZ CONSTRUCTIONS ──────────────────────────────────────── */}
         <section className="py-24 lg:py-32 bg-white">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <FadeIn>
               <div className="max-w-2xl mb-16">
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
-                  <span className="h-px w-8 bg-[#C6A15B]" />
-                  Why Layingstone
+                <span className="text-[#3282B8] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-5">
+                  <span className="h-px w-8 bg-[#3282B8]" />
+                  Why BRZ Constructions
                 </span>
-                <h2 className="text-section-title font-bold text-[#1F3A5F] mb-4">
+                <h2 className="text-section-title font-bold text-[#1B262C] mb-4">
                   More Than Landscaping.<br />Complete Outdoor Environments.
                 </h2>
               </div>
@@ -502,16 +502,16 @@ export default function LandscapingPage() {
               {whyFeatures.map((f, i) =>
               <FadeIn key={f.title} delay={i * 60}>
                   <div className={`rounded-xl p-8 h-full flex flex-col gap-4 hover-lift transition-all duration-300 ${
-                i === 0 ? 'bg-[#1F3A5F] text-white' : i === 3 ? 'bg-[#F3F3F3]' : 'bg-[#F3F3F3]'}`
+                i === 0 ? 'bg-[#1B262C] text-white' : 'bg-[#F4F9FD]'}`
                 }>
-                    <div className={`${i === 0 ? 'text-[#C6A15B]' : 'text-[#1F3A5F]'}`}>
+                    <div className={`${i === 0 ? 'text-[#BBE1FA]' : 'text-[#0F4C75]'}`}>
                       {f.icon}
                     </div>
                     <div>
-                      <h3 className={`font-bold text-sm mb-2 tracking-wide uppercase ${i === 0 ? 'text-white' : 'text-[#1F3A5F]'}`}>
+                      <h3 className={`font-bold text-sm mb-2 tracking-wide uppercase ${i === 0 ? 'text-white' : 'text-[#1B262C]'}`}>
                         {f.title}
                       </h3>
-                      <p className={`text-sm leading-relaxed ${i === 0 ? 'text-white/60' : 'text-gray-500'}`}>
+                      <p className={`text-sm leading-relaxed ${i === 0 ? 'text-white/65' : 'text-gray-500'}`}>
                         {f.desc}
                       </p>
                     </div>
@@ -523,11 +523,11 @@ export default function LandscapingPage() {
         </section>
 
         {/* ─── LANDSCAPE ELEMENTS ───────────────────────────────────── */}
-        <section className="py-24 lg:py-32 bg-[#F3F3F3]">
+        <section className="py-24 lg:py-32 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <FadeIn>
               <div className="text-center max-w-xl mx-auto mb-16">
-                <h2 className="text-section-title font-bold text-[#1F3A5F] mb-4">
+                <h2 className="text-section-title font-bold text-[#1B262C] mb-4">
                   Every Element Has a Purpose
                 </h2>
                 <p className="text-gray-500 text-sm leading-relaxed">
@@ -547,7 +547,7 @@ export default function LandscapingPage() {
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 16vw" />
                   
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0F1E35]/80 via-transparent to-transparent" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/85 via-transparent to-transparent" />
                     <div className="absolute bottom-0 left-0 right-0 p-3">
                       <span className="text-white text-xs font-semibold leading-tight block">{el.label}</span>
                     </div>
@@ -563,7 +563,7 @@ export default function LandscapingPage() {
           <div className="max-w-7xl mx-auto px-6 lg:px-12">
             <FadeIn>
               <div className="text-center max-w-xl mx-auto mb-16">
-                <h2 className="text-section-title font-bold text-[#1F3A5F] mb-4">
+                <h2 className="text-section-title font-bold text-[#1B262C] mb-4">
                   Landscapes for Every Kind of Space
                 </h2>
               </div>
@@ -580,16 +580,16 @@ export default function LandscapingPage() {
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
                     sizes="(max-width: 1024px) 100vw, 50vw" />
                   
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0F1E35]/90 via-[#0F1E35]/40 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/90 via-[#0F4C75]/45 to-transparent" />
                   <div className="relative z-10 p-10">
-                    <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase mb-3 block">Residential</span>
+                    <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.2em] uppercase mb-3 block">Residential</span>
                     <h3 className="text-white text-2xl md:text-3xl font-bold mb-4 leading-tight">
                       Residential Landscaping
                     </h3>
-                    <p className="text-white/70 text-sm leading-relaxed mb-6 max-w-md">
+                    <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-md">
                       Create private outdoor environments that extend the character of the home beyond its walls. From entrance landscapes and courtyards to gardens, terraces, lawns, outdoor seating, and recreational spaces, every element is designed for comfort, beauty, and everyday living.
                     </p>
-                    <Link href="/contact" className="inline-flex items-center gap-2 text-[#C6A15B] text-sm font-semibold hover:gap-4 transition-all duration-300">
+                    <Link href="/contact" className="inline-flex items-center gap-2 text-[#BBE1FA] text-sm font-semibold hover:gap-4 transition-all duration-300">
                       Explore Residential Landscaping
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -609,16 +609,16 @@ export default function LandscapingPage() {
                     className="object-cover group-hover:scale-105 transition-transform duration-700"
                     sizes="(max-width: 1024px) 100vw, 50vw" />
                   
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0F1E35]/90 via-[#0F1E35]/40 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/90 via-[#0F4C75]/45 to-transparent" />
                   <div className="relative z-10 p-10">
-                    <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase mb-3 block">Commercial</span>
+                    <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.2em] uppercase mb-3 block">Commercial</span>
                     <h3 className="text-white text-2xl md:text-3xl font-bold mb-4 leading-tight">
                       Commercial Landscaping
                     </h3>
-                    <p className="text-white/70 text-sm leading-relaxed mb-6 max-w-md">
+                    <p className="text-white/75 text-sm leading-relaxed mb-6 max-w-md">
                       Create sophisticated outdoor environments that enhance workplaces, commercial developments, hospitality spaces, institutions, and public-facing environments. Our landscapes are designed to improve visual identity, usability, comfort, and the overall experience of the space.
                     </p>
-                    <Link href="/contact" className="inline-flex items-center gap-2 text-[#C6A15B] text-sm font-semibold hover:gap-4 transition-all duration-300">
+                    <Link href="/contact" className="inline-flex items-center gap-2 text-[#BBE1FA] text-sm font-semibold hover:gap-4 transition-all duration-300">
                       Explore Commercial Landscaping
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                         <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -640,25 +640,25 @@ export default function LandscapingPage() {
             className="object-cover"
             sizes="100vw" />
           
-          <div className="absolute inset-0 bg-[#0F1E35]/75" />
+          <div className="absolute inset-0 bg-[#1B262C]/80" />
           <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12">
             <div className="max-w-2xl">
               <FadeIn>
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-6">
-                  <span className="h-px w-8 bg-[#C6A15B]" />
+                <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.2em] uppercase flex items-center gap-3 mb-6">
+                  <span className="h-px w-8 bg-[#BBE1FA]" />
                   Designing for Tomorrow
                 </span>
                 <h2 className="text-section-title font-bold text-white mb-6">
                   Beautiful Landscapes.<br />Responsible Choices.
                 </h2>
-                <p className="text-white/70 text-base leading-relaxed mb-10">
+                <p className="text-white/75 text-base leading-relaxed mb-10">
                   We believe great landscaping should work in harmony with its environment. Our approach considers water efficiency, appropriate plant selection, soil health, irrigation planning, durable materials, and long-term maintenance to create landscapes that remain beautiful while using resources responsibly.
                 </p>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
                   {['Water Efficiency', 'Appropriate Planting', 'Soil Health', 'Durable Materials', 'Irrigation Planning', 'Long-Term Maintenance'].map((item) =>
                   <div key={item} className="flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#C6A15B] flex-shrink-0" />
-                      <span className="text-white/70 text-sm">{item}</span>
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#BBE1FA] flex-shrink-0" />
+                      <span className="text-white/75 text-sm">{item}</span>
                     </div>
                   )}
                 </div>
@@ -668,16 +668,16 @@ export default function LandscapingPage() {
         </section>
 
         {/* ─── CTA ──────────────────────────────────────────────────── */}
-        <section className="py-24 lg:py-32 bg-[#1F3A5F] relative overflow-hidden">
-          <div className="absolute inset-0 opacity-10"
-          style={{ backgroundImage: 'radial-gradient(ellipse at 10% 90%, #C6A15B 0%, transparent 50%), radial-gradient(ellipse at 90% 10%, #C6A15B 0%, transparent 40%)' }} />
+        <section className="py-24 lg:py-32 bg-[#0F4C75] relative overflow-hidden">
+          <div className="absolute inset-0 opacity-15"
+          style={{ backgroundImage: 'radial-gradient(ellipse at 10% 90%, #3282B8 0%, transparent 50%), radial-gradient(ellipse at 90% 10%, #BBE1FA 0%, transparent 40%)' }} />
           
           <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
             <FadeIn>
-              <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase flex items-center justify-center gap-3 mb-6">
-                <span className="h-px w-8 bg-[#C6A15B]" />
+              <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.2em] uppercase flex items-center justify-center gap-3 mb-6">
+                <span className="h-px w-8 bg-[#BBE1FA]" />
                 Get Started
-                <span className="h-px w-8 bg-[#C6A15B]" />
+                <span className="h-px w-8 bg-[#BBE1FA]" />
               </span>
               <h2 className="text-section-title font-bold text-white mb-5">
                 Let&apos;s Engineer Your Landscape

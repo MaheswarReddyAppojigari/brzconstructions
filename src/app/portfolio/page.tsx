@@ -76,28 +76,28 @@ export default function PortfolioPage() {
       <Header />
       <main>
         {/* Hero */}
-        <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden bg-[#1F3A5F]">
-          <div className="absolute inset-0 bg-gradient-to-br from-[#1F3A5F] via-[#162d4a] to-[#0d1f33]" />
-          <div className="absolute inset-0 opacity-10"
-            style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #D4AF37 0%, transparent 60%)' }}
+        <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden bg-[#1B262C]">
+          <div className="absolute inset-0 bg-gradient-to-br from-[#1B262C] via-[#0F4C75] to-[#1B262C]" />
+          <div className="absolute inset-0 opacity-15"
+            style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #3282B8 0%, transparent 60%)' }}
           />
           <div className="relative z-10 text-center px-4 max-w-3xl mx-auto pt-28 pb-16">
-            <div className="inline-flex items-center gap-2 bg-[#D4AF37]/20 border border-[#D4AF37]/30 rounded-full px-4 py-1.5 mb-6">
-              <span className="w-2 h-2 rounded-full bg-[#D4AF37] animate-pulse" />
-              <span className="text-[#D4AF37] text-sm font-medium">Our Portfolio</span>
+            <div className="inline-flex items-center gap-2 bg-[#BBE1FA]/15 border border-[#BBE1FA]/30 rounded-full px-4 py-1.5 mb-6">
+              <span className="w-2 h-2 rounded-full bg-[#BBE1FA] animate-pulse" />
+              <span className="text-[#BBE1FA] text-sm font-medium">Our Portfolio</span>
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
               Projects That Define
-              <span className="block text-[#D4AF37]">Our Legacy</span>
+              <span className="block text-[#BBE1FA]">Our Legacy</span>
             </h1>
-            <p className="text-white/70 text-lg">
+            <p className="text-white/75 text-lg">
               500+ completed projects across residential, commercial, interiors, sports, and landscaping — each a testament to our commitment to quality.
             </p>
           </div>
         </section>
 
         {/* Portfolio Section */}
-        <section className="py-16 bg-[#F3F3F3]">
+        <section className="py-16 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {/* Search & Filters */}
             <div className="mb-10 space-y-6">
@@ -109,7 +109,7 @@ export default function PortfolioPage() {
                     placeholder="Search projects by name, location, or category..."
                     value={search}
                     onChange={handleSearch}
-                    className="w-full pl-12 pr-4 py-3 bg-white border border-gray-200 rounded-xl text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#D4AF37] focus:ring-1 focus:ring-[#D4AF37]"
+                    className="w-full pl-12 pr-4 py-3 bg-white border border-[#CBE2F2] rounded-xl text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#3282B8] focus:ring-1 focus:ring-[#3282B8]"
                   />
                   <span className="absolute left-4 top-1/2 -translate-y-1/2 text-gray-400">🔍</span>
                 </div>
@@ -123,12 +123,12 @@ export default function PortfolioPage() {
                     onClick={() => handleFilter(cat)}
                     className={`px-4 py-2 rounded-full text-sm font-medium transition-all duration-200 ${
                       activeCategory === cat
-                        ? 'bg-[#1F3A5F] text-white shadow-md'
-                        : 'bg-white text-gray-600 hover:bg-[#1F3A5F] hover:text-white border border-gray-200'
+                        ? 'bg-[#0F4C75] text-white shadow-md'
+                        : 'bg-white text-gray-600 hover:bg-[#0F4C75] hover:text-white border border-[#CBE2F2]'
                     }`}
                   >
                     {cat}
-                    <span className={`ml-1.5 text-xs ${activeCategory === cat ? 'text-[#D4AF37]' : 'text-gray-400'}`}>
+                    <span className={`ml-1.5 text-xs ${activeCategory === cat ? 'text-[#BBE1FA]' : 'text-gray-400'}`}>
                       ({cat === 'All' ? projects.length : projects.filter(p => p.category === cat).length})
                     </span>
                   </button>
@@ -153,10 +153,10 @@ export default function PortfolioPage() {
                     onClick={() => setLightbox(project)}
                   >
                     {/* Image Placeholder */}
-                    <div className="relative h-52 bg-gradient-to-br from-[#1F3A5F] to-[#162d4a] flex items-center justify-center overflow-hidden">
+                    <div className="relative h-52 bg-gradient-to-br from-[#1B262C] to-[#0F4C75] flex items-center justify-center overflow-hidden">
                       <span className="text-6xl opacity-30 group-hover:opacity-50 transition-opacity group-hover:scale-110 transition-transform duration-500">{project.emoji}</span>
                       {project.featured && (
-                        <div className="absolute top-3 left-3 bg-[#D4AF37] text-[#1F3A5F] text-xs font-bold px-2 py-1 rounded-full">
+                        <div className="absolute top-3 left-3 bg-[#BBE1FA] text-[#1B262C] text-xs font-bold px-2 py-1 rounded-full">
                           Featured
                         </div>
                       )}
@@ -167,14 +167,14 @@ export default function PortfolioPage() {
 
                     {/* Content */}
                     <div className="p-6">
-                      <h3 className="font-bold text-[#1F3A5F] mb-2 group-hover:text-[#D4AF37] transition-colors">{project.name}</h3>
+                      <h3 className="font-bold text-[#1B262C] mb-2 group-hover:text-[#3282B8] transition-colors">{project.name}</h3>
                       <p className="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">{project.desc}</p>
                       <div className="flex flex-wrap gap-3 text-xs text-gray-400 mb-4">
                         <span className="flex items-center gap-1">📍 {project.location}</span>
                         <span className="flex items-center gap-1">📅 {project.year}</span>
                         <span className="flex items-center gap-1">📐 {project.area}</span>
                       </div>
-                      <button className="text-[#1F3A5F] text-sm font-semibold hover:text-[#D4AF37] transition-colors flex items-center gap-1">
+                      <button className="text-[#0F4C75] text-sm font-semibold hover:text-[#3282B8] transition-colors flex items-center gap-1">
                         View Details →
                       </button>
                     </div>
@@ -184,7 +184,7 @@ export default function PortfolioPage() {
             ) : (
               <div className="text-center py-20">
                 <div className="text-5xl mb-4">🔍</div>
-                <h3 className="text-xl font-bold text-[#1F3A5F] mb-2">No projects found</h3>
+                <h3 className="text-xl font-bold text-[#1B262C] mb-2">No projects found</h3>
                 <p className="text-gray-500">Try adjusting your search or filter criteria.</p>
               </div>
             )}
@@ -195,7 +195,7 @@ export default function PortfolioPage() {
                 <button
                   onClick={() => setPage(Math.max(1, page - 1))}
                   disabled={page === 1}
-                  className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium text-gray-600 hover:bg-[#1F3A5F] hover:text-white hover:border-[#1F3A5F] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+                  className="px-4 py-2 rounded-lg border border-[#CBE2F2] text-sm font-medium text-gray-600 hover:bg-[#0F4C75] hover:text-white hover:border-[#0F4C75] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
                 >
                   ← Prev
                 </button>
@@ -204,7 +204,7 @@ export default function PortfolioPage() {
                     key={p}
                     onClick={() => setPage(p)}
                     className={`w-10 h-10 rounded-lg text-sm font-medium transition-colors ${
-                      page === p ? 'bg-[#1F3A5F] text-white' : 'border border-gray-200 text-gray-600 hover:bg-[#1F3A5F] hover:text-white hover:border-[#1F3A5F]'
+                      page === p ? 'bg-[#0F4C75] text-white' : 'border border-[#CBE2F2] text-gray-600 hover:bg-[#0F4C75] hover:text-white hover:border-[#0F4C75]'
                     }`}
                   >
                     {p}
@@ -213,7 +213,7 @@ export default function PortfolioPage() {
                 <button
                   onClick={() => setPage(Math.min(totalPages, page + 1))}
                   disabled={page === totalPages}
-                  className="px-4 py-2 rounded-lg border border-gray-200 text-sm font-medium text-gray-600 hover:bg-[#1F3A5F] hover:text-white hover:border-[#1F3A5F] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
+                  className="px-4 py-2 rounded-lg border border-[#CBE2F2] text-sm font-medium text-gray-600 hover:bg-[#0F4C75] hover:text-white hover:border-[#0F4C75] disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
                 >
                   Next →
                 </button>
@@ -223,12 +223,12 @@ export default function PortfolioPage() {
         </section>
 
         {/* CTA */}
-        <section className="py-20 bg-gradient-to-r from-[#1F3A5F] to-[#162d4a]">
+        <section className="py-20 bg-gradient-to-r from-[#1B262C] to-[#0F4C75]">
           <div className="max-w-4xl mx-auto px-4 text-center">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Your Project Could Be Next</h2>
-            <p className="text-white/70 text-lg mb-10">Join 500+ satisfied clients who trusted LayingStone to build their vision.</p>
+            <p className="text-white/75 text-lg mb-10">Join 500+ satisfied clients who trusted BRZ Constructions to build their vision.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="bg-[#D4AF37] text-[#1F3A5F] font-semibold px-8 py-4 rounded-xl hover:bg-[#c9a430] transition-colors">
+              <Link href="/contact" className="bg-[#3282B8] text-white font-semibold px-8 py-4 rounded-xl hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors">
                 Start Your Project
               </Link>
               <Link href="/residential-construction" className="border border-white/30 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors">
@@ -249,7 +249,7 @@ export default function PortfolioPage() {
             className="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="h-56 bg-gradient-to-br from-[#1F3A5F] to-[#162d4a] flex items-center justify-center relative">
+            <div className="h-56 bg-gradient-to-br from-[#1B262C] to-[#0F4C75] flex items-center justify-center relative">
               <span className="text-8xl opacity-40">{lightbox.emoji}</span>
               <div className="absolute top-4 right-4">
                 <button
@@ -260,29 +260,29 @@ export default function PortfolioPage() {
                 </button>
               </div>
               {lightbox.featured && (
-                <div className="absolute top-4 left-4 bg-[#D4AF37] text-[#1F3A5F] text-xs font-bold px-3 py-1 rounded-full">
+                <div className="absolute top-4 left-4 bg-[#BBE1FA] text-[#1B262C] text-xs font-bold px-3 py-1 rounded-full">
                   Featured Project
                 </div>
               )}
             </div>
             <div className="p-8">
-              <div className="inline-block bg-[#D4AF37]/10 text-[#D4AF37] text-xs font-semibold px-3 py-1 rounded-full mb-3">
+              <div className="inline-block bg-[#3282B8]/10 text-[#0F4C75] text-xs font-semibold px-3 py-1 rounded-full mb-3">
                 {lightbox.category}
               </div>
-              <h3 className="text-xl font-bold text-[#1F3A5F] mb-3">{lightbox.name}</h3>
+              <h3 className="text-xl font-bold text-[#1B262C] mb-3">{lightbox.name}</h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-5">{lightbox.desc}</p>
               <div className="grid grid-cols-3 gap-4 mb-6">
                 {[['📍', 'Location', lightbox.location], ['📅', 'Year', lightbox.year], ['📐', 'Area', lightbox.area]].map(([icon, label, value]) => (
-                  <div key={label} className="text-center p-3 bg-[#F3F3F3] rounded-xl">
+                  <div key={label} className="text-center p-3 bg-[#F4F9FD] rounded-xl">
                     <div className="text-lg mb-1">{icon}</div>
                     <div className="text-xs text-gray-400">{label}</div>
-                    <div className="text-sm font-semibold text-[#1F3A5F]">{value}</div>
+                    <div className="text-sm font-semibold text-[#1B262C]">{value}</div>
                   </div>
                 ))}
               </div>
               <Link
                 href="/contact"
-                className="w-full bg-[#1F3A5F] text-white font-semibold py-3 rounded-xl hover:bg-[#162d4a] transition-colors text-center block"
+                className="w-full bg-[#0F4C75] text-white font-semibold py-3 rounded-xl hover:bg-[#3282B8] transition-colors text-center block"
                 onClick={() => setLightbox(null)}
               >
                 Enquire About Similar Project

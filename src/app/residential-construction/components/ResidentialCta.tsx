@@ -23,7 +23,7 @@ export default function ResidentialCta() {
     <section className="relative py-20 overflow-hidden" aria-labelledby="res-cta-heading" ref={ref}>
       <div className="absolute inset-0 navy-gradient" />
       <div className="grain-overlay absolute inset-0 opacity-[0.03] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(212,175,55,0.15)_0%,transparent_65%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(187,225,250,0.16)_0%,transparent_65%)]" />
       <div
         className={`relative z-10 max-w-4xl mx-auto container-pad text-center transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
       >
@@ -51,7 +51,7 @@ export default function ResidentialCta() {
             { value: '0', label: 'Hidden Charges' },
           ]?.map((item) => (
             <div key={item?.label} className="text-center">
-              <p className="text-2xl font-bold text-accent">{item?.value}</p>
+              <p className="text-2xl font-bold text-[#BBE1FA]">{item?.value}</p>
               <p className="text-white/50 text-xs">{item?.label}</p>
             </div>
           ))}

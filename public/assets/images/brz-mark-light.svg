@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="BRZ Constructions Mark">
+  <g transform="translate(4, 4)">
+    <!-- Outer architectural hexagon -->
+    <path d="M28 2L52 15.5V42.5L28 56L4 42.5V15.5L28 2Z" fill="#0F4C75" stroke="#BBE1FA" stroke-width="2"/>
+    <!-- Right depth facet -->
+    <path d="M28 4L50 16.5V41.5L28 54V4Z" fill="#1B262C" fill-opacity="0.45"/>
+    <!-- Geometric B structural emblem -->
+    <path d="M16 17.5H29.5C34.2 17.5 37.5 20.1 37.5 24C37.5 26.4 36 28.2 33.7 29C36.6 29.8 38.5 32 38.5 35C38.5 39.2 34.8 42 29.8 42H16V17.5Z" fill="#3282B8"/>
+    <path d="M21.5 22V27.2H28.8C30.8 27.2 32 26.2 32 24.6C32 23 30.8 22 28.8 22H21.5Z" fill="#BBE1FA"/>
+    <path d="M21.5 31.4V37.3H29.3C31.5 37.3 32.9 36.2 32.9 34.3C32.9 32.5 31.5 31.4 29.3 31.4H21.5Z" fill="#FFFFFF"/>
+    <!-- Top chevron highlight -->
+    <path d="M28 2L52 15.5L47.8 17.9L28 6.8L8.2 17.9L4 15.5L28 2Z" fill="#BBE1FA"/>
+  </g>
+</svg>

@@ -15,13 +15,13 @@ import FaqSection from '@/app/components/FaqSection';
 import CtaSection from '@/app/components/CtaSection';
 
 export const metadata: Metadata = {
-  title: 'LayingStone — Premium Construction Company in India',
-  description: 'LayingStone delivers premium residential, commercial and infrastructure construction services across India. Transparent pricing, branded materials, and turnkey solutions.',
-  alternates: { canonical: 'https://layingstone.in' },
+  title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
+  description: 'BRZ Constructions delivers end-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India. Transparent pricing, branded materials, and turnkey solutions.',
+  alternates: { canonical: 'https://brzconstructions.in' },
   openGraph: {
-    title: 'LayingStone — Premium Construction Company in India',
-    description: 'Premium residential, commercial and infrastructure construction across India.',
-    url: 'https://layingstone.in',
+    title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
+    description: 'End-to-end residential, commercial, interior, sports infrastructure, and landscaping across India.',
+    url: 'https://brzconstructions.in',
     images: [{ url: '/assets/images/app_logo.png', width: 1200, height: 630 }],
   },
 };

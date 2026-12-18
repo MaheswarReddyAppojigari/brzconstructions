@@ -30,7 +30,7 @@ export default function FeatureHighlights() {
       <div className="max-w-7xl mx-auto container-pad">
         <div className={`text-center mb-14 transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="accent-line mx-auto mb-4" />
-          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">The LayingStone Advantage</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">The BRZ Advantage</p>
           <h2 id="features-heading" className="text-section-title font-bold text-foreground">
             Why Clients Choose Us
           </h2>

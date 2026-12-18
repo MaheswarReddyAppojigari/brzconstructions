@@ -9,7 +9,7 @@ export const homeFaqs: FAQ[] = [
   {
     id: '1',
     question: 'What areas do you serve across India?',
-    answer: 'LayingStone currently operates across major cities including Bangalore, Chennai, Hyderabad, Pune, Mumbai, Delhi NCR, and Coimbatore. We are rapidly expanding to Tier-2 cities as well.',
+    answer: 'BRZ Constructions currently operates across major cities including Bangalore, Chennai, Hyderabad, Pune, Mumbai, Delhi NCR, and Coimbatore. We are rapidly expanding to Tier-2 cities as well.',
     category: 'general',
   },
   {
@@ -27,7 +27,7 @@ export const homeFaqs: FAQ[] = [
   {
     id: '4',
     question: 'Are there any hidden charges?',
-    answer: 'Absolutely not. LayingStone operates on complete transparency. Your package price covers everything listed in the inclusions. Any exclusions (like government fees) are clearly communicated upfront.',
+    answer: 'Absolutely not. BRZ Constructions operates on complete transparency. Your package price covers everything listed in the inclusions. Any exclusions (like government fees) are clearly communicated upfront.',
     category: 'pricing',
   },
   {

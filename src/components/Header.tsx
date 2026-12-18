@@ -78,7 +78,7 @@ function DesktopDropdown({
         >
           <Link
             href={item.href}
-            className="flex items-center justify-between px-4 py-3 text-sm text-[#1F3A5F] hover:bg-[#F3F3F3] hover:text-[#D4AF37] transition-colors font-medium"
+            className="flex items-center justify-between px-4 py-3 text-sm text-[#1B262C] hover:bg-[#EBF5FC] hover:text-[#3282B8] transition-colors font-medium"
           >
             {item.label}
             {item.children && <ChevronDownIcon className="w-4 h-4 -rotate-90 flex-shrink-0" />}
@@ -96,7 +96,7 @@ function DesktopDropdown({
                 <Link
                   key={sub.label}
                   href={sub.href}
-                  className="block px-4 py-3 text-sm text-[#1F3A5F] hover:bg-[#F3F3F3] hover:text-[#D4AF37] transition-colors font-medium"
+                  className="block px-4 py-3 text-sm text-[#1B262C] hover:bg-[#EBF5FC] hover:text-[#3282B8] transition-colors font-medium"
                 >
                   {sub.label}
                 </Link>
@@ -118,19 +118,19 @@ function MobileNavItem({ item, depth = 0, onClose }: { item: NavItemType; depth?
           <Link
             href={item.href}
             onClick={onClose}
-            className={`flex-1 py-3 text-sm font-medium text-[#1F3A5F] hover:text-[#D4AF37] transition-colors ${depth > 0 ? 'pl-4' : ''}`}
+            className={`flex-1 py-3 text-sm font-medium text-[#1B262C] hover:text-[#3282B8] transition-colors ${depth > 0 ? 'pl-4' : ''}`}
           >
             {item.label}
           </Link>
         ) : (
-          <span className={`flex-1 py-3 text-sm font-medium text-[#1F3A5F] ${depth > 0 ? 'pl-4' : ''}`}>
+          <span className={`flex-1 py-3 text-sm font-medium text-[#1B262C] ${depth > 0 ? 'pl-4' : ''}`}>
             {item.label}
           </span>
         )}
         {item.children && (
           <button
             onClick={() => setOpen(!open)}
-            className="p-2 text-gray-400 hover:text-[#D4AF37] transition-colors"
+            className="p-2 text-gray-400 hover:text-[#3282B8] transition-colors"
             aria-label="Toggle submenu"
           >
             <ChevronDownIcon className={`w-4 h-4 transition-transform duration-200 ${open ? 'rotate-180' : ''}`} />
@@ -141,7 +141,7 @@ function MobileNavItem({ item, depth = 0, onClose }: { item: NavItemType; depth?
         <div
           className={`overflow-hidden transition-all duration-300 ${open ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0'}`}
         >
-          <div className="border-l-2 border-[#D4AF37]/30 ml-4">
+          <div className="border-l-2 border-[#3282B8]/30 ml-4">
             {item.children.map((child) => (
               <MobileNavItem key={child.label} item={child} depth={depth + 1} onClose={onClose} />
             ))}
@@ -167,12 +167,12 @@ export default function Header() {
   };
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-[#CBE2F2]/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           {/* Logo */}
           <Link href="/" className="flex items-center flex-shrink-0">
-            <AppLogo size={104} />
+            <AppLogo variant="full" size={44} />
           </Link>
 
           {/* Desktop Nav */}
@@ -186,7 +186,7 @@ export default function Header() {
               >
                 <Link
                   href={item.href}
-                  className="flex items-center gap-1 px-3 py-2 text-base font-medium rounded-lg transition-colors text-[#1F3A5F] hover:text-[#D4AF37] hover:bg-[#F3F3F3]"
+                  className="flex items-center gap-1 px-3 py-2 text-base font-medium rounded-lg transition-colors text-[#1B262C] hover:text-[#0F4C75] hover:bg-[#EBF5FC]"
                 >
                   {item.label}
                   {item.children && (
@@ -210,7 +210,7 @@ export default function Header() {
           {/* Mobile Toggle */}
           <button
             onClick={() => setMobileOpen(!mobileOpen)}
-            className="lg:hidden p-2 rounded-lg transition-colors text-[#1F3A5F]"
+            className="lg:hidden p-2 rounded-lg transition-colors text-[#1B262C]"
             aria-label="Toggle mobile menu"
           >
             {mobileOpen ? <XMarkIcon className="w-6 h-6" /> : <Bars3Icon className="w-6 h-6" />}

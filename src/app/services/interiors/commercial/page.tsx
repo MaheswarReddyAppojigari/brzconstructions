@@ -158,7 +158,7 @@ const portfolioProjects = [
 const faqs = [
 {
   q: 'Do you provide turnkey commercial interiors?',
-  a: 'Yes. LayingStone manages the complete commercial interior journey — from concept design through to final handover. This includes civil modifications, MEP coordination, flooring, ceilings, partitions, joinery, furniture, lighting, branding elements, and final snagging.'
+  a: 'Yes. BRZ Constructions manages the complete commercial interior journey — from concept design through to final handover. This includes civil modifications, MEP coordination, flooring, ceilings, partitions, joinery, furniture, lighting, branding elements, and final snagging.'
 },
 {
   q: 'Do you handle design and execution?',
@@ -202,29 +202,29 @@ export default function CommercialInteriorsPage() {
   return (
     <>
       <Header />
-      <main className="bg-[#F3F3F3]">
+      <main className="bg-[#F4F9FD]">
 
         {/* ── HERO ── */}
         <section className="relative min-h-screen flex items-end overflow-hidden">
           <div className="absolute inset-0">
             <Image
               src="https://img.rocket.new/generatedImages/rocket_gen_img_14f25d44c-1777383205674.png"
-              alt="Premium commercial office interior — LayingStone commercial interiors"
+              alt="Premium commercial office interior — BRZ Constructions commercial interiors"
               fill
               className="object-cover"
               priority
               sizes="100vw" />
             
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0d1f33]/90 via-[#1F3A5F]/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/92 via-[#0F4C75]/45 to-transparent" />
           </div>
           <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-40">
             <div className="max-w-3xl">
-              <span className="inline-block text-[#C6A15B] text-sm font-semibold tracking-[0.2em] uppercase mb-4">
-                LayingStone — Commercial Interiors
+              <span className="inline-block text-[#BBE1FA] text-sm font-semibold tracking-[0.2em] uppercase mb-4">
+                BRZ Constructions — Commercial Interiors
               </span>
               <h1 className="text-5xl md:text-7xl font-bold text-white leading-[1.05] mb-6">
                 Commercial<br />
-                <span className="text-[#C6A15B]">Interiors</span>
+                <span className="text-[#BBE1FA]">Interiors</span>
               </h1>
               <p className="text-white/75 text-lg md:text-xl leading-relaxed mb-10 max-w-xl">
                 High-performance workspaces and commercial environments — designed with strategic space planning, premium execution, and complete turnkey delivery for businesses that demand excellence.
@@ -232,7 +232,7 @@ export default function CommercialInteriorsPage() {
               <div className="flex flex-wrap gap-4">
                 <Link
                   href="/contact"
-                  className="bg-[#C6A15B] text-white font-semibold px-8 py-4 hover:bg-[#b8924d] transition-colors duration-300 tracking-wide">
+                  className="bg-[#3282B8] text-white font-semibold px-8 py-4 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors duration-300 tracking-wide">
                   
                   Discuss Your Project
                 </Link>
@@ -252,16 +252,16 @@ export default function CommercialInteriorsPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-12 gap-16 items-center">
               <div className="lg:col-span-6">
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Our Approach</span>
-                <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 mb-8 leading-tight">
+                <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Our Approach</span>
+                <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 mb-8 leading-tight">
                   Spaces That Work<br />as Hard as You Do
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-12 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-600 leading-relaxed mb-6 text-lg">
                   Commercial interiors are not simply about aesthetics — they are strategic business assets. A well-designed workspace improves productivity, communicates brand values, and shapes the experience of every employee, client, and visitor who enters.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-6">
-                  LayingStone approaches commercial interior projects with the same rigour as architectural commissions. We integrate space planning, brand strategy, material selection, and complete execution under one team — delivering environments that are functional, durable, and visually compelling.
+                  BRZ Constructions approaches commercial interior projects with the same rigour as architectural commissions. We integrate space planning, brand strategy, material selection, and complete execution under one team — delivering environments that are functional, durable, and visually compelling.
                 </p>
                 <p className="text-gray-600 leading-relaxed">
                   From a single-floor office fit-out to a multi-site retail rollout, our project management system ensures consistent quality, on-time delivery, and transparent communication throughout.
@@ -272,7 +272,7 @@ export default function CommercialInteriorsPage() {
                   <div className="relative aspect-[3/4] overflow-hidden">
                     <Image
                       src="https://img.rocket.new/generatedImages/rocket_gen_img_15234a62f-1772115741960.png"
-                      alt="Premium corporate office reception area by LayingStone"
+                      alt="Premium corporate office reception area by BRZ Constructions"
                       fill
                       className="object-cover"
                       sizes="(max-width: 768px) 50vw, 300px" />
@@ -305,11 +305,11 @@ export default function CommercialInteriorsPage() {
         </section>
 
         {/* ── COMMERCIAL SERVICES ── */}
-        <section className="py-24 bg-[#F3F3F3]">
+        <section className="py-24 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">What We Do</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">What We Do</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Commercial Interior<br />Services
               </h2>
             </div>
@@ -329,7 +329,7 @@ export default function CommercialInteriorsPage() {
                   
                   </div>
                   <div className="p-4">
-                    <h3 className="font-bold text-[#1F3A5F] text-sm">{service?.title}</h3>
+                    <h3 className="font-bold text-[#1B262C] text-sm">{service?.title}</h3>
                   </div>
                 </div>
               )}
@@ -342,11 +342,11 @@ export default function CommercialInteriorsPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-start">
               <div className="lg:sticky lg:top-28">
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Strategic Design</span>
-                <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 mb-6 leading-tight">
+                <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Strategic Design</span>
+                <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 mb-6 leading-tight">
                   Commercial<br />Space Planning
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-12 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-600 leading-relaxed mb-6">
                   Effective commercial space planning is the foundation of a high-performing workplace. Before any design decisions are made, we analyse your operational requirements, team structure, and growth plans to create a spatial strategy that supports your business.
                 </p>
@@ -362,10 +362,10 @@ export default function CommercialInteriorsPage() {
               </div>
               <div className="grid grid-cols-1 gap-3">
                 {spacePlanningItems?.map((item) =>
-                <div key={item?.title} className="flex gap-5 p-5 bg-[#F3F3F3] hover:bg-[#eaeaea] transition-colors duration-300">
-                    <div className="w-1 bg-[#C6A15B] flex-shrink-0 self-stretch" />
+                <div key={item?.title} className="flex gap-5 p-5 bg-[#F4F9FD] hover:bg-[#EBF5FC] transition-colors duration-300">
+                    <div className="w-1 bg-[#3282B8] flex-shrink-0 self-stretch" />
                     <div>
-                      <h4 className="font-bold text-[#1F3A5F] text-sm mb-1">{item?.title}</h4>
+                      <h4 className="font-bold text-[#1B262C] text-sm mb-1">{item?.title}</h4>
                       <p className="text-gray-500 text-sm leading-relaxed">{item?.desc}</p>
                     </div>
                   </div>
@@ -376,29 +376,29 @@ export default function CommercialInteriorsPage() {
         </section>
 
         {/* ── TURNKEY EXECUTION ── */}
-        <section className="py-24 bg-[#1F3A5F]">
+        <section className="py-24 bg-[#1B262C]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-start">
               <div className="lg:sticky lg:top-28">
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Complete Delivery</span>
+                <span className="text-[#BBE1FA] font-semibold text-sm uppercase tracking-[0.2em]">Complete Delivery</span>
                 <h2 className="text-4xl md:text-5xl font-bold text-white mt-4 mb-6 leading-tight">
                   Commercial Turnkey<br />Execution
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
-                <p className="text-white/70 leading-relaxed mb-4">
-                  LayingStone manages the complete commercial interior execution — from design coordination and civil modifications to furniture installation and final handover. Every trade is managed under one team, ensuring seamless coordination and consistent quality.
+                <div className="w-12 h-0.5 bg-[#BBE1FA] mb-8" />
+                <p className="text-white/75 leading-relaxed mb-4">
+                  BRZ Constructions manages the complete commercial interior execution — from design coordination and civil modifications to furniture installation and final handover. Every trade is managed under one team, ensuring seamless coordination and consistent quality.
                 </p>
-                <p className="text-white/70 leading-relaxed">
+                <p className="text-white/75 leading-relaxed">
                   Our turnkey approach eliminates the complexity of managing multiple contractors, vendors, and timelines — giving you a single point of accountability for the entire project.
                 </p>
               </div>
               <div className="grid grid-cols-1 gap-3">
                 {turnkeyExecution?.map((step) =>
                 <div key={step?.num} className="flex items-center gap-5 bg-white/5 border border-white/10 px-6 py-4 hover:bg-white/10 transition-colors duration-300">
-                    <span className="text-[#C6A15B] font-bold text-sm w-8 flex-shrink-0">{step?.num}</span>
+                    <span className="text-[#BBE1FA] font-bold text-sm w-8 flex-shrink-0">{step?.num}</span>
                     <div>
                       <span className="font-semibold text-white text-sm">{step?.title}</span>
-                      <span className="text-white/50 text-sm"> — {step?.desc}</span>
+                      <span className="text-white/55 text-sm"> — {step?.desc}</span>
                     </div>
                   </div>
                 )}
@@ -408,22 +408,22 @@ export default function CommercialInteriorsPage() {
         </section>
 
         {/* ── PROCUREMENT & EXECUTION ADVANTAGE ── */}
-        <section className="py-24 bg-[#F3F3F3]">
+        <section className="py-24 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Our Advantage</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Our Advantage</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Procurement &<br />Execution Advantage
               </h2>
               <p className="text-gray-500 mt-4 max-w-xl mx-auto">
-                LayingStone's integrated procurement and execution capability means fewer delays, consistent quality, and a single team managing your entire project.
+                BRZ Constructions&apos; integrated procurement and execution capability means fewer delays, consistent quality, and a single team managing your entire project.
               </p>
             </div>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {procurementAdvantages?.map((item) =>
               <div key={item?.title} className="bg-white p-8 hover:shadow-lg transition-shadow duration-300 group">
-                  <div className="w-10 h-0.5 bg-[#C6A15B] mb-6" />
-                  <h3 className="font-bold text-[#1F3A5F] mb-3">{item?.title}</h3>
+                  <div className="w-10 h-0.5 bg-[#3282B8] mb-6" />
+                  <h3 className="font-bold text-[#1B262C] mb-3">{item?.title}</h3>
                   <p className="text-gray-500 text-sm leading-relaxed">{item?.desc}</p>
                 </div>
               )}
@@ -435,8 +435,8 @@ export default function CommercialInteriorsPage() {
         <section className="py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Sectors We Serve</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Sectors We Serve</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Commercial<br />Project Types
               </h2>
             </div>
@@ -450,7 +450,7 @@ export default function CommercialInteriorsPage() {
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 640px) 50vw, 25vw" />
                 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#1F3A5F]/80 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/85 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 p-4">
                     <span className="text-white font-bold text-sm">{pt?.type}</span>
                   </div>
@@ -464,16 +464,16 @@ export default function CommercialInteriorsPage() {
         <section className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Materials & Brands</span>
-              <h2 className="text-3xl font-bold text-[#1F3A5F] mt-4">Brands We Work With</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Materials & Brands</span>
+              <h2 className="text-3xl font-bold text-[#1B262C] mt-4">Brands We Work With</h2>
             </div>
             <div className="grid grid-cols-4 md:grid-cols-8 gap-4">
               {brands?.map((brand) =>
               <div
                 key={brand}
-                className="bg-[#F3F3F3] border border-gray-100 flex items-center justify-center py-4 px-2 hover:border-[#C6A15B]/40 transition-colors duration-300">
+                className="bg-[#F4F9FD] border border-[#CBE2F2]/60 flex items-center justify-center py-4 px-2 hover:border-[#3282B8]/50 transition-colors duration-300">
                 
-                  <span className="text-[#1F3A5F] font-semibold text-xs text-center leading-tight">{brand}</span>
+                  <span className="text-[#1B262C] font-semibold text-xs text-center leading-tight">{brand}</span>
                 </div>
               )}
             </div>
@@ -481,23 +481,23 @@ export default function CommercialInteriorsPage() {
         </section>
 
         {/* ── FAQ ── */}
-        <section className="py-24 bg-[#F3F3F3]">
+        <section className="py-24 bg-[#F4F9FD]">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Common Questions</span>
-              <h2 className="text-4xl font-bold text-[#1F3A5F] mt-4">Commercial Interiors FAQ</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Common Questions</span>
+              <h2 className="text-4xl font-bold text-[#1B262C] mt-4">Commercial Interiors FAQ</h2>
             </div>
             <div className="space-y-3">
               {faqs?.map((faq, i) =>
-              <div key={i} className="border border-gray-200 bg-white overflow-hidden">
+              <div key={i} className="border border-[#CBE2F2] bg-white overflow-hidden">
                   <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex items-center justify-between px-6 py-5 text-left font-semibold text-[#1F3A5F] hover:bg-[#F3F3F3] transition-colors"
+                  className="w-full flex items-center justify-between px-6 py-5 text-left font-semibold text-[#1B262C] hover:bg-[#EBF5FC] transition-colors"
                   aria-expanded={openFaq === i}>
                   
                     <span className="pr-4">{faq?.q}</span>
                     <span
-                    className="text-[#C6A15B] text-xl flex-shrink-0 transition-transform duration-300"
+                    className="text-[#3282B8] text-xl flex-shrink-0 transition-transform duration-300"
                     style={{ transform: openFaq === i ? 'rotate(45deg)' : 'rotate(0deg)' }}>
                     
                       +
@@ -515,24 +515,24 @@ export default function CommercialInteriorsPage() {
         </section>
 
         {/* ── CTA ── */}
-        <section className="py-28 bg-[#1F3A5F] relative overflow-hidden">
+        <section className="py-28 bg-[#0F4C75] relative overflow-hidden">
           <div
-            className="absolute inset-0 opacity-10"
-            style={{ backgroundImage: 'radial-gradient(ellipse at 20% 50%, #C6A15B 0%, transparent 60%)' }} />
+            className="absolute inset-0 opacity-15"
+            style={{ backgroundImage: 'radial-gradient(ellipse at 20% 50%, #3282B8 0%, transparent 60%)' }} />
           
           <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
-            <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em] mb-4 block">
+            <span className="text-[#BBE1FA] font-semibold text-sm uppercase tracking-[0.2em] mb-4 block">
               Begin Your Project
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
               Ready to Build a Space<br />That Drives Results?
             </h2>
-            <p className="text-white/70 text-lg mb-10 max-w-xl mx-auto">
+            <p className="text-white/75 text-lg mb-10 max-w-xl mx-auto">
               Share your brief with our commercial interiors team. We'll respond with a tailored approach and initial space planning consultation.
             </p>
             <Link
               href="/contact"
-              className="inline-block bg-[#C6A15B] text-white font-semibold px-12 py-5 hover:bg-[#b8924d] transition-colors duration-300 tracking-wide text-lg">
+              className="inline-block bg-[#3282B8] text-white font-semibold px-12 py-5 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors duration-300 tracking-wide text-lg">
               
               Discuss Your Project
             </Link>

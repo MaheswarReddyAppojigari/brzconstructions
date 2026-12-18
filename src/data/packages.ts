@@ -37,7 +37,7 @@ export const packages: Package[] = [
     priceNote: 'per sq.ft*',
     description: 'Our most popular package with premium materials and enhanced finishes.',
     popular: true,
-    color: '#D4AF37',
+    color: '#3282B8',
     highlights: ['M25 Concrete', 'Teak Doors', 'Kajaria Flooring', 'Legrand Electrical', '7-Year Warranty'],
   },
   {
@@ -46,7 +46,7 @@ export const packages: Package[] = [
     price: '₹2,399',
     priceNote: 'per sq.ft*',
     description: 'Elevated construction with luxury brands and superior finishing standards.',
-    color: '#1F3A5F',
+    color: '#0F4C75',
     highlights: ['M25 Concrete', 'Teak Doors', 'Somany Flooring', 'Havells Electrical', '10-Year Warranty'],
   },
   {
@@ -55,7 +55,7 @@ export const packages: Package[] = [
     price: 'Custom',
     priceNote: 'Pricing',
     description: 'Bespoke construction experience with the finest materials and white-glove service.',
-    color: '#0F1E35',
+    color: '#1B262C',
     highlights: ['M30 Concrete', 'Imported Doors', 'Italian Marble', 'Schneider Electrical', 'Lifetime Support'],
   },
 ];

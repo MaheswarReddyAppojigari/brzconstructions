@@ -194,14 +194,14 @@ const faqs = [
 },
 {
   q: 'Do you provide complete turnkey interiors?',
-  a: 'Yes. LayingStone manages the entire interior journey — from concept design to final handover. This includes civil modifications, electrical, plumbing, carpentry, furniture, painting, lighting, and final styling. You receive a fully finished, move-in-ready home.'
+  a: 'Yes. BRZ Constructions manages the entire interior journey — from concept design to final handover. This includes civil modifications, electrical, plumbing, carpentry, furniture, painting, lighting, and final styling. You receive a fully finished, move-in-ready home.'
 },
 {
   q: 'Can I bring my own designer?',
   a: 'Absolutely. If you have a designer or architect you work with, we can take on the execution role — translating their designs into a finished space with our skilled workforce and project management.'
 },
 {
-  q: 'Can LayingStone handle execution-only projects?',
+  q: 'Can BRZ Constructions handle execution-only projects?',
   a: 'Yes. We offer execution-only services for clients who already have approved designs. Our team handles procurement, site management, quality control, and handover.'
 },
 {
@@ -214,7 +214,7 @@ const faqs = [
 },
 {
   q: 'Can designs be customised?',
-  a: 'Every LayingStone interior is designed specifically for you. We do not use template designs. Your space, lifestyle, and preferences shape every design decision — from layout to material selection.'
+  a: 'Every BRZ Constructions interior is designed specifically for you. We do not use template designs. Your space, lifestyle, and preferences shape every design decision — from layout to material selection.'
 },
 {
   q: 'Do you handle renovation projects?',
@@ -234,29 +234,29 @@ export default function ResidentialInteriorsPage() {
   return (
     <>
       <Header />
-      <main className="bg-[#F3F3F3]">
+      <main className="bg-[#F4F9FD]">
 
         {/* ── HERO ── */}
         <section className="relative min-h-screen flex items-end overflow-hidden">
           <div className="absolute inset-0">
             <Image
               src="https://img.rocket.new/generatedImages/rocket_gen_img_19671ff22-1773214630784.png"
-              alt="Premium residential interior — bespoke living space by LayingStone"
+              alt="Premium residential interior — bespoke living space by BRZ Constructions"
               fill
               className="object-cover"
               priority
               sizes="100vw" />
             
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0d1f33]/90 via-[#1F3A5F]/40 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/92 via-[#0F4C75]/45 to-transparent" />
           </div>
           <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 pt-40">
             <div className="max-w-3xl">
-              <span className="inline-block text-[#C6A15B] text-sm font-semibold tracking-[0.2em] uppercase mb-4">
-                LayingStone — Residential Interiors
+              <span className="inline-block text-[#BBE1FA] text-sm font-semibold tracking-[0.2em] uppercase mb-4">
+                BRZ Constructions — Residential Interiors
               </span>
               <h1 className="text-5xl md:text-7xl font-bold text-white leading-[1.05] mb-6">
                 Residential<br />
-                <span className="text-[#C6A15B]">Interiors</span>
+                <span className="text-[#BBE1FA]">Interiors</span>
               </h1>
               <p className="text-white/75 text-lg md:text-xl leading-relaxed mb-10 max-w-xl">
                 Bespoke home interiors crafted with architectural precision — from functional space planning and premium material selection to complete design-to-execution turnkey delivery.
@@ -264,7 +264,7 @@ export default function ResidentialInteriorsPage() {
               <div className="flex flex-wrap gap-4">
                 <Link
                   href="/contact"
-                  className="bg-[#C6A15B] text-white font-semibold px-8 py-4 hover:bg-[#b8924d] transition-colors duration-300 tracking-wide">
+                  className="bg-[#3282B8] text-white font-semibold px-8 py-4 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors duration-300 tracking-wide">
                   
                   Start Your Project
                 </Link>
@@ -284,13 +284,13 @@ export default function ResidentialInteriorsPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-12 gap-16 items-center">
               <div className="lg:col-span-5">
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">About Our Approach</span>
-                <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 mb-8 leading-tight">
+                <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">About Our Approach</span>
+                <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 mb-8 leading-tight">
                   Architecture Meets<br />Personal Living
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-12 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-600 leading-relaxed mb-6 text-lg">
-                  At LayingStone, residential interiors are approached with the same rigour as architectural projects. We bring together space planning, material science, craftsmanship, and project management to create homes that are as functional as they are beautiful.
+                  At BRZ Constructions, residential interiors are approached with the same rigour as architectural projects. We bring together space planning, material science, craftsmanship, and project management to create homes that are as functional as they are beautiful.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-6">
                   Our process integrates architecture, interior design, and complete execution under one roof — eliminating the coordination gaps that typically arise when design and execution are handled separately. From the first concept sketch to the final styling touch, every decision is guided by your lifestyle and aspirations.
@@ -304,7 +304,7 @@ export default function ResidentialInteriorsPage() {
                   <div className="relative aspect-[3/4] rounded-sm overflow-hidden">
                     <Image
                       src="https://img.rocket.new/generatedImages/rocket_gen_img_142458294-1783228036438.png"
-                      alt="Bespoke residential living room interior by LayingStone"
+                      alt="Bespoke residential living room interior by BRZ Constructions"
                       fill
                       className="object-cover"
                       sizes="(max-width: 768px) 50vw, 300px" />
@@ -342,8 +342,8 @@ export default function ResidentialInteriorsPage() {
               ['Material Integrity', 'Certified brands, quality-checked materials, honest sourcing.'],
               ['Project Management', 'Dedicated oversight from concept through to handover.']]?.
               map(([title, desc]) =>
-              <div key={title} className="border-t-2 border-[#C6A15B] pt-6">
-                  <h3 className="font-bold text-[#1F3A5F] mb-2">{title}</h3>
+              <div key={title} className="border-t-2 border-[#3282B8] pt-6">
+                  <h3 className="font-bold text-[#1B262C] mb-2">{title}</h3>
                   <p className="text-gray-500 text-sm leading-relaxed">{desc}</p>
                 </div>
               )}
@@ -352,11 +352,11 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── RESIDENTIAL SERVICES ── */}
-        <section className="py-24 bg-[#F3F3F3]">
+        <section className="py-24 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">What We Do</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">What We Do</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Our Residential<br />Interior Services
               </h2>
             </div>
@@ -377,7 +377,7 @@ export default function ResidentialInteriorsPage() {
                   
                   </div>
                   <div className="p-5">
-                    <h3 className="font-bold text-[#1F3A5F] mb-1.5 text-base">{service?.title}</h3>
+                    <h3 className="font-bold text-[#1B262C] mb-1.5 text-base">{service?.title}</h3>
                     <p className="text-gray-500 text-sm leading-relaxed">{service?.desc}</p>
                   </div>
                 </div>
@@ -387,29 +387,29 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── TURNKEY INTERIOR SOLUTIONS ── */}
-        <section className="py-24 bg-[#1F3A5F]">
+        <section className="py-24 bg-[#1B262C]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-start">
               <div className="lg:sticky lg:top-28">
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Complete Delivery</span>
+                <span className="text-[#BBE1FA] font-semibold text-sm uppercase tracking-[0.2em]">Complete Delivery</span>
                 <h2 className="text-4xl md:text-5xl font-bold text-white mt-4 mb-6 leading-tight">
                   Turnkey Interior<br />Solutions
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
-                <p className="text-white/70 leading-relaxed mb-6">
-                  A turnkey interior means you hand us the keys to an empty space and receive a fully finished, styled, and move-in-ready home. LayingStone manages every phase of the journey — from the first design concept to the final handover walkthrough.
+                <div className="w-12 h-0.5 bg-[#BBE1FA] mb-8" />
+                <p className="text-white/75 leading-relaxed mb-6">
+                  A turnkey interior means you hand us the keys to an empty space and receive a fully finished, styled, and move-in-ready home. BRZ Constructions manages every phase of the journey — from the first design concept to the final handover walkthrough.
                 </p>
-                <p className="text-white/70 leading-relaxed">
+                <p className="text-white/75 leading-relaxed">
                   No coordination between multiple vendors. No chasing contractors. No material sourcing headaches. One team, one point of accountability, one seamless process.
                 </p>
               </div>
               <div className="grid grid-cols-1 gap-3">
                 {turnkeySteps?.map((step) =>
                 <div key={step?.num} className="flex items-center gap-5 bg-white/5 border border-white/10 px-6 py-4 hover:bg-white/10 transition-colors duration-300">
-                    <span className="text-[#C6A15B] font-bold text-sm w-8 flex-shrink-0">{step?.num}</span>
+                    <span className="text-[#BBE1FA] font-bold text-sm w-8 flex-shrink-0">{step?.num}</span>
                     <div>
                       <span className="font-semibold text-white text-sm">{step?.title}</span>
-                      <span className="text-white/50 text-sm"> — {step?.desc}</span>
+                      <span className="text-white/55 text-sm"> — {step?.desc}</span>
                     </div>
                   </div>
                 )}
@@ -422,22 +422,22 @@ export default function ResidentialInteriorsPage() {
         <section className="py-24 bg-white">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Our Process</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Our Process</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Design + Execution
               </h2>
               <p className="text-gray-500 mt-4 max-w-xl mx-auto">
-                From the first concept to the final handover — LayingStone manages the complete journey so you never have to.
+                From the first concept to the final handover — BRZ Constructions manages the complete journey so you never have to.
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-6">
               {executionSteps?.map((step, i) =>
-              <div key={step?.title} className="flex gap-6 p-6 bg-[#F3F3F3] hover:bg-[#eaeaea] transition-colors duration-300">
-                  <span className="text-[#C6A15B] font-bold text-3xl leading-none flex-shrink-0 w-10">
+              <div key={step?.title} className="flex gap-6 p-6 bg-[#F4F9FD] hover:bg-[#EBF5FC] transition-colors duration-300">
+                  <span className="text-[#3282B8] font-bold text-3xl leading-none flex-shrink-0 w-10">
                     {String(i + 1)?.padStart(2, '0')}
                   </span>
                   <div>
-                    <h3 className="font-bold text-[#1F3A5F] mb-2">{step?.title}</h3>
+                    <h3 className="font-bold text-[#1B262C] mb-2">{step?.title}</h3>
                     <p className="text-gray-500 text-sm leading-relaxed">{step?.desc}</p>
                   </div>
                 </div>
@@ -447,11 +447,11 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── INTERIOR STYLES ── */}
-        <section className="py-24 bg-[#F3F3F3]">
+        <section className="py-24 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Design Language</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Design Language</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Residential Interior<br />Styles
               </h2>
             </div>
@@ -465,7 +465,7 @@ export default function ResidentialInteriorsPage() {
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 33vw" />
                 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#1F3A5F]/80 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/85 via-transparent to-transparent" />
                   <div className="absolute bottom-0 left-0 p-5">
                     <span className="text-white font-bold text-lg tracking-wide">{style?.name}</span>
                   </div>
@@ -480,13 +480,13 @@ export default function ResidentialInteriorsPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center mb-16">
               <div>
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Quality & Finish</span>
-                <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 mb-6 leading-tight">
+                <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Quality & Finish</span>
+                <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 mb-6 leading-tight">
                   Materials &<br />Craftsmanship
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-12 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-600 leading-relaxed mb-4">
-                  The quality of an interior is determined by the materials used and the skill with which they are applied. At LayingStone, we source only from certified, reputable brands — ensuring every surface, fitting, and finish meets our quality standards.
+                  The quality of an interior is determined by the materials used and the skill with which they are applied. At BRZ Constructions, we source only from certified, reputable brands — ensuring every surface, fitting, and finish meets our quality standards.
                 </p>
                 <p className="text-gray-600 leading-relaxed">
                   Our craftsmen are trained in precision woodwork, stone installation, tile laying, and surface finishing — bringing the same level of care to a laminate panel as to a marble countertop.
@@ -502,7 +502,7 @@ export default function ResidentialInteriorsPage() {
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                     sizes="(max-width: 768px) 50vw, 200px" />
                   
-                    <div className="absolute inset-0 bg-[#1F3A5F]/50 group-hover:bg-[#1F3A5F]/30 transition-colors duration-300" />
+                    <div className="absolute inset-0 bg-[#1B262C]/50 group-hover:bg-[#1B262C]/30 transition-colors duration-300" />
                     <div className="absolute inset-0 flex items-end p-4">
                       <span className="text-white font-semibold text-sm">{m?.name}</span>
                     </div>
@@ -520,7 +520,7 @@ export default function ResidentialInteriorsPage() {
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   sizes="(max-width: 640px) 50vw, 25vw" />
                 
-                  <div className="absolute inset-0 bg-[#1F3A5F]/50 group-hover:bg-[#1F3A5F]/30 transition-colors duration-300" />
+                  <div className="absolute inset-0 bg-[#1B262C]/50 group-hover:bg-[#1B262C]/30 transition-colors duration-300" />
                   <div className="absolute inset-0 flex items-end p-4">
                     <span className="text-white font-semibold text-sm">{m?.name}</span>
                   </div>
@@ -531,23 +531,23 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── PROJECT EXECUTION PROCESS ── */}
-        <section className="py-24 bg-[#F3F3F3]">
+        <section className="py-24 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">How We Work</span>
-              <h2 className="text-4xl md:text-5xl font-bold text-[#1F3A5F] mt-4 leading-tight">
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">How We Work</span>
+              <h2 className="text-4xl md:text-5xl font-bold text-[#1B262C] mt-4 leading-tight">
                 Our Execution Process
               </h2>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
               {executionProcess?.map((step) =>
               <div key={step?.step} className="bg-white p-8 relative group hover:shadow-lg transition-shadow duration-300">
-                  <div className="text-[#C6A15B]/20 font-bold text-6xl absolute top-4 right-4 leading-none select-none">
+                  <div className="text-[#3282B8]/20 font-bold text-6xl absolute top-4 right-4 leading-none select-none">
                     {step?.step}
                   </div>
                   <div className="relative z-10">
-                    <div className="w-10 h-0.5 bg-[#C6A15B] mb-6" />
-                    <h3 className="font-bold text-[#1F3A5F] mb-3 text-lg">{step?.title}</h3>
+                    <div className="w-10 h-0.5 bg-[#3282B8] mb-6" />
+                    <h3 className="font-bold text-[#1B262C] mb-3 text-lg">{step?.title}</h3>
                     <p className="text-gray-500 text-sm leading-relaxed">{step?.desc}</p>
                   </div>
                 </div>
@@ -557,17 +557,17 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── QUALITY & PROJECT MANAGEMENT ── */}
-        <section className="py-24 bg-[#1F3A5F]">
+        <section className="py-24 bg-[#1B262C]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <div>
-                <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Our Commitment</span>
+                <span className="text-[#BBE1FA] font-semibold text-sm uppercase tracking-[0.2em]">Our Commitment</span>
                 <h2 className="text-4xl md:text-5xl font-bold text-white mt-4 mb-6 leading-tight">
                   Quality & Project<br />Management
                 </h2>
-                <div className="w-12 h-0.5 bg-[#C6A15B] mb-8" />
-                <p className="text-white/70 leading-relaxed mb-8">
-                  Every LayingStone interior project is managed by a dedicated project manager who oversees every phase — from material procurement to final handover. Our quality management system ensures consistent standards across every site.
+                <div className="w-12 h-0.5 bg-[#BBE1FA] mb-8" />
+                <p className="text-white/75 leading-relaxed mb-8">
+                  Every BRZ Constructions interior project is managed by a dedicated project manager who oversees every phase — from material procurement to final handover. Our quality management system ensures consistent standards across every site.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-4">
@@ -582,8 +582,8 @@ export default function ResidentialInteriorsPage() {
                 ['Final Inspection', 'Comprehensive snagging and quality sign-off before handover.']]?.
                 map(([title, desc]) =>
                 <div key={title} className="bg-white/5 border border-white/10 p-5 hover:bg-white/10 transition-colors duration-300">
-                    <h4 className="font-semibold text-[#C6A15B] text-sm mb-2">{title}</h4>
-                    <p className="text-white/60 text-xs leading-relaxed">{desc}</p>
+                    <h4 className="font-semibold text-[#BBE1FA] text-sm mb-2">{title}</h4>
+                    <p className="text-white/65 text-xs leading-relaxed">{desc}</p>
                   </div>
                 )}
               </div>
@@ -592,19 +592,19 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── BRANDS ── */}
-        <section className="py-20 bg-[#F3F3F3]">
+        <section className="py-20 bg-[#F4F9FD]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Materials & Brands</span>
-              <h2 className="text-3xl font-bold text-[#1F3A5F] mt-4">Brands We Work With</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Materials & Brands</span>
+              <h2 className="text-3xl font-bold text-[#1B262C] mt-4">Brands We Work With</h2>
             </div>
             <div className="grid grid-cols-4 md:grid-cols-8 gap-4">
               {brands?.map((brand) =>
               <div
                 key={brand}
-                className="bg-white border border-gray-100 flex items-center justify-center py-4 px-2 hover:border-[#C6A15B]/40 transition-colors duration-300">
+                className="bg-white border border-[#CBE2F2]/60 flex items-center justify-center py-4 px-2 hover:border-[#3282B8]/50 transition-colors duration-300">
                 
-                  <span className="text-[#1F3A5F] font-semibold text-xs text-center leading-tight">{brand}</span>
+                  <span className="text-[#1B262C] font-semibold text-xs text-center leading-tight">{brand}</span>
                 </div>
               )}
             </div>
@@ -615,20 +615,20 @@ export default function ResidentialInteriorsPage() {
         <section className="py-24 bg-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-16">
-              <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em]">Common Questions</span>
-              <h2 className="text-4xl font-bold text-[#1F3A5F] mt-4">Frequently Asked Questions</h2>
+              <span className="text-[#3282B8] font-semibold text-sm uppercase tracking-[0.2em]">Common Questions</span>
+              <h2 className="text-4xl font-bold text-[#1B262C] mt-4">Frequently Asked Questions</h2>
             </div>
             <div className="space-y-3">
               {faqs?.map((faq, i) =>
-              <div key={i} className="border border-gray-200 overflow-hidden">
+              <div key={i} className="border border-[#CBE2F2] overflow-hidden">
                   <button
                   onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full flex items-center justify-between px-6 py-5 text-left font-semibold text-[#1F3A5F] hover:bg-[#F3F3F3] transition-colors"
+                  className="w-full flex items-center justify-between px-6 py-5 text-left font-semibold text-[#1B262C] hover:bg-[#EBF5FC] transition-colors"
                   aria-expanded={openFaq === i}>
                   
                     <span className="pr-4">{faq?.q}</span>
                     <span
-                    className="text-[#C6A15B] text-xl flex-shrink-0 transition-transform duration-300"
+                    className="text-[#3282B8] text-xl flex-shrink-0 transition-transform duration-300"
                     style={{ transform: openFaq === i ? 'rotate(45deg)' : 'rotate(0deg)' }}>
                     
                       +
@@ -646,24 +646,24 @@ export default function ResidentialInteriorsPage() {
         </section>
 
         {/* ── CTA ── */}
-        <section className="py-28 bg-[#1F3A5F] relative overflow-hidden">
+        <section className="py-28 bg-[#0F4C75] relative overflow-hidden">
           <div
-            className="absolute inset-0 opacity-10"
-            style={{ backgroundImage: 'radial-gradient(ellipse at 80% 50%, #C6A15B 0%, transparent 60%)' }} />
+            className="absolute inset-0 opacity-15"
+            style={{ backgroundImage: 'radial-gradient(ellipse at 80% 50%, #3282B8 0%, transparent 60%)' }} />
           
           <div className="relative z-10 max-w-4xl mx-auto px-4 text-center">
-            <span className="text-[#C6A15B] font-semibold text-sm uppercase tracking-[0.2em] mb-4 block">
+            <span className="text-[#BBE1FA] font-semibold text-sm uppercase tracking-[0.2em] mb-4 block">
               Begin Your Journey
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
               Let's Create a Home<br />That Feels Like Yours
             </h2>
-            <p className="text-white/70 text-lg mb-10 max-w-xl mx-auto">
+            <p className="text-white/75 text-lg mb-10 max-w-xl mx-auto">
               Share your vision with us. Our design team will guide you from concept to a fully finished, move-in-ready home.
             </p>
             <Link
               href="/contact"
-              className="inline-block bg-[#C6A15B] text-white font-semibold px-12 py-5 hover:bg-[#b8924d] transition-colors duration-300 tracking-wide text-lg">
+              className="inline-block bg-[#3282B8] text-white font-semibold px-12 py-5 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors duration-300 tracking-wide text-lg">
               
               Start Your Interior Project
             </Link>

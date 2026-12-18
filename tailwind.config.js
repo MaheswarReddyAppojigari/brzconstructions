@@ -31,6 +31,12 @@ module.exports = {
         border: 'var(--border)',
         input: 'var(--input)',
         ring: 'var(--ring)',
+        brand: {
+          dark: '#1B262C',
+          navy: '#0F4C75',
+          blue: '#3282B8',
+          ice: '#BBE1FA',
+        },
       },
       borderRadius: {
         DEFAULT: 'var(--radius)',

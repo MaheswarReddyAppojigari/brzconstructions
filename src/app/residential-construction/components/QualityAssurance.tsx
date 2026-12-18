@@ -26,27 +26,27 @@ export default function QualityAssurance() {
     <section className="relative py-20 overflow-hidden" aria-labelledby="qa-heading" ref={ref}>
       <div className="absolute inset-0 navy-gradient" />
       <div className="grain-overlay absolute inset-0 opacity-[0.03] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_right,rgba(212,175,55,0.1)_0%,transparent_60%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_right,rgba(187,225,250,0.14)_0%,transparent_60%)]" />
       <div className="relative z-10 max-w-7xl mx-auto container-pad">
         <div className={`text-center mb-14 transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
           <div className="accent-line mx-auto mb-4" />
-          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">Our Commitment</p>
+          <p className="text-[#BBE1FA] font-semibold text-sm uppercase tracking-widest mb-3">Our Commitment</p>
           <h2 id="qa-heading" className="text-section-title font-bold text-white">
             Quality Assurance
           </h2>
-          <p className="mt-4 text-white/60 max-w-2xl mx-auto">
-            Every LayingStone project undergoes a rigorous multi-stage quality assurance process.
+          <p className="mt-4 text-white/65 max-w-2xl mx-auto">
+            Every BRZ Constructions project undergoes a rigorous multi-stage quality assurance process.
           </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {/* Big stat card */}
           <div
-            className={`lg:col-span-1 bg-accent/10 border border-accent/20 rounded-2xl p-8 flex flex-col items-center justify-center text-center transition-all duration-700 ${
+            className={`lg:col-span-1 bg-[#BBE1FA]/10 border border-[#BBE1FA]/25 rounded-2xl p-8 flex flex-col items-center justify-center text-center transition-all duration-700 ${
               visible ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
             }`}
           >
-            <div className="text-6xl font-bold text-accent mb-2">100+</div>
+            <div className="text-6xl font-bold text-[#BBE1FA] mb-2">100+</div>
             <div className="text-white font-bold text-xl mb-1">Quality Checks</div>
             <div className="text-white/50 text-sm">Per project milestone</div>
           </div>
@@ -61,7 +61,7 @@ export default function QualityAssurance() {
                 }`}
                 style={{ transitionDelay: `${i * 70}ms` }}
               >
-                <CheckBadgeIcon className="w-6 h-6 text-accent flex-shrink-0 mt-0.5" />
+                <CheckBadgeIcon className="w-6 h-6 text-[#BBE1FA] flex-shrink-0 mt-0.5" />
                 <div>
                   <p className="font-bold text-white text-sm">{check?.label}</p>
                   <p className="text-white/50 text-xs mt-0.5">{check?.desc}</p>

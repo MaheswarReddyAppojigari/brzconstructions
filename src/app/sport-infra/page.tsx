@@ -288,21 +288,21 @@ function SportCard({ sport, index }: {sport: typeof sports[0];index: number;}) {
         
         <div
           className="absolute inset-0 transition-opacity duration-500"
-          style={{ background: 'linear-gradient(to top, rgba(15,30,53,0.92) 0%, rgba(15,30,53,0.5) 50%, rgba(15,30,53,0.2) 100%)', opacity: hovered ? 1 : 0.75 }} />
+          style={{ background: 'linear-gradient(to top, rgba(27,38,44,0.92) 0%, rgba(15,76,117,0.5) 50%, rgba(27,38,44,0.2) 100%)', opacity: hovered ? 1 : 0.75 }} />
         
       </div>
-      {/* Gold line top */}
+      {/* Accent line top */}
       <div
-        className="absolute top-0 left-0 h-0.5 bg-[#C6A15B] transition-all duration-500"
+        className="absolute top-0 left-0 h-0.5 bg-[#BBE1FA] transition-all duration-500"
         style={{ width: hovered ? '100%' : '0%' }} />
       
       {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-between p-6">
         <div className="flex items-start justify-between">
-          <span className="text-[#C6A15B]/60 text-xs font-mono tracking-widest">{sport.number}</span>
+          <span className="text-[#BBE1FA]/70 text-xs font-mono tracking-widest">{sport.number}</span>
           <div
             className="transition-all duration-300"
-            style={{ color: hovered ? '#C6A15B' : 'rgba(255,255,255,0.7)', transform: hovered ? 'scale(1.1)' : 'scale(1)' }}>
+            style={{ color: hovered ? '#BBE1FA' : 'rgba(255,255,255,0.75)', transform: hovered ? 'scale(1.1)' : 'scale(1)' }}>
             
             {sport.icon}
           </div>
@@ -318,8 +318,8 @@ function SportCard({ sport, index }: {sport: typeof sports[0];index: number;}) {
             className="flex items-center gap-2 transition-all duration-300"
             style={{ opacity: hovered ? 1 : 0, transform: hovered ? 'translateX(0)' : 'translateX(-8px)' }}>
             
-            <span className="text-[#C6A15B] text-xs font-semibold tracking-widest uppercase">Explore</span>
-            <span className="text-[#C6A15B] text-sm">→</span>
+            <span className="text-[#BBE1FA] text-xs font-semibold tracking-widest uppercase">Explore</span>
+            <span className="text-[#BBE1FA] text-sm">→</span>
           </div>
         </div>
       </div>
@@ -365,7 +365,7 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              HERO — Cinematic full-bleed with slow crossfade
           ═══════════════════════════════════════════════════════════ */}
-        <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#0f1e35]">
+        <section className="relative min-h-screen flex flex-col justify-end overflow-hidden bg-[#1B262C]">
           {/* Slides */}
           {heroSlides.map((slide, i) =>
           <div
@@ -379,30 +379,30 @@ export default function SportInfraPage() {
 
           )}
           {/* Overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0f1e35] via-[#0f1e35]/60 to-[#0f1e35]/20" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0f1e35]/70 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C] via-[#1B262C]/60 to-[#1B262C]/20" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1B262C]/75 via-transparent to-transparent" />
 
           {/* Content */}
           <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pb-28 pt-40 w-full">
             <div className="max-w-3xl">
               <div className="flex items-center gap-3 mb-8">
-                <div className="w-8 h-px bg-[#C6A15B]" />
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Sports Infrastructure</span>
+                <div className="w-8 h-px bg-[#BBE1FA]" />
+                <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.25em] uppercase">Sports Infrastructure</span>
               </div>
               <h1 className="text-6xl md:text-8xl font-bold text-white leading-[0.95] tracking-tight mb-8">
                 ENGINEERING<br />
-                <span className="text-[#C6A15B]">GROUNDS</span><br />
+                <span className="text-[#BBE1FA]">GROUNDS</span><br />
                 OF GREATNESS.
               </h1>
-              <p className="text-white/65 text-lg md:text-xl leading-relaxed mb-12 max-w-xl">
+              <p className="text-white/70 text-lg md:text-xl leading-relaxed mb-12 max-w-xl">
                 Complete turnkey sports infrastructure solutions engineered for performance, durability and precision.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contact" className="inline-flex items-center gap-3 bg-[#C6A15B] text-[#0f1e35] font-bold px-8 py-4 hover:bg-[#b8924f] transition-all duration-300 text-sm tracking-widest uppercase">
+                <Link href="/contact" className="inline-flex items-center gap-3 bg-[#3282B8] text-white font-bold px-8 py-4 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-all duration-300 text-sm tracking-widest uppercase">
                   Build Your Sports Facility
                   <span>→</span>
                 </Link>
-                <a href="#capabilities" className="inline-flex items-center gap-3 border border-white/25 text-white font-semibold px-8 py-4 hover:border-[#C6A15B]/60 hover:text-[#C6A15B] transition-all duration-300 text-sm tracking-widest uppercase">
+                <a href="#capabilities" className="inline-flex items-center gap-3 border border-white/25 text-white font-semibold px-8 py-4 hover:border-[#BBE1FA]/60 hover:text-[#BBE1FA] transition-all duration-300 text-sm tracking-widest uppercase">
                   Explore Our Capabilities
                 </a>
               </div>
@@ -410,12 +410,12 @@ export default function SportInfraPage() {
           </div>
 
           {/* Bottom info strip */}
-          <div className="relative z-10 border-t border-white/10 bg-[#0f1e35]/80 backdrop-blur-sm">
+          <div className="relative z-10 border-t border-white/10 bg-[#1B262C]/85 backdrop-blur-sm">
             <div className="max-w-7xl mx-auto px-6 lg:px-8">
               <div className="grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10">
                 {['Turnkey Execution', 'Sport-Specific Engineering', 'Premium Surfaces', 'Complete Project Delivery'].map((item) =>
                 <div key={item} className="py-5 px-6 first:pl-0">
-                    <span className="text-white/50 text-xs font-semibold tracking-widest uppercase">{item}</span>
+                    <span className="text-white/60 text-xs font-semibold tracking-widest uppercase">{item}</span>
                   </div>
                 )}
               </div>
@@ -435,17 +435,17 @@ export default function SportInfraPage() {
             <div className="grid lg:grid-cols-2 gap-20 items-center">
               <div>
                 <div className="flex items-center gap-4 mb-8">
-                  <span className="text-[#C6A15B] text-xs font-mono tracking-[0.3em] uppercase">01</span>
-                  <div className="w-12 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.2em] uppercase">Sports Infrastructure</span>
+                  <span className="text-[#3282B8] text-xs font-mono tracking-[0.3em] uppercase">01</span>
+                  <div className="w-12 h-px bg-[#3282B8]" />
+                  <span className="text-[#3282B8] text-xs font-semibold tracking-[0.2em] uppercase">Sports Infrastructure</span>
                 </div>
-                <h2 className="text-5xl md:text-6xl font-bold text-[#1F3A5F] leading-[1.0] mb-8">
+                <h2 className="text-5xl md:text-6xl font-bold text-[#1B262C] leading-[1.0] mb-8">
                   Built from<br />the ground up.<br />
-                  <span className="text-[#C6A15B]">Designed for</span><br />performance.
+                  <span className="text-[#0F4C75]">Designed for</span><br />performance.
                 </h2>
-                <div className="w-16 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-16 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-600 text-lg leading-relaxed mb-6">
-                  LayingStone Sports Infra is a specialized sports infrastructure company focused on designing, constructing, and revitalizing high-quality sports facilities. Our work is defined by engineering expertise, premium materials, and precise execution.
+                  BRZ Sports Infra is a specialized sports infrastructure division of BRZ Constructions focused on designing, constructing, and revitalizing high-quality sports facilities. Our work is defined by engineering expertise, premium materials, and precise execution.
                 </p>
                 <p className="text-gray-500 leading-relaxed">
                   From the first site survey to final handover, we deliver complete turnkey sports infrastructure — serving schools, universities, residential communities, corporate campuses, real estate developers, and professional clubs across Bengaluru and beyond.
@@ -460,11 +460,11 @@ export default function SportInfraPage() {
                     className="object-cover"
                     priority />
                   
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#1F3A5F]/30 to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/35 to-transparent" />
                 </div>
                 {/* Floating credential */}
-                <div className="absolute -bottom-6 -left-6 bg-[#1F3A5F] p-6 max-w-xs">
-                  <div className="text-[#C6A15B] text-xs font-semibold tracking-widest uppercase mb-2">ISO Certified</div>
+                <div className="absolute -bottom-6 -left-6 bg-[#1B262C] p-6 max-w-xs">
+                  <div className="text-[#BBE1FA] text-xs font-semibold tracking-widest uppercase mb-2">ISO Certified</div>
                   <div className="text-white text-sm font-medium leading-relaxed">ISO 9001 · ISO 14001 · ISO 45001 · GST Registered · MSME/Udyam Registered</div>
                 </div>
               </div>
@@ -475,23 +475,23 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              CREDIBILITY METRICS — Qualitative editorial
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#F3F3F3] py-24">
+        <section className="bg-[#F4F9FD] py-24">
           <div
             ref={metricsFade.ref}
             className="max-w-7xl mx-auto px-6 lg:px-8 transition-all duration-1000"
             style={{ opacity: metricsFade.visible ? 1 : 0, transform: metricsFade.visible ? 'none' : 'translateY(40px)' }}>
             
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#C6A15B]/20">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-[#3282B8]/20">
               {[
               { label: 'Turnkey Execution', desc: 'End-to-end project delivery from site survey to final handover — single point of responsibility.' },
               { label: 'Sport-Specific Engineering', desc: 'Every facility is engineered around the precise demands of the sport it serves.' },
               { label: 'Premium Materials', desc: 'Surfaces from globally trusted brands — CCGrass, Bellinturf, Pacecourt, KDF, and Unica.' },
               { label: 'After-Sales Support', desc: 'Surface warranties up to 8 years and comprehensive maintenance programmes post-handover.' }].
               map((item) =>
-              <div key={item.label} className="bg-white p-10 group hover:bg-[#1F3A5F] transition-colors duration-500">
-                  <div className="w-8 h-0.5 bg-[#C6A15B] mb-6 group-hover:w-12 transition-all duration-300" />
-                  <h3 className="font-bold text-[#1F3A5F] group-hover:text-[#C6A15B] text-lg mb-4 transition-colors duration-300 leading-tight">{item.label}</h3>
-                  <p className="text-gray-500 group-hover:text-white/60 text-sm leading-relaxed transition-colors duration-300">{item.desc}</p>
+              <div key={item.label} className="bg-white p-10 group hover:bg-[#0F4C75] transition-colors duration-500">
+                  <div className="w-8 h-0.5 bg-[#3282B8] group-hover:bg-[#BBE1FA] mb-6 group-hover:w-12 transition-all duration-300" />
+                  <h3 className="font-bold text-[#1B262C] group-hover:text-[#BBE1FA] text-lg mb-4 transition-colors duration-300 leading-tight">{item.label}</h3>
+                  <p className="text-gray-500 group-hover:text-white/75 text-sm leading-relaxed transition-colors duration-300">{item.desc}</p>
                 </div>
               )}
             </div>
@@ -501,7 +501,7 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              SPORTS WE BUILD — Premium editorial grid
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#0f1e35] py-28" id="sports">
+        <section className="bg-[#1B262C] py-28" id="sports">
           <div
             ref={sportsFade.ref}
             className="max-w-7xl mx-auto px-6 lg:px-8 transition-all duration-1000"
@@ -510,14 +510,14 @@ export default function SportInfraPage() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
               <div>
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">What We Build</span>
+                  <div className="w-8 h-px bg-[#BBE1FA]" />
+                  <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.25em] uppercase">What We Build</span>
                 </div>
                 <h2 className="text-5xl md:text-6xl font-bold text-white leading-tight">
                   SPORTS<br />WE BUILD
                 </h2>
               </div>
-              <p className="text-white/50 text-base leading-relaxed max-w-sm md:text-right">
+              <p className="text-white/60 text-base leading-relaxed max-w-sm md:text-right">
                 From high-performance courts to complete sports facilities, every ground is engineered around the game it serves.
               </p>
             </div>
@@ -550,10 +550,10 @@ export default function SportInfraPage() {
             fill
             className="object-cover" />
           
-          <div className="absolute inset-0 bg-[#1F3A5F]/55" />
+          <div className="absolute inset-0 bg-[#1B262C]/60" />
           <div className="absolute inset-0 flex items-center justify-center">
             <div className="text-center px-6">
-              <p className="text-[#C6A15B] text-xs font-semibold tracking-[0.3em] uppercase mb-6">Our Approach</p>
+              <p className="text-[#BBE1FA] text-xs font-semibold tracking-[0.3em] uppercase mb-6">Our Approach</p>
               <h2 className="text-5xl md:text-7xl font-bold text-white leading-[0.95]">
                 Every Sport.<br />Every Surface.<br />Expertly Engineered.
               </h2>
@@ -573,29 +573,29 @@ export default function SportInfraPage() {
             <div className="grid lg:grid-cols-2 gap-20 items-start">
               <div>
                 <div className="flex items-center gap-4 mb-8">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Our Process</span>
+                  <div className="w-8 h-px bg-[#3282B8]" />
+                  <span className="text-[#3282B8] text-xs font-semibold tracking-[0.25em] uppercase">Our Process</span>
                 </div>
-                <h2 className="text-5xl font-bold text-[#1F3A5F] leading-tight mb-6">
+                <h2 className="text-5xl font-bold text-[#1B262C] leading-tight mb-6">
                   ENGINEERED<br />FROM THE<br />GROUND UP.
                 </h2>
-                <div className="w-16 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-16 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-500 leading-relaxed text-lg">
-                  Every LayingStone project follows a rigorous seven-stage execution process — from the first site survey to final handover and beyond.
+                  Every BRZ Constructions project follows a rigorous seven-stage execution process — from the first site survey to final handover and beyond.
                 </p>
               </div>
               <div className="space-y-0">
                 {executionSteps.map((step, i) =>
-                <div key={step.num} className="group flex gap-6 py-6 border-b border-gray-100 last:border-0 hover:bg-[#F3F3F3] -mx-4 px-4 transition-colors duration-300">
+                <div key={step.num} className="group flex gap-6 py-6 border-b border-gray-100 last:border-0 hover:bg-[#F4F9FD] -mx-4 px-4 transition-colors duration-300">
                     <div className="flex-shrink-0 w-12">
-                      <span className="text-[#C6A15B] text-2xl font-bold font-mono leading-none">{step.num}</span>
+                      <span className="text-[#3282B8] text-2xl font-bold font-mono leading-none">{step.num}</span>
                     </div>
                     <div className="flex-1">
-                      <h3 className="font-bold text-[#1F3A5F] mb-2 group-hover:text-[#C6A15B] transition-colors duration-300">{step.title}</h3>
+                      <h3 className="font-bold text-[#1B262C] mb-2 group-hover:text-[#0F4C75] transition-colors duration-300">{step.title}</h3>
                       <p className="text-gray-500 text-sm leading-relaxed">{step.desc}</p>
                     </div>
                     <div className="flex-shrink-0 self-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                      <span className="text-[#C6A15B] text-lg">→</span>
+                      <span className="text-[#3282B8] text-lg">→</span>
                     </div>
                   </div>
                 )}
@@ -607,7 +607,7 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              OUR CAPABILITIES — Split layout
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#F3F3F3] py-28">
+        <section className="bg-[#F4F9FD] py-28">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-0 items-stretch">
               {/* Image */}
@@ -618,19 +618,19 @@ export default function SportInfraPage() {
                   fill
                   className="object-cover" />
                 
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#F3F3F3]/20" />
+                <div className="absolute inset-0 bg-gradient-to-r from-transparent to-[#F4F9FD]/20" />
               </div>
               {/* Content */}
-              <div className="bg-[#1F3A5F] p-12 lg:p-16 flex flex-col justify-center">
+              <div className="bg-[#0F4C75] p-12 lg:p-16 flex flex-col justify-center">
                 <div className="flex items-center gap-4 mb-8">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Our Capabilities</span>
+                  <div className="w-8 h-px bg-[#BBE1FA]" />
+                  <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.25em] uppercase">Our Capabilities</span>
                 </div>
                 <h2 className="text-4xl md:text-5xl font-bold text-white leading-tight mb-8">
                   MORE THAN<br />A PLAYING<br />SURFACE.
                 </h2>
-                <p className="text-white/60 leading-relaxed mb-10">
-                  LayingStone handles the complete infrastructure journey — from civil foundation to the final line marking. Every element is engineered, sourced, and installed by our team.
+                <p className="text-white/75 leading-relaxed mb-10">
+                  BRZ Constructions handles the complete infrastructure journey — from civil foundation to the final line marking. Every element is engineered, sourced, and installed by our team.
                 </p>
                 <div className="grid grid-cols-2 gap-x-8 gap-y-0">
                   {[
@@ -641,9 +641,9 @@ export default function SportInfraPage() {
                   map((col, ci) =>
                   <div key={ci} className="space-y-0">
                       {col.map((item) =>
-                    <div key={item} className="flex items-center gap-3 py-2.5 border-b border-white/10 last:border-0">
-                          <div className="w-1 h-1 rounded-full bg-[#C6A15B] flex-shrink-0" />
-                          <span className="text-white/70 text-sm">{item}</span>
+                    <div key={item} className="flex items-center gap-3 py-2.5 border-b border-white/15 last:border-0">
+                          <div className="w-1 h-1 rounded-full bg-[#BBE1FA] flex-shrink-0" />
+                          <span className="text-white/80 text-sm">{item}</span>
                         </div>
                     )}
                     </div>
@@ -665,11 +665,11 @@ export default function SportInfraPage() {
             
             <div className="text-center mb-20">
               <div className="flex items-center justify-center gap-4 mb-6">
-                <div className="w-8 h-px bg-[#C6A15B]" />
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Surface Systems</span>
-                <div className="w-8 h-px bg-[#C6A15B]" />
+                <div className="w-8 h-px bg-[#3282B8]" />
+                <span className="text-[#3282B8] text-xs font-semibold tracking-[0.25em] uppercase">Surface Systems</span>
+                <div className="w-8 h-px bg-[#3282B8]" />
               </div>
-              <h2 className="text-5xl md:text-6xl font-bold text-[#1F3A5F] leading-tight">
+              <h2 className="text-5xl md:text-6xl font-bold text-[#1B262C] leading-tight">
                 SURFACES ENGINEERED<br />FOR PERFORMANCE
               </h2>
             </div>
@@ -687,24 +687,24 @@ export default function SportInfraPage() {
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105" />
                 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0f1e35]/95 via-[#0f1e35]/40 to-transparent" />
-                  {/* Top gold line on hover */}
-                  <div className="absolute top-0 left-0 h-0.5 bg-[#C6A15B] w-0 group-hover:w-full transition-all duration-500" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/95 via-[#1B262C]/45 to-transparent" />
+                  {/* Top accent line on hover */}
+                  <div className="absolute top-0 left-0 h-0.5 bg-[#BBE1FA] w-0 group-hover:w-full transition-all duration-500" />
                   <div className="absolute bottom-0 left-0 right-0 p-6">
                     <h3 className="font-bold text-white text-lg mb-2">{surface.name}</h3>
-                    <p className="text-white/60 text-sm mb-4 leading-relaxed">{surface.desc}</p>
+                    <p className="text-white/70 text-sm mb-4 leading-relaxed">{surface.desc}</p>
                     {/* Specs on hover */}
                     <div
                     className="space-y-1 overflow-hidden transition-all duration-500"
                     style={{ maxHeight: '0px' }}>
                     
                       {surface.specs.map((s) =>
-                    <div key={s} className="text-[#C6A15B] text-xs font-mono">{s}</div>
+                    <div key={s} className="text-[#BBE1FA] text-xs font-mono">{s}</div>
                     )}
                     </div>
                     <div className="flex flex-wrap gap-1 mt-3">
                       {surface.specs.slice(0, i === 0 ? 4 : 2).map((s) =>
-                    <span key={s} className="text-[#C6A15B]/70 text-xs font-mono">{s}</span>
+                    <span key={s} className="text-[#BBE1FA]/80 text-xs font-mono">{s}</span>
                     )}
                     </div>
                   </div>
@@ -717,26 +717,26 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              PADEL — Premium feature section
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#0f1e35] py-28 overflow-hidden">
+        <section className="bg-[#1B262C] py-28 overflow-hidden">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-16 items-center">
               <div>
                 <div className="flex items-center gap-4 mb-8">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Featured Sport</span>
+                  <div className="w-8 h-px bg-[#BBE1FA]" />
+                  <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.25em] uppercase">Featured Sport</span>
                 </div>
                 <h2 className="text-6xl md:text-7xl font-bold text-white leading-[0.95] mb-4">
                   PADEL<br />COURTS
                 </h2>
-                <p className="text-[#C6A15B] text-xl font-medium mb-8">
+                <p className="text-[#BBE1FA] text-xl font-medium mb-8">
                   Premium courts. International standards. Built to last.
                 </p>
-                <div className="w-16 h-0.5 bg-[#C6A15B] mb-8" />
-                <p className="text-white/60 leading-relaxed mb-10">
+                <div className="w-16 h-0.5 bg-[#BBE1FA] mb-8" />
+                <p className="text-white/70 leading-relaxed mb-10">
                   FIP-certified padel courts engineered with precision steel structures, toughened glass panels, and premium artificial turf surfaces. Available in three models to suit every environment and budget.
                 </p>
                 {/* Specs grid */}
-                <div className="grid grid-cols-3 gap-px bg-[#C6A15B]/20 mb-10">
+                <div className="grid grid-cols-3 gap-px bg-[#3282B8]/25 mb-10">
                   {[
                   { label: 'Length', value: '20m' },
                   { label: 'Width', value: '10m' },
@@ -745,8 +745,8 @@ export default function SportInfraPage() {
                   { label: 'Turf Pile', value: '13mm' },
                   { label: 'Lighting', value: '8 LED Units' }].
                   map((spec) =>
-                  <div key={spec.label} className="bg-[#1F3A5F]/50 p-4">
-                      <div className="text-[#C6A15B] text-xs font-mono mb-1">{spec.label}</div>
+                  <div key={spec.label} className="bg-[#0F4C75]/50 p-4">
+                      <div className="text-[#BBE1FA] text-xs font-mono mb-1">{spec.label}</div>
                       <div className="text-white font-bold text-sm">{spec.value}</div>
                     </div>
                   )}
@@ -754,10 +754,10 @@ export default function SportInfraPage() {
                 {/* Models */}
                 <div className="flex flex-wrap gap-3 mb-10">
                   {['Full Panoramic', 'Panoramic', 'Standard'].map((model) =>
-                  <span key={model} className="border border-[#C6A15B]/40 text-[#C6A15B] text-xs font-semibold px-4 py-2 tracking-widest uppercase">{model}</span>
+                  <span key={model} className="border border-[#BBE1FA]/40 text-[#BBE1FA] text-xs font-semibold px-4 py-2 tracking-widest uppercase">{model}</span>
                   )}
                 </div>
-                <Link href="/sport-infra/padel" className="inline-flex items-center gap-3 bg-[#C6A15B] text-[#0f1e35] font-bold px-8 py-4 hover:bg-[#b8924f] transition-all duration-300 text-sm tracking-widest uppercase">
+                <Link href="/sport-infra/padel" className="inline-flex items-center gap-3 bg-[#3282B8] text-white font-bold px-8 py-4 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-all duration-300 text-sm tracking-widest uppercase">
                   Explore Padel Courts
                   <span>→</span>
                 </Link>
@@ -770,10 +770,10 @@ export default function SportInfraPage() {
                     fill
                     className="object-cover" />
                   
-                  <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#0f1e35]/30" />
+                  <div className="absolute inset-0 bg-gradient-to-l from-transparent to-[#1B262C]/35" />
                 </div>
-                {/* Gold border accent */}
-                <div className="absolute -bottom-4 -right-4 w-32 h-32 border-2 border-[#C6A15B]/30 pointer-events-none" />
+                {/* Accent border */}
+                <div className="absolute -bottom-4 -right-4 w-32 h-32 border-2 border-[#3282B8]/40 pointer-events-none" />
               </div>
             </div>
           </div>
@@ -782,7 +782,7 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              PROJECTS — Premium portfolio
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#F3F3F3] py-28">
+        <section className="bg-[#F4F9FD] py-28">
           <div
             ref={projectsFade.ref}
             className="max-w-7xl mx-auto px-6 lg:px-8 transition-all duration-1000"
@@ -791,13 +791,13 @@ export default function SportInfraPage() {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
               <div>
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Our Work</span>
+                  <div className="w-8 h-px bg-[#3282B8]" />
+                  <span className="text-[#3282B8] text-xs font-semibold tracking-[0.25em] uppercase">Our Work</span>
                 </div>
-                <h2 className="text-5xl md:text-6xl font-bold text-[#1F3A5F] leading-tight">
+                <h2 className="text-5xl md:text-6xl font-bold text-[#1B262C] leading-tight">
                   PROJECTS
                 </h2>
-                <p className="text-[#C6A15B] text-xl font-medium mt-3">From Ground to Greatness.</p>
+                <p className="text-[#0F4C75] text-xl font-medium mt-3">From Ground to Greatness.</p>
               </div>
               {/* Filters */}
               <div className="flex flex-wrap gap-2">
@@ -807,8 +807,8 @@ export default function SportInfraPage() {
                   onClick={() => setActiveFilter(f)}
                   className={`px-5 py-2 text-xs font-semibold tracking-widest uppercase transition-all duration-300 ${
                   activeFilter === f ?
-                  'bg-[#1F3A5F] text-white' :
-                  'border border-[#1F3A5F]/20 text-[#1F3A5F] hover:border-[#C6A15B] hover:text-[#C6A15B]'}`
+                  'bg-[#0F4C75] text-white' :
+                  'border border-[#0F4C75]/25 text-[#1B262C] hover:border-[#3282B8] hover:text-[#3282B8]'}`
                   }>
                   
                     {f}
@@ -831,12 +831,12 @@ export default function SportInfraPage() {
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105" />
                 
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0f1e35]/90 via-[#0f1e35]/20 to-transparent" />
-                  <div className="absolute top-0 left-0 h-0.5 bg-[#C6A15B] w-0 group-hover:w-full transition-all duration-500" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/90 via-[#1B262C]/25 to-transparent" />
+                  <div className="absolute top-0 left-0 h-0.5 bg-[#BBE1FA] w-0 group-hover:w-full transition-all duration-500" />
                   <div className="absolute bottom-0 left-0 right-0 p-5">
-                    <span className="text-[#C6A15B] text-xs font-semibold tracking-widest uppercase mb-2 block">{project.sport}</span>
+                    <span className="text-[#BBE1FA] text-xs font-semibold tracking-widest uppercase mb-2 block">{project.sport}</span>
                     <h3 className="font-bold text-white text-base leading-snug">{project.name}</h3>
-                    <p className="text-white/50 text-xs mt-1">{project.location}</p>
+                    <p className="text-white/60 text-xs mt-1">{project.location}</p>
                   </div>
                 </div>
               )}
@@ -852,13 +852,13 @@ export default function SportInfraPage() {
             <div className="grid lg:grid-cols-2 gap-20 items-start">
               <div>
                 <div className="flex items-center gap-4 mb-8">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Standards</span>
+                  <div className="w-8 h-px bg-[#3282B8]" />
+                  <span className="text-[#3282B8] text-xs font-semibold tracking-[0.25em] uppercase">Standards</span>
                 </div>
-                <h2 className="text-5xl font-bold text-[#1F3A5F] leading-tight mb-8">
+                <h2 className="text-5xl font-bold text-[#1B262C] leading-tight mb-8">
                   QUALITY.<br />STANDARDS.<br />PRECISION.
                 </h2>
-                <div className="w-16 h-0.5 bg-[#C6A15B] mb-8" />
+                <div className="w-16 h-0.5 bg-[#3282B8] mb-8" />
                 <p className="text-gray-500 leading-relaxed text-lg mb-6">
                   Our courts and surfaces are designed to comply with the relevant international standards for each sport. We distinguish clearly between design compliance and formal certification.
                 </p>
@@ -877,9 +877,9 @@ export default function SportInfraPage() {
                 { body: 'LABOSPORT', full: 'LABOSPORT Certified', note: 'PP Interlocking Tiles independently certified by LABOSPORT' },
                 { body: 'IS Codes', full: 'Indian Standards', note: 'All civil works follow IS 456, IS 10262, IS 2720, IRC SP:20, IS 1892' }].
                 map((s) =>
-                <div key={s.body} className="flex gap-6 py-5 border-b border-gray-100 last:border-0 group hover:bg-[#F3F3F3] -mx-4 px-4 transition-colors duration-200">
+                <div key={s.body} className="flex gap-6 py-5 border-b border-gray-100 last:border-0 group hover:bg-[#F4F9FD] -mx-4 px-4 transition-colors duration-200">
                     <div className="flex-shrink-0 w-28">
-                      <span className="font-bold text-[#1F3A5F] text-sm group-hover:text-[#C6A15B] transition-colors duration-200">{s.body}</span>
+                      <span className="font-bold text-[#1B262C] text-sm group-hover:text-[#3282B8] transition-colors duration-200">{s.body}</span>
                     </div>
                     <div>
                       <div className="text-gray-400 text-xs mb-1">{s.full}</div>
@@ -895,7 +895,7 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              CLIENTS / TRUSTED BY
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#F3F3F3] py-24">
+        <section className="bg-[#F4F9FD] py-24">
           <div
             ref={clientsFade.ref}
             className="max-w-7xl mx-auto px-6 lg:px-8 transition-all duration-1000"
@@ -903,17 +903,17 @@ export default function SportInfraPage() {
             
             <div className="text-center mb-16">
               <div className="flex items-center justify-center gap-4 mb-6">
-                <div className="w-8 h-px bg-[#C6A15B]" />
-                <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Trusted By</span>
-                <div className="w-8 h-px bg-[#C6A15B]" />
+                <div className="w-8 h-px bg-[#3282B8]" />
+                <span className="text-[#3282B8] text-xs font-semibold tracking-[0.25em] uppercase">Trusted By</span>
+                <div className="w-8 h-px bg-[#3282B8]" />
               </div>
-              <h2 className="text-4xl font-bold text-[#1F3A5F]">Our Valued Clients</h2>
+              <h2 className="text-4xl font-bold text-[#1B262C]">Our Valued Clients</h2>
             </div>
             <div className="flex flex-wrap justify-center gap-3">
               {clients.map((client) =>
               <div
                 key={client}
-                className="bg-white border border-gray-200 px-6 py-3 text-[#1F3A5F] font-semibold text-sm tracking-wide hover:border-[#C6A15B]/50 hover:bg-[#C6A15B]/5 transition-all duration-300">
+                className="bg-white border border-[#CBE2F2] px-6 py-3 text-[#1B262C] font-semibold text-sm tracking-wide hover:border-[#3282B8]/60 hover:bg-[#EBF5FC] transition-all duration-300">
                 
                   {client}
                 </div>
@@ -925,25 +925,25 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              MAINTENANCE & AFTER-SALES
           ═══════════════════════════════════════════════════════════ */}
-        <section className="bg-[#1F3A5F] py-28">
+        <section className="bg-[#0F4C75] py-28">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="grid lg:grid-cols-2 gap-20 items-center">
               <div>
                 <div className="flex items-center gap-4 mb-8">
-                  <div className="w-8 h-px bg-[#C6A15B]" />
-                  <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">After-Sales</span>
+                  <div className="w-8 h-px bg-[#BBE1FA]" />
+                  <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.25em] uppercase">After-Sales</span>
                 </div>
                 <h2 className="text-5xl font-bold text-white leading-tight mb-8">
                   BUILT TO LAST.<br />
-                  <span className="text-[#C6A15B]">SUPPORTED</span><br />
+                  <span className="text-[#BBE1FA]">SUPPORTED</span><br />
                   BEYOND HANDOVER.
                 </h2>
-                <div className="w-16 h-0.5 bg-[#C6A15B] mb-8" />
-                <p className="text-white/60 leading-relaxed text-lg">
-                  Our relationship with clients doesn't end at handover. LayingStone provides comprehensive after-sales support and maintenance services to ensure every facility continues to perform at its best.
+                <div className="w-16 h-0.5 bg-[#BBE1FA] mb-8" />
+                <p className="text-white/75 leading-relaxed text-lg">
+                  Our relationship with clients doesn't end at handover. BRZ Constructions provides comprehensive after-sales support and maintenance services to ensure every facility continues to perform at its best.
                 </p>
               </div>
-              <div className="grid grid-cols-2 gap-px bg-[#C6A15B]/20">
+              <div className="grid grid-cols-2 gap-px bg-[#BBE1FA]/20">
                 {[
                 { title: 'Surface Maintenance', desc: 'Regular inspection and maintenance of all surface systems to preserve performance and appearance.' },
                 { title: 'Surface Care', desc: 'Professional cleaning, brushing, and infill replenishment for artificial turf and acrylic surfaces.' },
@@ -954,10 +954,10 @@ export default function SportInfraPage() {
                 { title: 'Site Inspection', desc: 'Periodic site inspections and condition reports to identify maintenance requirements early.' },
                 { title: 'After-Sales Support', desc: 'Dedicated after-sales team available for queries, warranty claims, and emergency repairs.' }].
                 map((item) =>
-                <div key={item.title} className="bg-[#1a3356] p-6 hover:bg-[#243f6a] transition-colors duration-300">
-                    <div className="w-6 h-0.5 bg-[#C6A15B] mb-4" />
+                <div key={item.title} className="bg-[#1B262C]/85 p-6 hover:bg-[#1B262C] transition-colors duration-300">
+                    <div className="w-6 h-0.5 bg-[#BBE1FA] mb-4" />
                     <h3 className="font-bold text-white text-sm mb-2">{item.title}</h3>
-                    <p className="text-white/50 text-xs leading-relaxed">{item.desc}</p>
+                    <p className="text-white/60 text-xs leading-relaxed">{item.desc}</p>
                   </div>
                 )}
               </div>
@@ -968,34 +968,34 @@ export default function SportInfraPage() {
         {/* ═══════════════════════════════════════════════════════════
              FINAL CTA
           ═══════════════════════════════════════════════════════════ */}
-        <section className="relative py-32 overflow-hidden bg-[#0f1e35]">
+        <section className="relative py-32 overflow-hidden bg-[#1B262C]">
           <Image
             src="https://img.rocket.new/generatedImages/rocket_gen_img_1bb3ec147-1768765571036.png"
             alt="Professional sports facility with premium artificial turf and stadium lighting"
             fill
             className="object-cover opacity-30" />
           
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0f1e35]/95 via-[#0f1e35]/80 to-[#0f1e35]/60" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#1B262C]/95 via-[#0F4C75]/80 to-[#1B262C]/65" />
           <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
             <div className="flex items-center justify-center gap-4 mb-8">
-              <div className="w-8 h-px bg-[#C6A15B]" />
-              <span className="text-[#C6A15B] text-xs font-semibold tracking-[0.25em] uppercase">Let's Build Together</span>
-              <div className="w-8 h-px bg-[#C6A15B]" />
+              <div className="w-8 h-px bg-[#BBE1FA]" />
+              <span className="text-[#BBE1FA] text-xs font-semibold tracking-[0.25em] uppercase">Let's Build Together</span>
+              <div className="w-8 h-px bg-[#BBE1FA]" />
             </div>
             <h2 className="text-5xl md:text-7xl font-bold text-white leading-[0.95] mb-6">
               READY TO BUILD<br />YOUR NEXT<br />
-              <span className="text-[#C6A15B]">SPORTS FACILITY?</span>
+              <span className="text-[#BBE1FA]">SPORTS FACILITY?</span>
             </h2>
-            <div className="w-16 h-0.5 bg-[#C6A15B] mx-auto mb-8" />
-            <p className="text-white/60 text-lg leading-relaxed mb-12 max-w-2xl mx-auto">
-              From the first survey to final handover, LayingStone delivers complete sports infrastructure solutions.
+            <div className="w-16 h-0.5 bg-[#BBE1FA] mx-auto mb-8" />
+            <p className="text-white/70 text-lg leading-relaxed mb-12 max-w-2xl mx-auto">
+              From the first survey to final handover, BRZ Constructions delivers complete sports infrastructure solutions.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="inline-flex items-center justify-center gap-3 bg-[#C6A15B] text-[#0f1e35] font-bold px-10 py-5 hover:bg-[#b8924f] transition-all duration-300 text-sm tracking-widest uppercase">
+              <Link href="/contact" className="inline-flex items-center justify-center gap-3 bg-[#3282B8] text-white font-bold px-10 py-5 hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-all duration-300 text-sm tracking-widest uppercase">
                 Start Your Project
                 <span>→</span>
               </Link>
-              <Link href="/contact" className="inline-flex items-center justify-center gap-3 border border-white/25 text-white font-semibold px-10 py-5 hover:border-[#C6A15B]/60 hover:text-[#C6A15B] transition-all duration-300 text-sm tracking-widest uppercase">
+              <Link href="/contact" className="inline-flex items-center justify-center gap-3 border border-white/25 text-white font-semibold px-10 py-5 hover:border-[#BBE1FA]/60 hover:text-[#BBE1FA] transition-all duration-300 text-sm tracking-widest uppercase">
                 Talk to Our Team
               </Link>
             </div>

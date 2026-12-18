@@ -55,7 +55,7 @@ export const sportsData: SportData[] = [
   standard: 'BWF Compliant',
   description: 'Professional badminton court construction with BWF-compliant surfaces, premium flooring systems, and complete turnkey delivery.',
   about: [
-  'LayingStone Sports Infra constructs badminton courts that meet the exacting standards of the Badminton World Federation (BWF). From single-court installations to multi-court indoor halls, we deliver surfaces engineered for consistent shuttle response, player safety, and long-term durability.',
+  'BRZ Sports Infra constructs badminton courts that meet the exacting standards of the Badminton World Federation (BWF). From single-court installations to multi-court indoor halls, we deliver surfaces engineered for consistent shuttle response, player safety, and long-term durability.',
   'Our badminton court solutions are designed for schools, sports academies, residential communities, corporate campuses, and professional clubs. We offer a comprehensive range of flooring systems — PP interlocking tiles, acrylic surfaces, PVC flooring, and premium wooden floors — each selected to match the specific performance requirements and budget of the project.',
   'Every court is constructed with precision civil base work, proper drainage, accurate line markings, and complete ancillary installations including lighting, fencing, and net systems — all delivered as a turnkey project.'],
 
@@ -120,8 +120,8 @@ export const sportsData: SportData[] = [
 
   standards: ['BWF – Badminton World Federation', 'FIBA (for PP tiles)', 'LABOSPORT Certified'],
   seo: {
-    title: 'Badminton Court Construction | LayingStone Sports Infra',
-    description: 'Professional BWF-compliant badminton court construction with premium flooring systems — PP interlocking tiles, acrylic, PVC, and wooden floors. Turnkey delivery by LayingStone.'
+    title: 'Badminton Court Construction | BRZ Sports Infra',
+    description: 'Professional BWF-compliant badminton court construction with premium flooring systems — PP interlocking tiles, acrylic, PVC, and wooden floors. Turnkey delivery by BRZ Constructions.'
   }
 },
 {
@@ -136,7 +136,7 @@ export const sportsData: SportData[] = [
   standard: 'FIFA Quality',
   description: 'Complete football ground construction with premium artificial turf, civil base works, fencing, lighting, and full turnkey delivery.',
   about: [
-  'LayingStone Sports Infra constructs football grounds with premium artificial turf systems engineered for consistent ball roll, player safety, and all-weather performance. From 5-a-side to full-size pitches, every ground is built to the highest standards.',
+  'BRZ Sports Infra constructs football grounds with premium artificial turf systems engineered for consistent ball roll, player safety, and all-weather performance. From 5-a-side to full-size pitches, every ground is built to the highest standards.',
   'Our football turf systems feature pile heights from 40mm to 60mm with infill and non-infill options, backed by 3-layer PU/Latex systems and warranted for 5–8 years. We work with trusted brands including CCGrass, Bellinturf, and Maverick Turf.',
   'Complete turnkey delivery includes civil base preparation, drainage systems, turf installation, perimeter fencing, floodlighting, goal posts, and line markings — all engineered and executed by our in-house team.'],
 
@@ -167,8 +167,8 @@ export const sportsData: SportData[] = [
 
   standards: ['FIFA Quality Standards (design reference)', 'IS Codes for Civil Works'],
   seo: {
-    title: 'Football Turf Construction | LayingStone Sports Infra',
-    description: 'Premium artificial turf football ground construction with complete civil works, fencing, and floodlighting. Turnkey football pitch solutions by LayingStone.'
+    title: 'Football Turf Construction | BRZ Sports Infra',
+    description: 'Premium artificial turf football ground construction with complete civil works, fencing, and floodlighting. Turnkey football pitch solutions by BRZ Constructions.'
   }
 },
 {
@@ -183,7 +183,7 @@ export const sportsData: SportData[] = [
   standard: 'ITF Compliant',
   description: 'ITF-compliant tennis court construction with acrylic, PVC, and PP interlocking surfaces for clubs, academies, and residential facilities.',
   about: [
-  'LayingStone Sports Infra constructs tennis courts that comply with International Tennis Federation (ITF) standards for surface performance, dimensions, and construction quality. Our courts are built for consistent ball bounce, excellent grip, and long-term durability.',
+  'BRZ Sports Infra constructs tennis courts that comply with International Tennis Federation (ITF) standards for surface performance, dimensions, and construction quality. Our courts are built for consistent ball bounce, excellent grip, and long-term durability.',
   'We offer multiple surface systems for tennis — standard and cushion acrylic flooring, PVC flooring, and PP interlocking tiles — each suited to different environments, performance requirements, and budgets.',
   'Every tennis court project includes complete civil base preparation, accurate line markings, net posts, fencing, and lighting — delivered as a complete turnkey solution.'],
 
@@ -236,8 +236,8 @@ export const sportsData: SportData[] = [
 
   standards: ['ITF – International Tennis Federation', 'LABOSPORT Certified (PP tiles)'],
   seo: {
-    title: 'Tennis Court Construction | LayingStone Sports Infra',
-    description: 'ITF-compliant tennis court construction with acrylic, PVC, and PP interlocking surfaces. Complete turnkey tennis court solutions by LayingStone.'
+    title: 'Tennis Court Construction | BRZ Sports Infra',
+    description: 'ITF-compliant tennis court construction with acrylic, PVC, and PP interlocking surfaces. Complete turnkey tennis court solutions by BRZ Constructions.'
   }
 },
 {
@@ -252,7 +252,7 @@ export const sportsData: SportData[] = [
   standard: 'USA Pickleball',
   description: 'Precision pickleball courts built to USA Pickleball guidelines with acrylic, PVC, and PP interlocking surfaces for modern facilities.',
   about: [
-  'LayingStone Sports Infra constructs pickleball courts following USA Pickleball guidelines for court dimensions, surface performance, and construction quality. As one of the fastest-growing sports globally, pickleball demands precision courts that deliver consistent play.',
+  'BRZ Sports Infra constructs pickleball courts following USA Pickleball guidelines for court dimensions, surface performance, and construction quality. As one of the fastest-growing sports globally, pickleball demands precision courts that deliver consistent play.',
   'We offer acrylic, PVC, and PP interlocking tile surfaces for pickleball — each providing the grip, ball response, and durability required for competitive and recreational play.',
   'Our pickleball court solutions include complete civil base preparation, accurate line markings, net systems, fencing, and lighting — delivered as a complete turnkey project.'],
 
@@ -303,8 +303,8 @@ export const sportsData: SportData[] = [
 
   standards: ['USA Pickleball Guidelines', 'ITF (for surface certification)', 'LABOSPORT Certified'],
   seo: {
-    title: 'Pickleball Court Construction | LayingStone Sports Infra',
-    description: 'Precision pickleball courts built to USA Pickleball guidelines with acrylic, PVC, and PP interlocking surfaces. Turnkey pickleball court solutions by LayingStone.'
+    title: 'Pickleball Court Construction | BRZ Sports Infra',
+    description: 'Precision pickleball courts built to USA Pickleball guidelines with acrylic, PVC, and PP interlocking surfaces. Turnkey pickleball court solutions by BRZ Constructions.'
   }
 },
 {
@@ -319,7 +319,7 @@ export const sportsData: SportData[] = [
   standard: 'FIBA Standard',
   description: 'FIBA-standard basketball court construction with PP interlocking tiles, acrylic, PVC, and wooden flooring for indoor and outdoor facilities.',
   about: [
-  'LayingStone Sports Infra constructs basketball courts that meet FIBA (Fédération Internationale de Basketball) standards for court dimensions, surface performance, and construction quality.',
+  'BRZ Sports Infra constructs basketball courts that meet FIBA (Fédération Internationale de Basketball) standards for court dimensions, surface performance, and construction quality.',
   'We offer a comprehensive range of surface systems for basketball — FIBA-certified PP interlocking tiles, acrylic flooring, PVC flooring, and premium wooden floors — each engineered for consistent ball bounce, player safety, and long-term durability.',
   'Every basketball court project includes complete civil base preparation, accurate line markings, backboards and hoops, fencing, and lighting — delivered as a complete turnkey solution.'],
 
@@ -372,8 +372,8 @@ export const sportsData: SportData[] = [
 
   standards: ['FIBA – Fédération Internationale de Basketball', 'LABOSPORT Certified (PP tiles)'],
   seo: {
-    title: 'Basketball Court Construction | LayingStone Sports Infra',
-    description: 'FIBA-standard basketball court construction with PP interlocking tiles, acrylic, PVC, and wooden flooring. Turnkey basketball court solutions by LayingStone.'
+    title: 'Basketball Court Construction | BRZ Sports Infra',
+    description: 'FIBA-standard basketball court construction with PP interlocking tiles, acrylic, PVC, and wooden flooring. Turnkey basketball court solutions by BRZ Constructions.'
   }
 },
 {
@@ -388,7 +388,7 @@ export const sportsData: SportData[] = [
   standard: 'WSF Standard',
   description: 'Premium squash court construction with PVC, wooden, and acrylic surfaces, glass back walls, and complete turnkey delivery.',
   about: [
-  'LayingStone Sports Infra constructs squash courts with premium surface systems and structural elements engineered for the fast-paced demands of the sport. Our courts are built for consistent ball response, player safety, and long-term durability.',
+  'BRZ Sports Infra constructs squash courts with premium surface systems and structural elements engineered for the fast-paced demands of the sport. Our courts are built for consistent ball response, player safety, and long-term durability.',
   'We offer PVC flooring, wooden flooring, and acrylic surface systems for squash — each providing the grip, cushioning, and performance characteristics required for competitive and recreational play.',
   'Every squash court project includes complete civil base preparation, accurate line markings, glass back walls where required, fencing, and lighting — delivered as a complete turnkey solution.'],
 
@@ -425,8 +425,8 @@ export const sportsData: SportData[] = [
 
   standards: ['WSF – World Squash Federation (design reference)', 'IS Codes for Civil Works'],
   seo: {
-    title: 'Squash Court Construction | LayingStone Sports Infra',
-    description: 'Premium squash court construction with PVC, wooden, and acrylic surfaces. Complete turnkey squash court solutions by LayingStone.'
+    title: 'Squash Court Construction | BRZ Sports Infra',
+    description: 'Premium squash court construction with PVC, wooden, and acrylic surfaces. Complete turnkey squash court solutions by BRZ Constructions.'
   }
 },
 {
@@ -441,7 +441,7 @@ export const sportsData: SportData[] = [
   standard: 'World Athletics',
   description: 'World Athletics-standard synthetic PU athletic tracks engineered for consistent performance, excellent traction, and all-weather durability.',
   about: [
-  'LayingStone Sports Infra constructs synthetic athletic tracks using polyurethane (PU) surface systems engineered to World Athletics standards. Our tracks are built for consistent performance, excellent traction, and all-weather durability.',
+  'BRZ Sports Infra constructs synthetic athletic tracks using polyurethane (PU) surface systems engineered to World Athletics standards. Our tracks are built for consistent performance, excellent traction, and all-weather durability.',
   'Our PU athletic track surfaces are designed for schools, universities, sports academies, and professional athletics facilities. Each track is constructed with precision civil base work, proper drainage, accurate lane markings, and complete ancillary installations.',
   'We deliver complete turnkey athletic track projects — from site survey and civil base preparation to surface installation, line markings, and final handover.'],
 
@@ -467,8 +467,8 @@ export const sportsData: SportData[] = [
 
   standards: ['World Athletics – International Athletics Standards', 'IS Codes for Civil Works'],
   seo: {
-    title: 'Athletic Track Construction | LayingStone Sports Infra',
-    description: 'World Athletics-standard synthetic PU athletic track construction with complete civil works and lane markings. Turnkey athletic track solutions by LayingStone.'
+    title: 'Athletic Track Construction | BRZ Sports Infra',
+    description: 'World Athletics-standard synthetic PU athletic track construction with complete civil works and lane markings. Turnkey athletic track solutions by BRZ Constructions.'
   }
 },
 {
@@ -483,7 +483,7 @@ export const sportsData: SportData[] = [
   standard: 'BCCI Standard',
   description: 'Professional cricket ground construction and practice net installations for schools, academies, and clubs across Bengaluru.',
   about: [
-  'LayingStone Sports Infra constructs cricket grounds and practice net facilities for schools, sports academies, residential communities, and professional clubs. Our cricket infrastructure is built for performance, safety, and long-term durability.',
+  'BRZ Sports Infra constructs cricket grounds and practice net facilities for schools, sports academies, residential communities, and professional clubs. Our cricket infrastructure is built for performance, safety, and long-term durability.',
   'We construct cricket practice nets with artificial turf surfaces, structural netting systems, and complete civil base works — delivering facilities that serve training needs at every level.',
   'Our cricket ground solutions include complete civil base preparation, pitch preparation, boundary fencing, floodlighting, and practice net installations — all delivered as a complete turnkey project.'],
 
@@ -510,8 +510,8 @@ export const sportsData: SportData[] = [
 
   standards: ['IS Codes for Civil Works', 'BCCI Guidelines (design reference)'],
   seo: {
-    title: 'Cricket Ground Construction | LayingStone Sports Infra',
-    description: 'Professional cricket ground construction and practice net installations with artificial turf surfaces. Turnkey cricket infrastructure solutions by LayingStone.'
+    title: 'Cricket Ground Construction | BRZ Sports Infra',
+    description: 'Professional cricket ground construction and practice net installations with artificial turf surfaces. Turnkey cricket infrastructure solutions by BRZ Constructions.'
   }
 },
 {
@@ -526,7 +526,7 @@ export const sportsData: SportData[] = [
   standard: 'FIP Certified',
   description: 'FIP-certified padel courts with toughened glass panels, steel structure, and premium artificial turf. Available in Full Panoramic, Panoramic, and Standard models.',
   about: [
-  'LayingStone Sports Infra constructs FIP (International Padel Federation) certified padel courts with precision-engineered steel structures, toughened glass panels, and premium artificial turf surfaces.',
+  'BRZ Sports Infra constructs FIP (International Padel Federation) certified padel courts with precision-engineered steel structures, toughened glass panels, and premium artificial turf surfaces.',
   'Our padel courts are available in three models — Full Panoramic, Panoramic, and Standard — to suit different environments, visibility requirements, and budgets. Each court is built to the official padel court dimensions: 20m length × 10m width × 4m height.',
   'The artificial turf surface features a 13mm pile height with 8,800 Dtex and 35 stitches per cm — engineered for optimal ball response and player performance. Every court is delivered as a complete turnkey project.'],
 
@@ -584,8 +584,8 @@ export const sportsData: SportData[] = [
 
   standards: ['FIP – International Padel Federation', 'IS Codes for Civil Works'],
   seo: {
-    title: 'Padel Court Construction | LayingStone Sports Infra',
-    description: 'FIP-certified padel court construction with toughened glass panels, steel structure, and premium artificial turf. Full Panoramic, Panoramic, and Standard models by LayingStone.'
+    title: 'Padel Court Construction | BRZ Sports Infra',
+    description: 'FIP-certified padel court construction with toughened glass panels, steel structure, and premium artificial turf. Full Panoramic, Panoramic, and Standard models by BRZ Constructions.'
   }
 },
 {
@@ -600,7 +600,7 @@ export const sportsData: SportData[] = [
   standard: 'Premium Grade',
   description: 'Premium skating rink construction with PP interlocking tiles and smooth surfaces for indoor and outdoor skating facilities.',
   about: [
-  'LayingStone Sports Infra constructs skating rinks with premium surface systems engineered for smooth, safe, and durable skating experiences. Our rinks are built for schools, residential communities, recreational facilities, and sports clubs.',
+  'BRZ Sports Infra constructs skating rinks with premium surface systems engineered for smooth, safe, and durable skating experiences. Our rinks are built for schools, residential communities, recreational facilities, and sports clubs.',
   'We use PP interlocking tile systems for skating rinks — providing a smooth, durable surface with excellent load capacity and long-term performance. Each rink is constructed with precision civil base work and complete ancillary installations.',
   'Our skating rink solutions include complete civil base preparation, surface installation, perimeter fencing, lighting, and safety features — all delivered as a complete turnkey project.'],
 
@@ -628,8 +628,8 @@ export const sportsData: SportData[] = [
 
   standards: ['IS Codes for Civil Works', 'Safety Standards for Recreational Facilities'],
   seo: {
-    title: 'Skating Rink Construction | LayingStone Sports Infra',
-    description: 'Premium skating rink construction with PP interlocking tiles for indoor and outdoor facilities. Turnkey skating rink solutions by LayingStone.'
+    title: 'Skating Rink Construction | BRZ Sports Infra',
+    description: 'Premium skating rink construction with PP interlocking tiles for indoor and outdoor facilities. Turnkey skating rink solutions by BRZ Constructions.'
   }
 },
 {
@@ -644,7 +644,7 @@ export const sportsData: SportData[] = [
   standard: 'Multi-Standard',
   description: 'Versatile multi-sport court construction with PP interlocking tiles, acrylic, and PVC surfaces for schools, communities, and corporate campuses.',
   about: [
-  'LayingStone Sports Infra constructs multipurpose courts that serve multiple sports on a single surface — combining badminton, basketball, volleyball, tennis, and other sports within a single facility footprint.',
+  'BRZ Sports Infra constructs multipurpose courts that serve multiple sports on a single surface — combining badminton, basketball, volleyball, tennis, and other sports within a single facility footprint.',
   'Our multipurpose court solutions use PP interlocking tiles, acrylic, and PVC surface systems — each providing the versatility, durability, and performance required for multi-sport use.',
   'Every multipurpose court project includes complete civil base preparation, multi-sport line markings, fencing, lighting, and sport-specific accessories — delivered as a complete turnkey solution.'],
 
@@ -687,8 +687,8 @@ export const sportsData: SportData[] = [
 
   standards: ['FIBA (basketball)', 'BWF (badminton)', 'ITF (tennis)', 'IS Codes for Civil Works'],
   seo: {
-    title: 'Multipurpose Court Construction | LayingStone Sports Infra',
-    description: 'Versatile multi-sport court construction with PP interlocking tiles, acrylic, and PVC surfaces for schools, communities, and corporate campuses. Turnkey solutions by LayingStone.'
+    title: 'Multipurpose Court Construction | BRZ Sports Infra',
+    description: 'Versatile multi-sport court construction with PP interlocking tiles, acrylic, and PVC surfaces for schools, communities, and corporate campuses. Turnkey solutions by BRZ Constructions.'
   }
 }];
 

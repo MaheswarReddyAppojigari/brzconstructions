@@ -52,7 +52,7 @@ export default function TestimonialsSection() {
                 <div className="w-12 h-12 rounded-full overflow-hidden flex-shrink-0 ring-2 ring-accent/20">
                   <AppImage
                     src={t?.avatar}
-                    alt={`${t?.name} — satisfied LayingStone client`}
+                    alt={`${t?.name} — satisfied BRZ Constructions client`}
                     width={48}
                     height={48}
                     className="object-cover"
