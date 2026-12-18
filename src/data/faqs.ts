@@ -8,32 +8,37 @@ export interface FAQ {
 export const homeFaqs: FAQ[] = [
   {
     id: '1',
-    question: 'What areas do you serve across India?',
-    answer: 'BRZ Constructions currently operates across major cities including Bangalore, Chennai, Hyderabad, Pune, Mumbai, Delhi NCR, and Coimbatore. We are rapidly expanding to Tier-2 cities as well.',
-    category: 'general',
+    question: 'Does BRZ Constructions handle both civil construction and turnkey interiors?',
+    answer:
+      'Yes. BRZ Constructions is built as an integrated all-services partner. Our in-house teams manage architectural design, structural & civil construction, MEP systems, and bespoke residential & commercial interiors under one unified contract.',
+    category: 'services',
   },
   {
     id: '2',
-    question: 'How long does a typical residential construction take?',
-    answer: 'A standard individual house (1,500–2,500 sq.ft) typically takes 10–14 months. Larger villas may take 14–20 months depending on complexity and customizations.',
-    category: 'timeline',
+    question: 'Which cities and regions do you execute projects in?',
+    answer:
+      'We actively deliver turnkey projects across Bengaluru, Hyderabad, Chennai, Pune, Mumbai, Kochi, and Coimbatore, with dedicated engineering teams for commercial and industrial commissions pan-India.',
+    category: 'general',
   },
   {
     id: '3',
-    question: 'Do you provide a structural warranty?',
-    answer: 'Yes. Our packages come with structural warranties ranging from 5 years (Essential) to Lifetime (Luxury). All warranties are backed by written agreements.',
-    category: 'warranty',
-  },
-  {
-    id: '4',
-    question: 'Are there any hidden charges?',
-    answer: 'Absolutely not. BRZ Constructions operates on complete transparency. Your package price covers everything listed in the inclusions. Any exclusions (like government fees) are clearly communicated upfront.',
+    question: 'How does BRZ ensure zero hidden costs and schedule predictability?',
+    answer:
+      'Before breaking ground, you receive an itemised Bill of Quantities (BOQ), locked material specifications, and a milestone-linked payment schedule. Progress is tracked weekly with photo, video, and quality audit logs.',
     category: 'pricing',
   },
   {
+    id: '4',
+    question: 'What structural and workmanship warranties do you provide?',
+    answer:
+      'Every BRZ Constructions build is backed by written warranties — from 5-year to Lifetime structural protection on residential packages, alongside dedicated waterproofing and workmanship defect-liability support.',
+    category: 'warranty',
+  },
+  {
     id: '5',
-    question: 'Can I visit an ongoing construction site?',
-    answer: 'Yes, we encourage client site visits. You will also receive daily photo/video updates through our project management app and have a dedicated project manager as your single point of contact.',
+    question: 'Can I engage BRZ for a single service like interiors or commercial fit-out?',
+    answer:
+      'Absolutely. While many clients choose our full end-to-end turnkey delivery, each BRZ division — Residential Construction, Commercial Construction, Residential Interiors, and Commercial Interiors — can also be engaged independently.',
     category: 'process',
   },
 ];
@@ -41,44 +46,44 @@ export const homeFaqs: FAQ[] = [
 export const residentialFaqs: FAQ[] = [
   {
     id: '1',
-    question: 'How is pricing calculated?',
-    answer: 'Pricing is per square foot of built-up area. The rate includes all materials, labor, project management, and quality checks as specified in your chosen package. GST is charged additionally at 18%.',
+    question: 'How is residential turnkey pricing structured?',
+    answer:
+      'Pricing is calculated per square foot of built-up area based on your selected specification tier. Every package details structural steel grades, cement brands, flooring, MEP fittings, and finishes upfront—with GST billed transparently as applicable.',
     category: 'pricing',
   },
   {
     id: '2',
-    question: 'What is included in the package price?',
-    answer: 'Each package includes: architectural drawings, structural design, all civil work, MEP (mechanical, electrical, plumbing), flooring, painting, doors, windows, and project management. Specific brands vary by package tier.',
+    question: 'Can BRZ integrate custom interiors into my residential build?',
+    answer:
+      'Yes. Because our residential construction and interior design teams operate under one roof, your modular kitchens, wardrobes, lighting, and custom millwork are coordinated early to eliminate rework and speed up move-in.',
     category: 'inclusions',
   },
   {
     id: '3',
-    question: 'How long does construction take?',
-    answer: 'For a 2,000 sq.ft house: Essential/Classic takes 10–12 months, Premium takes 12–14 months, and Luxury is custom-planned. Timelines include a 15-day buffer for weather and material delays.',
+    question: 'What is the typical build timeline for a custom villa or home?',
+    answer:
+      'A 1,800–2,500 sq.ft residence typically completes in 10–13 months from foundation to handover. Larger multi-level villas or integrated construction-plus-interior commissions follow a custom critical-path schedule agreed before contract sign-off.',
     category: 'timeline',
   },
   {
     id: '4',
-    question: 'Can materials be customized or upgraded?',
-    answer: 'Yes. You can upgrade specific materials within or across packages. For example, upgrading flooring from Kajaria to Italian marble is possible with transparent cost addition. We provide detailed upgrade quotes.',
+    question: 'Can I upgrade specific materials or brands within a package?',
+    answer:
+      'Yes. You can customise individual line items—such as upgrading vitrified tiles to Italian marble, adding smart automation, or selecting bespoke veneer joinery—with exact delta pricing shown before approval.',
     category: 'materials',
   },
   {
     id: '5',
-    question: 'Is GST included in the package price?',
-    answer: 'No. The per sq.ft rate is exclusive of GST. GST is charged at 18% on the construction contract value as per government regulations. This is clearly mentioned in your contract.',
-    category: 'pricing',
+    question: 'How do you verify material quality on site?',
+    answer:
+      'BRZ sources directly from authorised distributors of TATA, JSW, UltraTech, Kajaria, Jaquar, and Schneider. Every steel lot, concrete pour, and waterproofing stage passes documented 100+ point engineering checks.',
+    category: 'quality',
   },
   {
     id: '6',
-    question: 'Do you provide a warranty?',
-    answer: 'Yes. Essential: 5-year structural warranty. Classic: 7-year. Premium: 10-year. Luxury: Lifetime structural warranty. All warranties are in writing and cover structural defects, waterproofing, and workmanship.',
+    question: 'What warranty coverage comes with a BRZ home?',
+    answer:
+      'Essential includes a 5-year structural warranty, Classic includes 7 years, Premium includes 10 years, and Luxury carries Lifetime structural support—alongside dedicated waterproofing and workmanship guarantees.',
     category: 'warranty',
-  },
-  {
-    id: '7',
-    question: 'Can I track project progress?',
-    answer: 'Absolutely. Every project gets a dedicated project manager who sends daily updates (photos + videos). You also get access to our online project tracking portal for real-time milestone updates and billing transparency.',
-    category: 'process',
   },
 ];

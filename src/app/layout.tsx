@@ -17,8 +17,8 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://brzconstructions.in'),
-  title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
-  description: 'BRZ Constructions delivers end-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India. Transparent pricing, branded materials, and turnkey solutions.',
+  title: 'BRZ Constructions — Complete Construction & Interior Services in India',
+  description: 'BRZ Constructions delivers end-to-end residential construction, commercial & industrial builds, and turnkey residential & commercial interiors across India. Transparent pricing, branded materials, and single-point accountability.',
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
@@ -26,16 +26,16 @@ export const metadata: Metadata = {
     ],
   },
   openGraph: {
-    title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
-    description: 'End-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India.',
+    title: 'BRZ Constructions — Complete Construction & Interior Services in India',
+    description: 'End-to-end residential construction, commercial builds, and turnkey interiors across India.',
     url: 'https://brzconstructions.in',
     siteName: 'BRZ Constructions',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
-    description: 'End-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India.',
+    title: 'BRZ Constructions — Complete Construction & Interior Services in India',
+    description: 'End-to-end residential construction, commercial builds, and turnkey interiors across India.',
   },
 };
 

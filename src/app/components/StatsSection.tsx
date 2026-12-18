@@ -6,28 +6,29 @@ interface Stat {
   value: number;
   suffix: string;
   label: string;
-  prefix?: string;
+  sublabel: string;
 }
 
 const stats: Stat[] = [
-  { value: 12, suffix: '+', label: 'Years of Experience' },
-  { value: 70, suffix: '+', label: 'Projects Completed' },
-  { value: 98, suffix: '%', label: 'Client Satisfaction' },
-  { value: 1, suffix: ' Million+', label: 'Sq.Ft Delivered' },
+  { value: 4, suffix: '', label: 'Core Service Divisions', sublabel: 'Construction & turnkey interiors' },
+  { value: 140, suffix: '+', label: 'Turnkey Commissions', sublabel: 'Residential, corporate & industrial' },
+  { value: 1.4, suffix: 'M+', label: 'Sq.Ft Engineered', sublabel: 'Precision-built across India' },
+  { value: 100, suffix: '%', label: 'Single-Point Ownership', sublabel: 'Zero third-party blame' },
 ];
 
-function CountUp({ target, suffix, prefix }: { target: number; suffix: string; prefix?: string }) {
+function CountUp({ target, suffix }: { target: number; suffix: string }) {
   const [count, setCount] = useState(0);
   const ref = useRef<HTMLSpanElement>(null);
   const started = useRef(false);
+  const isDecimal = !Number.isInteger(target);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting && !started.current) {
           started.current = true;
-          const duration = 2000;
-          const steps = 60;
+          const duration = 1800;
+          const steps = 45;
           const increment = target / steps;
           let current = 0;
           const timer = setInterval(() => {
@@ -36,21 +37,20 @@ function CountUp({ target, suffix, prefix }: { target: number; suffix: string; p
               setCount(target);
               clearInterval(timer);
             } else {
-              setCount(Math.floor(current));
+              setCount(isDecimal ? Number(current.toFixed(1)) : Math.floor(current));
             }
           }, duration / steps);
         }
       },
-      { threshold: 0.5 }
+      { threshold: 0.4 }
     );
     if (ref.current) observer.observe(ref.current);
     return () => observer.disconnect();
-  }, [target]);
+  }, [target, isDecimal]);
 
   return (
     <span ref={ref}>
-      {prefix}
-      {count}
+      {isDecimal ? count.toFixed(1) : count}
       {suffix}
     </span>
   );
@@ -58,15 +58,19 @@ function CountUp({ target, suffix, prefix }: { target: number; suffix: string; p
 
 export default function StatsSection() {
   return (
-    <section className="bg-[#1B262C] py-12" aria-label="Company statistics">
+    <section
+      className="bg-[#1B262C] border-y border-[#3282B8]/25 py-12"
+      aria-label="BRZ Constructions Impact"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x lg:divide-white/10">
           {stats.map((stat) => (
             <div key={stat.label} className="text-center lg:px-8">
-              <div className="text-3xl lg:text-4xl font-bold text-[#BBE1FA] mb-1">
-                <CountUp target={stat.value} suffix={stat.suffix} prefix={stat.prefix} />
+              <div className="text-3xl lg:text-4xl font-extrabold text-[#BBE1FA] tracking-tight mb-1">
+                <CountUp target={stat.value} suffix={stat.suffix} />
               </div>
-              <p className="text-white/70 text-sm font-medium">{stat.label}</p>
+              <p className="text-white text-sm font-semibold">{stat.label}</p>
+              <p className="text-white/50 text-xs mt-0.5">{stat.sublabel}</p>
             </div>
           ))}
         </div>

@@ -100,22 +100,6 @@ const industries = [
     ),
   },
   {
-    name: 'Sports',
-    desc: 'Stadiums, courts, tracks',
-    icon: (
-      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-        {/* Simple stadium arc */}
-        <path d="M6 48C6 48 6 28 32 28C58 28 58 48 58 48" stroke={GOLD} strokeWidth={STROKE} strokeLinecap="round"/>
-        <line x1="6" y1="48" x2="58" y2="48" stroke={GOLD} strokeWidth={STROKE} strokeLinecap="round"/>
-        <line x1="6" y1="54" x2="58" y2="54" stroke={GOLD} strokeWidth={1.8} strokeLinecap="round"/>
-        <line x1="6" y1="48" x2="6" y2="58" stroke={GOLD} strokeWidth={STROKE} strokeLinecap="round"/>
-        <line x1="58" y1="48" x2="58" y2="58" stroke={GOLD} strokeWidth={STROKE} strokeLinecap="round"/>
-        <line x1="32" y1="28" x2="32" y2="16" stroke={GOLD} strokeWidth={STROKE} strokeLinecap="round"/>
-        <line x1="24" y1="16" x2="40" y2="16" stroke={GOLD} strokeWidth={STROKE} strokeLinecap="round"/>
-      </svg>
-    ),
-  },
-  {
     name: 'Government',
     desc: 'Public infrastructure, civic projects',
     icon: (

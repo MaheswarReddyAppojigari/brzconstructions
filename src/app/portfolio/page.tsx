@@ -5,8 +5,14 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingButtons from '@/components/FloatingButtons';
 import Link from 'next/link';
+import Image from 'next/image';
 
-type Category = 'All' | 'Residential' | 'Commercial' | 'Residential Interiors' | 'Commercial Interiors' | 'Sport Infra' | 'Landscaping';
+type Category =
+  | 'All'
+  | 'Residential'
+  | 'Commercial'
+  | 'Residential Interiors'
+  | 'Commercial Interiors';
 
 interface Project {
   id: number;
@@ -16,31 +22,104 @@ interface Project {
   year: string;
   area: string;
   desc: string;
-  emoji: string;
+  image: string;
   featured?: boolean;
 }
 
-
 const projects: Project[] = [
-  { id: 1, name: 'Prestige Villa, Whitefield', category: 'Residential', location: 'Bangalore', year: '2025', area: '4,200 sq.ft', desc: 'A contemporary 4BHK villa with premium finishes, landscaped garden, and smart home integration.', emoji: '🏡', featured: true },
-  { id: 2, name: 'Skyline Corporate Park', category: 'Commercial', location: 'Hyderabad', year: '2025', area: '45,000 sq.ft', desc: 'Grade-A office complex with IGBC Green certification, modern amenities, and flexible floor plates.', emoji: '🏢', featured: true },
-  { id: 3, name: 'Serene Living Interiors', category: 'Residential Interiors', location: 'Chennai', year: '2024', area: '2,800 sq.ft', desc: 'Complete 3BHK interior transformation with modular kitchen, custom wardrobes, and luxury bathrooms.', emoji: '🛋️', featured: true },
-  { id: 4, name: 'TechHub Office Fit-out', category: 'Commercial Interiors', location: 'Pune', year: '2025', area: '8,500 sq.ft', desc: 'Activity-based office design for a leading IT company with collaborative zones and branded environments.', emoji: '💼' },
-  { id: 5, name: 'Champions Arena', category: 'Sport Infra', location: 'Bangalore', year: '2024', area: '12,000 sq.ft', desc: 'FIFA-certified synthetic turf football pitch with floodlighting, drainage, and spectator seating.', emoji: '⚽', featured: true },
-  { id: 6, name: 'Green Oasis Garden', category: 'Landscaping', location: 'Hyderabad', year: '2025', area: '6,000 sq.ft', desc: 'Tropical residential garden with water feature, pergola, outdoor lighting, and lawn development.', emoji: '🌿' },
-  { id: 7, name: 'Heritage Bungalow Renovation', category: 'Residential', location: 'Mysore', year: '2024', area: '5,500 sq.ft', desc: 'Complete renovation of a heritage bungalow preserving original character while adding modern amenities.', emoji: '🏠' },
-  { id: 8, name: 'Metro Retail Complex', category: 'Commercial', location: 'Mumbai', year: '2024', area: '28,000 sq.ft', desc: 'Multi-level retail complex with premium anchor stores, food court, and entertainment zone.', emoji: '🛍️' },
-  { id: 9, name: 'Luxury Penthouse Interiors', category: 'Residential Interiors', location: 'Bangalore', year: '2025', area: '4,500 sq.ft', desc: 'Ultra-luxury penthouse interior with Italian marble, custom furniture, and smart home automation.', emoji: '✨' },
-  { id: 10, name: 'Grand Hotel Lobby', category: 'Commercial Interiors', location: 'Chennai', year: '2024', area: '12,000 sq.ft', desc: 'Five-star hotel lobby and common area fit-out with premium materials and bespoke lighting design.', emoji: '🏨' },
-  { id: 11, name: 'Olympic Training Centre', category: 'Sport Infra', location: 'Pune', year: '2024', area: '25,000 sq.ft', desc: 'Multi-sport indoor facility with certified surfaces for basketball, badminton, and athletics.', emoji: '🏟️' },
-  { id: 12, name: 'Corporate Campus Grounds', category: 'Landscaping', location: 'Bangalore', year: '2025', area: '2 acres', desc: 'Complete landscaping of a corporate campus with formal gardens, water features, and outdoor seating.', emoji: '🌳' },
-  { id: 13, name: 'Riverside Luxury Homes', category: 'Residential', location: 'Kochi', year: '2023', area: '3,800 sq.ft', desc: 'Cluster of 8 luxury villas with river views, private pools, and premium construction quality.', emoji: '🏘️' },
-  { id: 14, name: 'Medical Centre Construction', category: 'Commercial', location: 'Hyderabad', year: '2023', area: '18,000 sq.ft', desc: 'NABH-compliant medical centre with OT suites, ICU, and diagnostic facilities.', emoji: '🏥' },
-  { id: 15, name: 'Modern Villa Interiors', category: 'Residential Interiors', location: 'Hyderabad', year: '2023', area: '3,200 sq.ft', desc: 'Contemporary villa interiors with open-plan living, modular kitchen, and home theatre.', emoji: '🛏️' },
-  { id: 16, name: 'Tennis Academy Courts', category: 'Sport Infra', location: 'Chennai', year: '2023', area: '8,000 sq.ft', desc: 'Four ITF-standard tennis courts with synthetic surface, lighting, and spectator gallery.', emoji: '🎾' },
+  {
+    id: 1,
+    name: 'BRZ Horizon Cantilever Villa',
+    category: 'Residential',
+    location: 'Sadashivanagar, Bengaluru',
+    year: '2026',
+    area: '4,800 sq.ft',
+    desc: 'Cantilevered concrete and glass residence delivered turnkey with infinity pool, smart automation, and custom interiors.',
+    image: '/assets/images/brz/residential-villa.jpg',
+    featured: true,
+  },
+  {
+    id: 2,
+    name: 'Aetheris Tech & Corporate Plaza',
+    category: 'Commercial',
+    location: 'OMR, Chennai',
+    year: '2026',
+    area: '38,000 sq.ft',
+    desc: 'Grade-A curtain-wall corporate headquarters engineered with high-efficiency HVAC, chilled-water MEP, and granite entry plaza.',
+    image: '/assets/images/brz/commercial-hub.jpg',
+    featured: true,
+  },
+  {
+    id: 3,
+    name: 'Sovereign Double-Height Residence',
+    category: 'Residential Interiors',
+    location: 'Jubilee Hills, Hyderabad',
+    year: '2025',
+    area: '3,600 sq.ft',
+    desc: 'Full-home architectural interior commission featuring honed marble flooring, charcoal oak millwork, and circadian linear lighting.',
+    image: '/assets/images/brz/residential-interiors.jpg',
+    featured: true,
+  },
+  {
+    id: 4,
+    name: 'Verve Executive Workplace',
+    category: 'Commercial Interiors',
+    location: 'Hinjewadi, Pune',
+    year: '2025',
+    area: '18,500 sq.ft',
+    desc: 'Turnkey multi-floor office fit-out combining acoustic glass boardrooms, slatted timber ceilings, and modular workstations.',
+    image: '/assets/images/brz/commercial-interiors.jpg',
+    featured: true,
+  },
+  {
+    id: 5,
+    name: 'Northstar Atrium Residence',
+    category: 'Residential',
+    location: 'Whitefield, Bengaluru',
+    year: '2025',
+    area: '3,950 sq.ft',
+    desc: 'Turnkey 4BHK architectural residence built with M25 concrete, double-glazed UPVC facades, and solar-ready MEP.',
+    image: '/assets/images/brz/residential-villa.jpg',
+  },
+  {
+    id: 8,
+    name: 'Meridian Logistics & PEB Park',
+    category: 'Commercial',
+    location: 'Sriperumbudur, Chennai',
+    year: '2025',
+    area: '62,000 sq.ft',
+    desc: 'High-bay pre-engineered warehouse and administrative block built with laser-screeded industrial flooring.',
+    image: '/assets/images/brz/commercial-hub.jpg',
+  },
+  {
+    id: 9,
+    name: 'Lumina Penthouse Interiors',
+    category: 'Residential Interiors',
+    location: 'Indiranagar, Bengaluru',
+    year: '2026',
+    area: '4,100 sq.ft',
+    desc: 'Minimalist penthouse interiors integrating bespoke Italian kitchen systems, concealed wardrobes, and recessed architectural lighting.',
+    image: '/assets/images/brz/residential-interiors.jpg',
+  },
+  {
+    id: 10,
+    name: 'Kinetix R&D Innovation Centre',
+    category: 'Commercial Interiors',
+    location: 'HITEC City, Hyderabad',
+    year: '2025',
+    area: '22,000 sq.ft',
+    desc: 'Collaborative engineering campus fit-out with acoustic pods, town-hall amphitheatre, and enterprise server room MEP.',
+    image: '/assets/images/brz/commercial-interiors.jpg',
+  },
 ];
 
-const categories: Category[] = ['All', 'Residential', 'Commercial', 'Residential Interiors', 'Commercial Interiors', 'Sport Infra', 'Landscaping'];
+const categories: Category[] = [
+  'All',
+  'Residential',
+  'Commercial',
+  'Residential Interiors',
+  'Commercial Interiors',
+];
 
 const ITEMS_PER_PAGE = 9;
 
@@ -53,7 +132,11 @@ export default function PortfolioPage() {
   const filtered = useMemo(() => {
     return projects.filter((p) => {
       const matchCat = activeCategory === 'All' || p.category === activeCategory;
-      const matchSearch = search === '' || p.name.toLowerCase().includes(search.toLowerCase()) || p.location.toLowerCase().includes(search.toLowerCase()) || p.category.toLowerCase().includes(search.toLowerCase());
+      const matchSearch =
+        search === '' ||
+        p.name.toLowerCase().includes(search.toLowerCase()) ||
+        p.location.toLowerCase().includes(search.toLowerCase()) ||
+        p.category.toLowerCase().includes(search.toLowerCase());
       return matchCat && matchSearch;
     });
   }, [activeCategory, search]);
@@ -78,20 +161,25 @@ export default function PortfolioPage() {
         {/* Hero */}
         <section className="relative min-h-[50vh] flex items-center justify-center overflow-hidden bg-[#1B262C]">
           <div className="absolute inset-0 bg-gradient-to-br from-[#1B262C] via-[#0F4C75] to-[#1B262C]" />
-          <div className="absolute inset-0 opacity-15"
-            style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, #3282B8 0%, transparent 60%)' }}
+          <div
+            className="absolute inset-0 opacity-20"
+            style={{
+              backgroundImage:
+                'radial-gradient(circle at 25% 40%, #3282B8 0%, transparent 55%), radial-gradient(circle at 75% 60%, #BBE1FA 0%, transparent 45%)',
+            }}
           />
           <div className="relative z-10 text-center px-4 max-w-3xl mx-auto pt-28 pb-16">
             <div className="inline-flex items-center gap-2 bg-[#BBE1FA]/15 border border-[#BBE1FA]/30 rounded-full px-4 py-1.5 mb-6">
               <span className="w-2 h-2 rounded-full bg-[#BBE1FA] animate-pulse" />
-              <span className="text-[#BBE1FA] text-sm font-medium">Our Portfolio</span>
+              <span className="text-[#BBE1FA] text-sm font-medium">BRZ Signature Portfolio</span>
             </div>
             <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight">
-              Projects That Define
-              <span className="block text-[#BBE1FA]">Our Legacy</span>
+              Built Across Every Discipline.
+              <span className="block text-[#BBE1FA]">Proof in Every Project.</span>
             </h1>
             <p className="text-white/75 text-lg">
-              500+ completed projects across residential, commercial, interiors, sports, and landscaping — each a testament to our commitment to quality.
+              140+ turnkey commissions delivered across residences, corporate hubs, and bespoke
+              residential &amp; commercial interiors.
             </p>
           </div>
         </section>
@@ -101,12 +189,11 @@ export default function PortfolioPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             {/* Search & Filters */}
             <div className="mb-10 space-y-6">
-              {/* Search */}
               <div className="max-w-md mx-auto">
                 <div className="relative">
                   <input
                     type="text"
-                    placeholder="Search projects by name, location, or category..."
+                    placeholder="Search projects by name, location, or division..."
                     value={search}
                     onChange={handleSearch}
                     className="w-full pl-12 pr-4 py-3 bg-white border border-[#CBE2F2] rounded-xl text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-[#3282B8] focus:ring-1 focus:ring-[#3282B8]"
@@ -115,7 +202,6 @@ export default function PortfolioPage() {
                 </div>
               </div>
 
-              {/* Category Filters */}
               <div className="flex flex-wrap gap-2 justify-center">
                 {categories.map((cat) => (
                   <button
@@ -128,14 +214,19 @@ export default function PortfolioPage() {
                     }`}
                   >
                     {cat}
-                    <span className={`ml-1.5 text-xs ${activeCategory === cat ? 'text-[#BBE1FA]' : 'text-gray-400'}`}>
-                      ({cat === 'All' ? projects.length : projects.filter(p => p.category === cat).length})
+                    <span
+                      className={`ml-1.5 text-xs ${activeCategory === cat ? 'text-[#BBE1FA]' : 'text-gray-400'}`}
+                    >
+                      (
+                      {cat === 'All'
+                        ? projects.length
+                        : projects.filter((p) => p.category === cat).length}
+                      )
                     </span>
                   </button>
                 ))}
               </div>
 
-              {/* Results count */}
               <p className="text-center text-gray-500 text-sm">
                 Showing {paginated.length} of {filtered.length} projects
                 {activeCategory !== 'All' && ` in ${activeCategory}`}
@@ -149,33 +240,42 @@ export default function PortfolioPage() {
                 {paginated.map((project) => (
                   <div
                     key={project.id}
-                    className="bg-white rounded-2xl overflow-hidden hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group cursor-pointer"
+                    className="bg-white rounded-2xl overflow-hidden border border-[#CBE2F2]/60 hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 group cursor-pointer"
                     onClick={() => setLightbox(project)}
                   >
-                    {/* Image Placeholder */}
-                    <div className="relative h-52 bg-gradient-to-br from-[#1B262C] to-[#0F4C75] flex items-center justify-center overflow-hidden">
-                      <span className="text-6xl opacity-30 group-hover:opacity-50 transition-opacity group-hover:scale-110 transition-transform duration-500">{project.emoji}</span>
+                    <div className="relative h-56 overflow-hidden bg-[#1B262C]">
+                      <Image
+                        src={project.image}
+                        alt={`${project.name} — ${project.category} by BRZ Constructions`}
+                        fill
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/80 via-transparent to-transparent" />
                       {project.featured && (
-                        <div className="absolute top-3 left-3 bg-[#BBE1FA] text-[#1B262C] text-xs font-bold px-2 py-1 rounded-full">
-                          Featured
+                        <div className="absolute top-3 left-3 bg-[#BBE1FA] text-[#1B262C] text-xs font-bold px-2.5 py-1 rounded-full">
+                          Signature
                         </div>
                       )}
-                      <div className="absolute top-3 right-3 bg-white/10 backdrop-blur-sm text-white text-xs px-2 py-1 rounded-full">
+                      <div className="absolute top-3 right-3 bg-[#1B262C]/75 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-full border border-white/15">
                         {project.category}
                       </div>
                     </div>
 
-                    {/* Content */}
                     <div className="p-6">
-                      <h3 className="font-bold text-[#1B262C] mb-2 group-hover:text-[#3282B8] transition-colors">{project.name}</h3>
-                      <p className="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">{project.desc}</p>
-                      <div className="flex flex-wrap gap-3 text-xs text-gray-400 mb-4">
+                      <h3 className="font-bold text-[#1B262C] mb-2 group-hover:text-[#0F4C75] transition-colors">
+                        {project.name}
+                      </h3>
+                      <p className="text-gray-500 text-sm leading-relaxed mb-4 line-clamp-2">
+                        {project.desc}
+                      </p>
+                      <div className="flex flex-wrap gap-3 text-xs text-gray-500 mb-4">
                         <span className="flex items-center gap-1">📍 {project.location}</span>
                         <span className="flex items-center gap-1">📅 {project.year}</span>
                         <span className="flex items-center gap-1">📐 {project.area}</span>
                       </div>
-                      <button className="text-[#0F4C75] text-sm font-semibold hover:text-[#3282B8] transition-colors flex items-center gap-1">
-                        View Details →
+                      <button className="text-[#0F4C75] text-sm font-semibold group-hover:text-[#3282B8] transition-colors flex items-center gap-1">
+                        View Case Brief →
                       </button>
                     </div>
                   </div>
@@ -204,7 +304,9 @@ export default function PortfolioPage() {
                     key={p}
                     onClick={() => setPage(p)}
                     className={`w-10 h-10 rounded-lg text-sm font-medium transition-colors ${
-                      page === p ? 'bg-[#0F4C75] text-white' : 'border border-[#CBE2F2] text-gray-600 hover:bg-[#0F4C75] hover:text-white hover:border-[#0F4C75]'
+                      page === p
+                        ? 'bg-[#0F4C75] text-white'
+                        : 'border border-[#CBE2F2] text-gray-600 hover:bg-[#0F4C75] hover:text-white hover:border-[#0F4C75]'
                     }`}
                   >
                     {p}
@@ -225,14 +327,25 @@ export default function PortfolioPage() {
         {/* CTA */}
         <section className="py-20 bg-gradient-to-r from-[#1B262C] to-[#0F4C75]">
           <div className="max-w-4xl mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Your Project Could Be Next</h2>
-            <p className="text-white/75 text-lg mb-10">Join 500+ satisfied clients who trusted BRZ Constructions to build their vision.</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+              Your Commission Could Be Next
+            </h2>
+            <p className="text-white/75 text-lg mb-10">
+              Partner with BRZ Constructions for single-point execution across residential,
+              commercial, and turnkey interior projects.
+            </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Link href="/contact" className="bg-[#3282B8] text-white font-semibold px-8 py-4 rounded-xl hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors">
+              <Link
+                href="/contact"
+                className="bg-[#3282B8] text-white font-semibold px-8 py-4 rounded-xl hover:bg-[#BBE1FA] hover:text-[#1B262C] transition-colors"
+              >
                 Start Your Project
               </Link>
-              <Link href="/residential-construction" className="border border-white/30 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors">
-                View Packages
+              <Link
+                href="/residential-construction"
+                className="border border-white/30 text-white font-semibold px-8 py-4 rounded-xl hover:bg-white/10 transition-colors"
+              >
+                View Residential Packages
               </Link>
             </div>
           </div>
@@ -249,19 +362,25 @@ export default function PortfolioPage() {
             className="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl"
             onClick={(e) => e.stopPropagation()}
           >
-            <div className="h-56 bg-gradient-to-br from-[#1B262C] to-[#0F4C75] flex items-center justify-center relative">
-              <span className="text-8xl opacity-40">{lightbox.emoji}</span>
+            <div className="h-56 relative bg-[#1B262C]">
+              <Image
+                src={lightbox.image}
+                alt={lightbox.name}
+                fill
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#1B262C]/70 via-transparent to-transparent" />
               <div className="absolute top-4 right-4">
                 <button
                   onClick={() => setLightbox(null)}
-                  className="w-8 h-8 rounded-full bg-white/20 hover:bg-white/40 flex items-center justify-center text-white transition-colors"
+                  className="w-8 h-8 rounded-full bg-black/40 hover:bg-black/60 flex items-center justify-center text-white transition-colors"
                 >
                   ✕
                 </button>
               </div>
               {lightbox.featured && (
                 <div className="absolute top-4 left-4 bg-[#BBE1FA] text-[#1B262C] text-xs font-bold px-3 py-1 rounded-full">
-                  Featured Project
+                  Signature Build
                 </div>
               )}
             </div>
@@ -272,7 +391,11 @@ export default function PortfolioPage() {
               <h3 className="text-xl font-bold text-[#1B262C] mb-3">{lightbox.name}</h3>
               <p className="text-gray-600 text-sm leading-relaxed mb-5">{lightbox.desc}</p>
               <div className="grid grid-cols-3 gap-4 mb-6">
-                {[['📍', 'Location', lightbox.location], ['📅', 'Year', lightbox.year], ['📐', 'Area', lightbox.area]].map(([icon, label, value]) => (
+                {[
+                  ['📍', 'Location', lightbox.location],
+                  ['📅', 'Year', lightbox.year],
+                  ['📐', 'Area', lightbox.area],
+                ].map(([icon, label, value]) => (
                   <div key={label} className="text-center p-3 bg-[#F4F9FD] rounded-xl">
                     <div className="text-lg mb-1">{icon}</div>
                     <div className="text-xs text-gray-400">{label}</div>
@@ -285,7 +408,7 @@ export default function PortfolioPage() {
                 className="w-full bg-[#0F4C75] text-white font-semibold py-3 rounded-xl hover:bg-[#3282B8] transition-colors text-center block"
                 onClick={() => setLightbox(null)}
               >
-                Enquire About Similar Project
+                Enquire About a Similar Build
               </Link>
             </div>
           </div>

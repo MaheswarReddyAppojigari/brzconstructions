@@ -208,7 +208,7 @@ export default function CommercialInteriorsPage() {
         <section className="relative min-h-screen flex items-end overflow-hidden">
           <div className="absolute inset-0">
             <Image
-              src="https://img.rocket.new/generatedImages/rocket_gen_img_14f25d44c-1777383205674.png"
+              src="/assets/images/brz/commercial-interiors.jpg"
               alt="Premium commercial office interior — BRZ Constructions commercial interiors"
               fill
               className="object-cover"

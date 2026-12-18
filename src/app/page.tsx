@@ -15,12 +15,12 @@ import FaqSection from '@/app/components/FaqSection';
 import CtaSection from '@/app/components/CtaSection';
 
 export const metadata: Metadata = {
-  title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
-  description: 'BRZ Constructions delivers end-to-end residential, commercial, interior, sports infrastructure, and landscaping services across India. Transparent pricing, branded materials, and turnkey solutions.',
+  title: 'BRZ Constructions — Complete Construction & Interior Services in India',
+  description: 'BRZ Constructions delivers end-to-end residential construction, commercial & industrial builds, and turnkey interiors across India. Transparent pricing, branded materials, and single-point accountability.',
   alternates: { canonical: 'https://brzconstructions.in' },
   openGraph: {
-    title: 'BRZ Constructions — Complete Construction & Infrastructure Services in India',
-    description: 'End-to-end residential, commercial, interior, sports infrastructure, and landscaping across India.',
+    title: 'BRZ Constructions — Complete Construction & Interior Services in India',
+    description: 'End-to-end residential construction, commercial builds, and turnkey interiors across India.',
     url: 'https://brzconstructions.in',
     images: [{ url: '/assets/images/app_logo.png', width: 1200, height: 630 }],
   },

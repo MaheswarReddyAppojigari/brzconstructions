@@ -21,8 +21,8 @@ export default function ResidentialAbout() {
           <div className={`relative transition-all duration-700 ${visible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-8'}`}>
             <div className="relative h-80 lg:h-[480px] rounded-2xl overflow-hidden card-shadow">
               <AppImage
-                src="https://img.rocket.new/generatedImages/rocket_gen_img_1a83393d1-1768482982554.png"
-                alt="Premium residential villa with manicured garden, bright natural light, elegant architecture"
+                src="/assets/images/brz/residential-interiors.jpg"
+                alt="Bespoke double-height residential living room crafted by BRZ Constructions"
                 fill
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw" />

@@ -32,7 +32,7 @@ const services = [
 {
   title: 'Institutional Buildings',
   image: "https://img.rocket.new/generatedImages/rocket_gen_img_1d2edfe3a-1772772327924.png",
-  alt: 'Premium corporate campus headquarters with landscaped grounds'
+  alt: 'Premium corporate campus headquarters exterior'
 },
 {
   title: 'Industrial Buildings',

@@ -8,7 +8,7 @@ import ContactMain from './components/ContactMain';
 
 export const metadata: Metadata = {
   title: 'Contact Us | BRZ Constructions',
-  description: 'Get in touch with BRZ Constructions for a free consultation on residential, commercial, interior, sports infrastructure, or landscaping projects. Call, WhatsApp, or fill our contact form.',
+  description: 'Get in touch with BRZ Constructions for a free consultation on residential construction, commercial projects, or turnkey interior design. Call, WhatsApp, or fill our contact form.',
   alternates: { canonical: 'https://brzconstructions.in/contact' },
   openGraph: {
     title: 'Contact BRZ Constructions — Free Construction Consultation',

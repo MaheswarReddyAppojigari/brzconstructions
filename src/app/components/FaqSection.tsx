@@ -5,12 +5,17 @@ import { ChevronDownIcon } from '@heroicons/react/24/outline';
 import { homeFaqs } from '@/data/faqs';
 
 export default function FaqSection() {
-  const [open, setOpen] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>('1');
   const [visible, setVisible] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const observer = new IntersectionObserver(([e]) => { if (e.isIntersecting) setVisible(true); }, { threshold: 0.1 });
+    const observer = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) setVisible(true);
+      },
+      { threshold: 0.1 }
+    );
     if (ref?.current) observer?.observe(ref?.current);
     return () => observer?.disconnect();
   }, []);
@@ -18,11 +23,15 @@ export default function FaqSection() {
   return (
     <section className="section-pad bg-secondary" aria-labelledby="faq-heading" ref={ref}>
       <div className="max-w-3xl mx-auto container-pad">
-        <div className={`text-center mb-14 transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+        <div
+          className={`text-center mb-14 transition-all duration-700 ${visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}
+        >
           <div className="accent-line mx-auto mb-4" />
-          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">FAQ</p>
+          <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">
+            Clarity First
+          </p>
           <h2 id="faq-heading" className="text-section-title font-bold text-foreground">
-            Frequently Asked Questions
+            Everything You Need to Know
           </h2>
         </div>
 
@@ -30,7 +39,7 @@ export default function FaqSection() {
           {homeFaqs?.map((faq, i) => (
             <div
               key={faq?.id}
-              className={`bg-card rounded-xl card-shadow transition-all duration-700 ${
+              className={`bg-card rounded-xl border border-border/70 card-shadow transition-all duration-700 ${
                 visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
               }`}
               style={{ transitionDelay: `${i * 80}ms` }}

@@ -6,10 +6,8 @@ const footerLinks = {
   services: [
     { label: 'Residential Construction', href: '/residential-construction' },
     { label: 'Commercial Construction', href: '/commercial' },
-    { label: 'Residential Interiors', href: '/residential-interiors' },
-    { label: 'Commercial Interiors', href: '/commercial-interiors' },
-    { label: 'Sport Infrastructure', href: '/sport-infra' },
-    { label: 'Landscaping', href: '/landscaping' },
+    { label: 'Residential Interiors', href: '/services/interiors/residential' },
+    { label: 'Commercial Interiors', href: '/services/interiors/commercial' },
   ],
   company: [
     { label: 'About Us', href: '/#about' },
@@ -37,8 +35,11 @@ export default function Footer() {
               <AppLogo variant="mark" tone="light" size={44} />
               <span className="font-bold text-xl tracking-tight text-white">BRZ Constructions</span>
             </div>
-            <p className="text-white/65 text-sm leading-relaxed mb-6">
-              Full-service construction &amp; infrastructure company delivering residential, commercial, interior, sports, and landscaping solutions across India.
+            <p className="text-white/70 text-sm leading-relaxed mb-3">
+              One Partner. Every Space. Built Without Compromise.
+            </p>
+            <p className="text-white/55 text-xs leading-relaxed mb-6">
+              All-service construction &amp; interior execution partner delivering residential builds, commercial complexes, and turnkey interiors across India.
             </p>
             <div className="flex gap-3">
               {['facebook', 'instagram', 'linkedin', 'youtube']?.map((social) => (

@@ -21,8 +21,6 @@ export const navItems: NavItem[] = [
           { label: 'Commercial Interiors', href: '/services/interiors/commercial' },
         ],
       },
-      { label: 'Sport Infra', href: '/sport-infra' },
-      { label: 'Landscaping', href: '/landscaping' },
     ],
   },
   { label: 'Industries', href: '/industries' },

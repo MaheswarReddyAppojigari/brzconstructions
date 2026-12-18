@@ -50,13 +50,6 @@ const industries = [
     href: '/commercial',
   },
   {
-    icon: '⚽',
-    title: 'Sports',
-    desc: 'International-standard sports facilities — from synthetic turf pitches to multi-sport indoor arenas — for schools, clubs, and professional organisations.',
-    services: ['Football Grounds', 'Cricket Grounds', 'Indoor Arenas', 'Athletic Tracks'],
-    href: '/sport-infra',
-  },
-  {
     icon: '🏛️',
     title: 'Government',
     desc: 'Public infrastructure projects — government offices, community centres, public parks, and civic facilities built to government standards and specifications.',
@@ -107,7 +100,7 @@ const testimonials = [
 ];
 
 const faqs = [
-  { q: 'Does BRZ Constructions work across all industries?', a: 'Yes. We have active experience across residential, commercial, healthcare, education, hospitality, industrial, sports, government, and religious construction sectors.' },
+  { q: 'Does BRZ Constructions work across all industries?', a: 'Yes. We have active experience across residential, commercial, healthcare, education, hospitality, industrial, government, and corporate construction sectors.' },
   { q: 'Do you handle turnkey projects for all industries?', a: 'Yes. We offer complete turnkey solutions — from design and approvals to construction and handover — across all industry verticals.' },
   { q: 'Can you handle large-scale multi-building projects?', a: 'Absolutely. We have the capacity, team, and systems to manage large-scale, multi-building, and multi-phase projects simultaneously.' },
   { q: 'Do you have experience with government projects?', a: 'Yes. We have successfully delivered government-funded projects and are familiar with government procurement processes, compliance requirements, and reporting standards.' },

@@ -24,8 +24,8 @@ export default function ResidentialHero() {
     >
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://img.rocket.new/generatedImages/rocket_gen_img_1f946e872-1772223913292.png"
-          alt="Luxury residential villa construction with elegant architecture, bright natural lighting, airy open spaces"
+          src="/assets/images/brz/residential-villa.jpg"
+          alt="Modern cantilevered luxury villa at twilight engineered by BRZ Constructions"
           fill
           priority
           className="object-cover"

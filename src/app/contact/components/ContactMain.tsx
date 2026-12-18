@@ -229,9 +229,8 @@ export default function ContactMain() {
                       <option value="">Select a service</option>
                       <option value="residential">Residential Construction</option>
                       <option value="commercial">Commercial Construction</option>
-                      <option value="interiors">Interior Design</option>
-                      <option value="sport-infra">Sport Infrastructure</option>
-                      <option value="landscaping">Landscaping</option>
+                      <option value="residential-interiors">Residential Interiors</option>
+                      <option value="commercial-interiors">Commercial Interiors</option>
                       <option value="other">Other</option>
                     </select>
                   </div>

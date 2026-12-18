@@ -5,36 +5,34 @@ import Icon from '@/components/ui/AppIcon';
 
 const reasons = [
   {
-    icon: 'AcademicCapIcon',
-    title: 'Experienced Engineers',
-    desc: 'Experienced engineers and project teams ensure coordinated execution, quality workmanship, and timely delivery.',
+    icon: 'SquaresPlusIcon',
+    title: 'All Disciplines, One Command',
+    desc: 'Civil, structural, MEP, and turnkey residential & commercial interiors coordinated by one integrated BRZ team—eliminating contractor friction.',
   },
   {
-    icon: 'UserGroupIcon',
-    title: 'In House Architects',
-    desc: 'Our in-house architect team creates innovative,functional and sustainable designs tailored to your vision',
+    icon: 'PencilSquareIcon',
+    title: 'Design-Led BIM Engineering',
+    desc: 'In-house architects and structural engineers build clash-free 3D digital models before a single brick is laid on site.',
   },
   {
-    icon: 'CubeIcon',
-    title: 'Quality Materials',
-    desc: 'We use only branded materials — JSW steel, UltraTech cement, Kajaria tiles, Jaquar fittings.',
+    icon: 'DocumentCheckIcon',
+    title: 'Locked BOQ Transparency',
+    desc: 'Itemised Bill of Quantities with fixed specification rates and milestone-linked billing. Zero surprise escalations.',
   },
-
   {
-    icon: 'BanknotesIcon',
-    title: 'Transparent Pricing',
-    desc: 'Fixed per sq.ft pricing with zero hidden charges. Complete cost breakdown before you sign.',
+    icon: 'CubeTransparentIcon',
+    title: 'Verified Material Provenance',
+    desc: 'Batch-certified steel, cement, glazing, and finish hardware sourced directly from TATA, JSW, UltraTech, Kajaria, and Schneider.',
   },
-
+  {
+    icon: 'SignalIcon',
+    title: 'Live Progress Telemetry',
+    desc: 'Dedicated project directors share weekly drone & site photo logs, lab test certificates, and milestone completion trackers.',
+  },
   {
     icon: 'ShieldCheckIcon',
-    title: 'Safety Standards',
-    desc: 'ISO-certified safety protocols with daily safety audits and worker welfare programs.',
-  },
-  {
-    icon: 'ClockIcon',
-    title: 'On-Time Delivery',
-    desc: '98% of our projects are delivered on schedule with milestone-based progress tracking.',
+    title: 'Backed Written Warranties',
+    desc: 'Every build carries formal structural, waterproofing, and surface warranties backed by rapid post-handover engineering support.',
   },
 ];
 
@@ -67,14 +65,14 @@ export default function WhyChooseUs() {
         >
           <div className="accent-line mx-auto mb-4" />
           <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-3">
-            Why BRZ Constructions
+            The BRZ Standard
           </p>
           <h2 id="why-heading" className="text-section-title font-bold text-foreground">
-            Built on Trust, Delivered with Excellence
+            Every Service. One Seamless Standard.
           </h2>
           <p className="mt-4 text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Every project we undertake is a commitment to quality, transparency, and your peace of
-            mind.
+            Built to replace fragmented sub-contracting with unified engineering accountability —
+            from soil testing and structural framing to final millwork and turnkey handover.
           </p>
         </div>
 
@@ -83,13 +81,13 @@ export default function WhyChooseUs() {
           {reasons.map((item, i) => (
             <div
               key={item.title}
-              className={`bg-card rounded-2xl p-7 card-shadow hover-lift card-shadow-hover transition-all duration-700 ${
+              className={`bg-card rounded-2xl p-7 border border-border/70 card-shadow hover-lift card-shadow-hover transition-all duration-700 ${
                 visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-12'
               }`}
               style={{ transitionDelay: `${i * 80}ms` }}
             >
-              <div className="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-5">
-                <Icon name={item.icon as any} size={24} className="text-accent" />
+              <div className="w-12 h-12 rounded-xl bg-[#0F4C75]/10 border border-[#3282B8]/20 flex items-center justify-center mb-5">
+                <Icon name={item.icon as any} size={24} className="text-[#0F4C75]" />
               </div>
               <h3 className="font-bold text-foreground text-lg mb-2">{item.title}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">{item.desc}</p>

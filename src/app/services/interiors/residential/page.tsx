@@ -240,7 +240,7 @@ export default function ResidentialInteriorsPage() {
         <section className="relative min-h-screen flex items-end overflow-hidden">
           <div className="absolute inset-0">
             <Image
-              src="https://img.rocket.new/generatedImages/rocket_gen_img_19671ff22-1773214630784.png"
+              src="/assets/images/brz/residential-interiors.jpg"
               alt="Premium residential interior — bespoke living space by BRZ Constructions"
               fill
               className="object-cover"

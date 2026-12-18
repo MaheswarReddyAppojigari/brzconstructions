@@ -14,8 +14,8 @@ export default function ContactHero() {
     <section className="relative h-72 lg:h-96 flex items-end overflow-hidden" aria-label="Contact Hero">
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://img.rocket.new/generatedImages/rocket_gen_img_1923dab8e-1766850837118.png"
-          alt="Modern office interior with large windows, bright natural light, professional workspace"
+          src="/assets/images/brz/commercial-interiors.jpg"
+          alt="BRZ Constructions modern corporate office studio"
           fill
           priority
           className="object-cover"

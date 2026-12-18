@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useRef, useState, useCallback } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { ArrowRightIcon } from '@heroicons/react/24/outline';
@@ -8,6 +8,7 @@ import { ArrowRightIcon } from '@heroicons/react/24/outline';
 interface HeroSlide {
   id: string;
   category: string;
+  tagline: string;
   image: string;
   alt: string;
 }
@@ -16,38 +17,30 @@ const heroSlides: HeroSlide[] = [
   {
     id: 'residential',
     category: 'Residential Construction',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_141dc386f-1785389695195.png',
-    alt: 'Modern Indian residential villa under construction with premium architecture and landscaped surroundings',
+    tagline: 'Bespoke villas & turnkey homes engineered for generations',
+    image: '/assets/images/brz/residential-villa.jpg',
+    alt: 'Modern architectural villa at twilight with cantilevered concrete and infinity pool by BRZ Constructions',
   },
   {
     id: 'commercial',
-    category: 'Commercial Construction',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_16e2a8f2e-1777342993312.png',
-    alt: 'Modern commercial office building with glass facade and contemporary architectural design',
+    category: 'Commercial & Industrial',
+    tagline: 'Corporate campuses, PEB hubs & high-performance workspaces',
+    image: '/assets/images/brz/commercial-hub.jpg',
+    alt: 'Contemporary glass-and-steel corporate complex at dusk engineered by BRZ Constructions',
   },
   {
     id: 'residential-interiors',
     category: 'Residential Interiors',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_13a951f02-1772213701492.png',
-    alt: 'Luxury residential interior living room with premium furnishings, elegant lighting and sophisticated design',
+    tagline: 'Custom millwork, honed stone & luminous living spaces',
+    image: '/assets/images/brz/residential-interiors.jpg',
+    alt: 'Double-height luxury living and dining interior crafted by BRZ Constructions',
   },
   {
     id: 'commercial-interiors',
     category: 'Commercial Interiors',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_10e8c9864-1767639760417.png',
-    alt: 'Modern corporate office interior with open workstations, natural light and professional design',
-  },
-  {
-    id: 'sports-infra',
-    category: 'Sports Infra',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1035470d6-1764795595308.png',
-    alt: 'Professional football turf with synthetic grass, floodlights and stadium-grade sports infrastructure',
-  },
-  {
-    id: 'landscaping',
-    category: 'Landscaping',
-    image: 'https://img.rocket.new/generatedImages/rocket_gen_img_1dc857b6b-1783539039128.png',
-    alt: 'Premium residential landscape design with manicured lawn, garden beds, hardscape pathways and outdoor living area',
+    tagline: 'Acoustic glass suites & brand-first corporate environments',
+    image: '/assets/images/brz/commercial-interiors.jpg',
+    alt: 'Contemporary executive office interior with acoustic glass cabins by BRZ Constructions',
   },
 ];
 
@@ -56,7 +49,6 @@ export default function HeroSection() {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
 
-  // Detect prefers-reduced-motion
   useEffect(() => {
     const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
     setPrefersReducedMotion(mq.matches);
@@ -65,19 +57,18 @@ export default function HeroSection() {
     return () => mq.removeEventListener('change', handler);
   }, []);
 
-  // Auto-advance slideshow
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
-    }, 1000);
+    }, 4500);
     return () => clearInterval(interval);
   }, []);
 
-  const transitionDuration = prefersReducedMotion ? 0 : 600;
+  const transitionDuration = prefersReducedMotion ? 0 : 800;
 
   return (
     <section
-      className="relative h-screen min-h-[600px] flex items-end overflow-hidden"
+      className="relative h-screen min-h-[640px] flex items-end overflow-hidden bg-[#1B262C]"
       aria-label="Hero"
     >
       {/* Background Slideshow */}
@@ -102,116 +93,118 @@ export default function HeroSection() {
               loading={index === 0 ? 'eager' : 'lazy'}
               className="object-cover object-center"
               sizes="100vw"
-              quality={index === 0 ? 85 : 75}
+              quality={index === 0 ? 90 : 80}
             />
           </div>
         ))}
 
-        {/* Dark scrim — text is white, so dark overlay required */}
+        {/* Deep blue-slate architectural scrim */}
         <div className="absolute inset-0 hero-scrim" style={{ zIndex: 2 }} />
-        {/* Additional bottom gradient */}
         <div
-          className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/60 to-transparent"
+          className="absolute inset-x-0 bottom-0 h-56 bg-gradient-to-t from-[#1B262C]/90 via-[#1B262C]/35 to-transparent"
           style={{ zIndex: 3 }}
         />
-        {/* Grain overlay */}
         <div
           className="grain-overlay absolute inset-0 opacity-[0.04] pointer-events-none"
           style={{ zIndex: 4 }}
         />
-        {/* Scan line */}
         <div ref={scanRef} className="scan-line" style={{ zIndex: 4 }} />
       </div>
 
       {/* Content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 lg:pb-24">
         <div className="max-w-3xl">
-          {/* Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/20 bg-white/10 backdrop-blur-sm mb-8 fade-in-up stagger-1 opacity-0">
+          {/* Motto Badge */}
+          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#BBE1FA]/30 bg-[#1B262C]/65 backdrop-blur-md mb-7 fade-in-up stagger-1 opacity-0">
             <span className="w-2 h-2 rounded-full bg-[#BBE1FA] animate-pulse" />
-            <span className="text-xs font-medium text-white/90 uppercase tracking-widest">
-              Accepting New Projects — 2026
+            <span className="text-xs font-semibold text-[#BBE1FA] uppercase tracking-[0.18em]">
+              One Partner · Every Space · Built Without Compromise
             </span>
           </div>
 
           {/* Headline */}
           <h1
-            className="text-hero-display font-bold text-white mb-6 fade-in-up stagger-2 opacity-0"
-            style={{ textShadow: '0 2px 20px rgba(0,0,0,0.3)' }}
+            className="text-hero-display font-bold text-white mb-5 fade-in-up stagger-2 opacity-0"
+            style={{ textShadow: '0 4px 24px rgba(0,0,0,0.35)' }}
           >
-            Engineering Spaces
+            Design. Build.
             <br />
-            <span className="text-[#BBE1FA]">Building Legacies</span>
+            <span className="text-[#BBE1FA]">Transform Everything.</span>
           </h1>
 
-          {/* Subheading */}
-          <p className="text-lg lg:text-xl text-white/80 font-light leading-relaxed max-w-xl mb-10 fade-in-up stagger-3 opacity-0">
-            Premium Residential, Commercial and Infrastructure Construction Services Across India.
+          {/* Active Division Motto + Subheading */}
+          <p className="text-base sm:text-lg lg:text-xl text-white/85 font-light leading-relaxed max-w-2xl mb-4 fade-in-up stagger-3 opacity-0">
+            Your complete all-services construction &amp; interior partner across India — uniting
+            architecture, residential &amp; commercial builds, MEP engineering, and turnkey
+            interiors under one roof.
+          </p>
+          <p className="text-xs sm:text-sm font-medium text-[#BBE1FA]/90 tracking-wide mb-9 fade-in-up stagger-3 opacity-0">
+            Now Showing: {heroSlides[currentSlide]?.category} — {heroSlides[currentSlide]?.tagline}
           </p>
 
           {/* CTAs */}
           <div className="flex flex-wrap gap-4 fade-in-up stagger-4 opacity-0">
-            <Link href="/contact" className="btn-primary text-base px-6 py-3.5">
-              Let's Start Your Project
+            <Link href="/contact" className="btn-primary text-base px-7 py-3.5">
+              Start Your Project
               <ArrowRightIcon className="w-4 h-4" />
             </Link>
-            <Link href="/#portfolio" className="btn-outline text-base px-6 py-3.5">
-              Our Work
+            <Link href="/#services" className="btn-outline text-base px-7 py-3.5">
+              Explore Our Divisions
             </Link>
           </div>
         </div>
       </div>
 
-      {/* Category Indicator */}
+      {/* Interactive Category Indicator */}
       <div
         className="absolute bottom-20 right-6 lg:right-10 z-10 fade-in-up stagger-5 opacity-0"
         aria-live="polite"
         aria-atomic="true"
       >
-        <div className="flex flex-col items-end gap-1.5">
+        <div className="flex flex-col items-end gap-2">
           {heroSlides.map((slide, index) => (
-            <div
+            <button
               key={slide.id}
-              className="flex items-center gap-2"
+              type="button"
+              onClick={() => setCurrentSlide(index)}
+              aria-label={`Show ${slide.category}`}
+              className="flex items-center gap-2.5 group focus:outline-none"
               style={{
-                opacity: index === currentSlide ? 1 : 0.35,
-                transition: prefersReducedMotion ? 'none' : 'opacity 400ms ease-in-out',
+                opacity: index === currentSlide ? 1 : 0.45,
+                transition: prefersReducedMotion ? 'none' : 'opacity 300ms ease-in-out',
               }}
             >
               <span
-                className="text-white/90 text-xs font-medium tracking-wide uppercase hidden sm:block"
-                style={{ fontSize: '10px', letterSpacing: '0.08em' }}
+                className="text-white text-[11px] font-semibold tracking-wider uppercase hidden sm:block group-hover:text-[#BBE1FA] transition-colors"
               >
                 {index === currentSlide ? slide.category : ''}
               </span>
               <div
-                className="rounded-full bg-white"
+                className={`rounded-full transition-all ${
+                  index === currentSlide ? 'bg-[#BBE1FA]' : 'bg-white/70 group-hover:bg-white'
+                }`}
                 style={{
-                  width: index === currentSlide ? '20px' : '6px',
+                  width: index === currentSlide ? '26px' : '8px',
                   height: '3px',
                   transition: prefersReducedMotion
                     ? 'none'
-                    : 'width 400ms ease-in-out, opacity 400ms ease-in-out',
+                    : 'width 350ms ease-in-out, background-color 350ms ease-in-out',
                 }}
               />
-            </div>
+            </button>
           ))}
         </div>
-        {/* Active category label for mobile */}
         <div className="mt-2 text-right sm:hidden">
-          <span
-            className="text-white/80 text-xs font-medium tracking-wide uppercase"
-            style={{ fontSize: '9px' }}
-          >
+          <span className="text-[#BBE1FA] text-[10px] font-semibold tracking-wider uppercase">
             {heroSlides[currentSlide]?.category}
           </span>
         </div>
       </div>
 
       {/* Scroll indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-2 fade-in-up stagger-5 opacity-0">
-        <span className="text-white/50 text-xs uppercase tracking-widest">Scroll</span>
-        <div className="w-px h-8 bg-gradient-to-b from-white/50 to-transparent" />
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center gap-1.5 fade-in-up stagger-5 opacity-0">
+        <span className="text-white/55 text-[10px] uppercase tracking-[0.25em]">Scroll</span>
+        <div className="w-px h-7 bg-gradient-to-b from-[#BBE1FA]/70 to-transparent" />
       </div>
     </section>
   );
