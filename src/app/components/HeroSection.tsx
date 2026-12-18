@@ -93,7 +93,7 @@ export default function HeroSection() {
               loading={index === 0 ? 'eager' : 'lazy'}
               className="object-cover object-center"
               sizes="100vw"
-              quality={index === 0 ? 90 : 80}
+              quality={index === 0 ? 85 : 75}
             />
           </div>
         ))}
